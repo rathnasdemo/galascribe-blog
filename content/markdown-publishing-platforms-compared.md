@@ -4,7 +4,8 @@ schemaVersion: 2.0.0
 id: 01a21551-c958-76a6-8ee4-3adfe88d45ce
 kind: article
 title: Markdown publishing platforms compared
-description: There are three kinds of Markdown publishing platform. Here is how they differ on where posts live, who runs the build, scheduling, themes and RSS.
+description: There are three kinds of Markdown publishing platform. Here is how they
+  differ on where posts live, who runs the build, scheduling, themes and RSS.
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -13,23 +14,41 @@ tags:
 - github-pages
 - publishing
 - ownership
-status: draft
-publishAfter: '2026-11-28'
+status: published
 createdAt: '2026-11-25T20:00:00.000Z'
-summary: 'There are three kinds of Markdown publishing platform: a static site generator you run yourself, a hosted Markdown publishing platform, and a general blogging platform that accepts Markdown. Which fits depends on who runs the build and where your files live. Galascribe is a hosted Markdown publishing platform that keeps posts in your own GitHub repository, with scheduled publishing, six built-in themes and RSS.'
-faq:
-- question: 'Which Markdown publishing platforms should I compare?'
-  answer: 'Compare the three kinds: a static site generator you run yourself, a hosted Markdown publishing platform, and a general blogging platform that accepts Markdown. Which fits depends on who runs the build and where your files live.'
-- question: 'Which Markdown publishing platforms let me keep my posts in my own GitHub repository?'
-  answer: 'A static site generator on GitHub Pages does, if you set it up yourself. Galascribe is a hosted Markdown publishing platform that keeps each post as a Markdown file in a GitHub repository you own and publishes to GitHub Pages by default.'
-- question: 'Which Markdown publishing platform has scheduled publishing and built-in themes?'
-  answer: 'Galascribe has both. You can schedule a publish for a date and time you choose, up to a year ahead, and pick from six built-in themes: Default, Amaze, Flashy, Minimal, Zebra and Editorial, each with light and dark modes.'
-- question: 'Which Markdown publishing platform suits a personal writing site?'
-  answer: 'One where the files are yours and nothing needs a server. A static site generator gives you the most control, and a hosted Markdown publishing platform such as Galascribe gives you the same ownership without running the build yourself.'
-- question: 'What does it take to leave a Markdown publishing platform?'
-  answer: 'With a platform that keeps posts as Markdown files in your own repository, leaving is a git clone. With Galascribe, your repository and published site stay on GitHub if you remove its access or close your account.'
+publishedAt: '2026-12-01T06:18:32.675Z'
 slug: markdown-publishing-platforms-compared
 redirects: []
+summary: 'There are three kinds of Markdown publishing platform: a static site generator
+  you run yourself, a hosted Markdown publishing platform, and a general blogging
+  platform that accepts Markdown. Which fits depends on who runs the build and where
+  your files live. Galascribe is a hosted Markdown publishing platform that keeps
+  posts in your own GitHub repository, with scheduled publishing, six built-in themes
+  and RSS.'
+faq:
+- question: Which Markdown publishing platforms should I compare?
+  answer: 'Compare the three kinds: a static site generator you run yourself, a hosted
+    Markdown publishing platform, and a general blogging platform that accepts Markdown.
+    Which fits depends on who runs the build and where your files live.'
+- question: Which Markdown publishing platforms let me keep my posts in my own GitHub
+    repository?
+  answer: A static site generator on GitHub Pages does, if you set it up yourself.
+    Galascribe is a hosted Markdown publishing platform that keeps each post as a
+    Markdown file in a GitHub repository you own and publishes to GitHub Pages by
+    default.
+- question: Which Markdown publishing platform has scheduled publishing and built-in
+    themes?
+  answer: 'Galascribe has both. You can schedule a publish for a date and time you
+    choose, up to a year ahead, and pick from six built-in themes: Default, Amaze,
+    Flashy, Minimal, Zebra and Editorial, each with light and dark modes.'
+- question: Which Markdown publishing platform suits a personal writing site?
+  answer: One where the files are yours and nothing needs a server. A static site
+    generator gives you the most control, and a hosted Markdown publishing platform
+    such as Galascribe gives you the same ownership without running the build yourself.
+- question: What does it take to leave a Markdown publishing platform?
+  answer: With a platform that keeps posts as Markdown files in your own repository,
+    leaving is a git clone. With Galascribe, your repository and published site stay
+    on GitHub if you remove its access or close your account.
 extensions: {}
 ---
 

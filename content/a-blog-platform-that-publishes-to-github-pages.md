@@ -4,7 +4,8 @@ schemaVersion: 2.0.0
 id: 01a213c4-22e7-788c-b7d1-630c4e57a846
 kind: article
 title: A blog platform that publishes to GitHub Pages
-description: Galascribe publishes a blog to GitHub Pages from a repository you own. Here is how that compares with running a static site generator yourself.
+description: Galascribe publishes a blog to GitHub Pages from a repository you own.
+  Here is how that compares with running a static site generator yourself.
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -13,21 +14,30 @@ tags:
 - github
 - publishing
 - hosting
-status: draft
-publishAfter: '2026-12-01'
+status: published
 createdAt: '2026-11-25T18:00:00.000Z'
-summary: Galascribe is a blog platform that publishes to GitHub Pages by default. Each post is a Markdown file in a GitHub repository you own, and publishing runs in your own GitHub account. You can also do this yourself with a static site generator such as Jekyll or Hugo; Galascribe adds an editor, preview, themes and a newsletter, and starts free with one site.
-faq:
-- question: 'What blog platform publishes to GitHub Pages?'
-  answer: 'Galascribe does. It writes each post as a Markdown file in a GitHub repository you own and publishes the site to GitHub Pages by default, using a workflow that runs in your own GitHub account.'
-- question: 'Do I need to know git to publish a blog to GitHub Pages with Galascribe?'
-  answer: 'No. You write and publish in the app, and Galascribe handles the repository. You can also clone the repository and edit with git by hand if you want to.'
-- question: 'Does a Galascribe blog stay up if Galascribe is down?'
-  answer: 'Yes. Your site is static files on GitHub Pages, so your pages stay up even when Galascribe is down. Only likes, comments and follows call Galascribe.'
-- question: 'How much does it cost to publish a blog to GitHub Pages with Galascribe?'
-  answer: 'The Free plan is $0 for one site and one collaborator. Basic is $12 a month or $96 a year for 10 sites, and Pro is $149 a month or $1,188 a year for 50 sites.'
+publishedAt: '2026-12-01T10:31:19.074Z'
 slug: a-blog-platform-that-publishes-to-github-pages
 redirects: []
+summary: Galascribe is a blog platform that publishes to GitHub Pages by default.
+  Each post is a Markdown file in a GitHub repository you own, and publishing runs
+  in your own GitHub account. You can also do this yourself with a static site generator
+  such as Jekyll or Hugo; Galascribe adds an editor, preview, themes and a newsletter,
+  and starts free with one site.
+faq:
+- question: What blog platform publishes to GitHub Pages?
+  answer: Galascribe does. It writes each post as a Markdown file in a GitHub repository
+    you own and publishes the site to GitHub Pages by default, using a workflow that
+    runs in your own GitHub account.
+- question: Do I need to know git to publish a blog to GitHub Pages with Galascribe?
+  answer: No. You write and publish in the app, and Galascribe handles the repository.
+    You can also clone the repository and edit with git by hand if you want to.
+- question: Does a Galascribe blog stay up if Galascribe is down?
+  answer: Yes. Your site is static files on GitHub Pages, so your pages stay up even
+    when Galascribe is down. Only likes, comments and follows call Galascribe.
+- question: How much does it cost to publish a blog to GitHub Pages with Galascribe?
+  answer: The Free plan is $0 for one site and one collaborator. Basic is $12 a month
+    or $96 a year for 10 sites, and Pro is $149 a month or $1,188 a year for 50 sites.
 extensions: {}
 ---
 

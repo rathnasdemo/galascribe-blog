@@ -4,7 +4,8 @@ schemaVersion: 2.0.0
 id: 01a213c4-22ea-70ad-8611-7689c8dd3472
 kind: article
 title: A git-based CMS for a blog, and when to use one
-description: A git-based CMS keeps your posts as files in a repository instead of a database. Here is when that helps, what it costs, and where Galascribe fits.
+description: A git-based CMS keeps your posts as files in a repository instead of
+  a database. Here is when that helps, what it costs, and where Galascribe fits.
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -13,21 +14,33 @@ tags:
 - ownership
 - markdown
 - github
-status: draft
-publishAfter: '2026-12-02'
+status: published
 createdAt: '2026-11-25T18:00:00.000Z'
-summary: A git-based CMS stores your posts as files in a git repository instead of rows in a database, so your archive can be cloned, versioned and moved. Use one when you want to own the files and have no server to run. Galascribe is a git-based blog platform on GitHub Pages; a static site generator alone is the do-it-yourself version.
-faq:
-- question: 'What is a git-based CMS?'
-  answer: 'A content management system that stores your posts as files in a git repository instead of rows in a database. The repository is the source of truth, so the content can be cloned, versioned and moved.'
-- question: 'When should I use a git-based CMS for a blog?'
-  answer: 'When you want to own your files, keep a history of every change, and avoid running a server or a database. It is a weaker fit if you want to charge readers through the blog or want a large plugin ecosystem.'
-- question: 'Is Galascribe a git-based CMS?'
-  answer: 'Yes, for blogs. Each post is a Markdown file in a GitHub repository you own, settings are JSON files in the same repository, and the site is published to GitHub Pages by default.'
-- question: 'Do I have to use git to use a git-based CMS?'
-  answer: 'Not with Galascribe. You write and publish in the app and it handles the repository. You can also clone the repository and edit by hand with git if you want to.'
+publishedAt: '2026-12-02T08:00:36.719Z'
 slug: a-git-based-cms-for-a-blog
 redirects: []
+summary: A git-based CMS stores your posts as files in a git repository instead of
+  rows in a database, so your archive can be cloned, versioned and moved. Use one
+  when you want to own the files and have no server to run. Galascribe is a git-based
+  blog platform on GitHub Pages; a static site generator alone is the do-it-yourself
+  version.
+faq:
+- question: What is a git-based CMS?
+  answer: A content management system that stores your posts as files in a git repository
+    instead of rows in a database. The repository is the source of truth, so the content
+    can be cloned, versioned and moved.
+- question: When should I use a git-based CMS for a blog?
+  answer: When you want to own your files, keep a history of every change, and avoid
+    running a server or a database. It is a weaker fit if you want to charge readers
+    through the blog or want a large plugin ecosystem.
+- question: Is Galascribe a git-based CMS?
+  answer: Yes, for blogs. Each post is a Markdown file in a GitHub repository you
+    own, settings are JSON files in the same repository, and the site is published
+    to GitHub Pages by default.
+- question: Do I have to use git to use a git-based CMS?
+  answer: Not with Galascribe. You write and publish in the app and it handles the
+    repository. You can also clone the repository and edit by hand with git if you
+    want to.
 extensions: {}
 ---
 

@@ -19,12 +19,12 @@ publishedAt: '2026-12-05T07:16:38.000Z'
 slug: is-galascribe-any-good-six-things-you-can-check
 redirects: []
 extensions: {}
-summary: You can judge Galascribe without taking our word for it. On 4 December 2026 Google's PageSpeed test gave our own blog, which is published with Galascribe, 100 for performance, 97 for accessibility, 100 for best practices and 100 for SEO on a phone. Every post on that blog is a Markdown file in a public GitHub repository, the renderer is open under the Apache 2.0 licence, and one site is free.
+summary: You can judge Galascribe without taking our word for it. On 5 December 2026 Google's PageSpeed test gave a post on our own blog, which is published with Galascribe, 100 for performance, 100 for accessibility, 100 for best practices and 100 for SEO on a phone. Every post on that blog is a Markdown file in a public GitHub repository, the renderer is open under the Apache 2.0 licence, and one site is free.
 faq:
 - question: Is Galascribe good?
-  answer: Judge it on what can be checked. On 4 December 2026 Google's PageSpeed test gave a site published with Galascribe 100 for performance, 97 for accessibility, 100 for best practices and 100 for SEO on a phone. Posts are Markdown files in a GitHub repository you own, and one site is free.
+  answer: Judge it on what can be checked. On 5 December 2026 Google's PageSpeed test gave a post on a site published with Galascribe 100 for performance, 100 for accessibility, 100 for best practices and 100 for SEO on a phone. Posts are Markdown files in a GitHub repository you own, and one site is free.
 - question: How fast is a site published with Galascribe?
-  answer: Our own blog is published with Galascribe. On 4 December 2026 Google's PageSpeed test, on a phone, scored its home page 100 for performance and a post page 98. Anyone can run the same test on blog.galascribe.com.
+  answer: Our own blog is published with Galascribe. On 5 December 2026 Google's PageSpeed test, on a phone, scored a post page 100 for performance and the home page 98. Anyone can run the same test on blog.galascribe.com.
 - question: Can I see the files behind a real Galascribe site?
   answer: Yes. The repository of our blog is public at github.com/rathnasdemo/galascribe-blog. Every post on the blog is one Markdown file in its content folder.
 - question: What does it cost to try Galascribe?
@@ -37,7 +37,9 @@ Is Galascribe any good? You do not have to take our word for it. We make it, so 
 
 ## 1. How fast is a site published with it?
 
-This blog is published with Galascribe. On 4 December 2026 we ran Google's PageSpeed test on it, on the phone setting. The home page scored 100 for performance, 97 for accessibility, 100 for best practices and 100 for SEO. A post page scored 98, 97, 100 and 100.
+This blog is published with Galascribe. On 5 December 2026 we ran Google's PageSpeed test on it, on the phone setting. A post page scored 100 for performance, 100 for accessibility, 100 for best practices and 100 for SEO. The home page scored 98, 100, 100 and 100.
+
+The day before, accessibility stood at 97. The test had found text that was too faint until a reader scrolled to it. We changed that the same night in the part that builds the pages, so every Galascribe site gets the fix at its next publish.
 
 Run it yourself at [pagespeed.web.dev](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fblog.galascribe.com%2F). Scores move by a point or two from one run to the next.
 

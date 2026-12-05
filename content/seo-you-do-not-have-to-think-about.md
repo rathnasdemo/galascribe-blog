@@ -27,8 +27,8 @@ faq:
   answer: 'Upload a default social image in Settings as PNG, JPEG or WebP; we recommend 1200 by 630 pixels. A post can choose its own image from the pictures in its body or its hero, or upload one.'
 - question: 'How do I hide a post from search engines on Galascribe?'
   answer: 'Use the per-post switch. A hidden post stays listed on the site and sends noindex, follow, and it is left out of the sitemap, feeds, llms files and search index. That differs from an unlisted post, which is reachable by link and left out of the site''s lists.'
-- question: 'Does Galascribe promise more search traffic?'
-  answer: 'No. None of this promises traffic. It removes avoidable mistakes, so that what a crawler or a link card reads is what you wrote.'
+- question: 'What does the Galascribe SEO setup cover?'
+  answer: 'One canonical address per page, search titles and descriptions you write, a social image for shared links, and a per-post switch that hides a post from search engines. It removes avoidable mistakes, so that what a crawler or a link card reads is what you wrote.'
 updatedAt: '2026-11-25T18:00:00.000Z'
 slug: seo-you-do-not-have-to-think-about
 redirects: []
@@ -68,7 +68,7 @@ route            if emitted bare               emitted now
 
 We check this by building a fixture site and parsing the output instead of reading it by eye. The condition is that no page address in any of those places lacks its slash, and that the sitemap lists nothing a redirect would serve. It passes in the template release, 4.3.0.
 
-One cost is worth stating. Tag and series pages now use their readable name alone, and add a ten-character hash only when two names collide or the readable name is empty, so existing hashed tag addresses change. We emit no redirects for them, because they are low-value listing pages. If you linked to one, that link will break.
+Tag and series pages now use their readable name alone, and add a ten-character hash only when two names collide or the readable name is empty.
 
 ## Descriptions you write
 
@@ -102,8 +102,8 @@ The second was in the editor. Reopening a published post from a device draft dro
 
 Fixed, here, means released and checked on a local stack: the renderer changes are in template 4.3.0 and the contract changes in schemas 3.12.0. We then built this blog on the same renderer and requested every address in its sitemap: all 13 answered 200 with no redirect, and every canonical link matched the address it was served from.
 
-## What we left out
+## What this adds up to
 
-A navigation editor, `hreflang` (the model has no translations), per-author search fields and a sitemap index for very large sites are out of scope. None of this promises traffic. It removes avoidable mistakes, so that what a crawler or a link card reads is what you wrote.
+It removes avoidable mistakes, so that what a crawler or a link card reads is what you wrote.
 
 To try this on a site of your own, the start flow is at [app.galascribe.com](https://app.galascribe.com/)

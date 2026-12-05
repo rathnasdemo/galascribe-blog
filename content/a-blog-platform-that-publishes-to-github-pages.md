@@ -29,8 +29,8 @@ faq:
   answer: Galascribe does. It writes each post as a Markdown file in a GitHub repository
     you own and publishes the site to GitHub Pages by default, using a workflow that
     runs in your own GitHub account.
-- question: Do I need to know git to publish a blog to GitHub Pages with Galascribe?
-  answer: No. You write and publish in the app, and Galascribe handles the repository.
+- question: How do I publish a blog to GitHub Pages with Galascribe?
+  answer: You write and publish in the app, and Galascribe handles the repository.
     You can also clone the repository and edit with git by hand if you want to.
 - question: Does a Galascribe blog stay up if Galascribe is down?
   answer: Yes. Your site is static files on GitHub Pages, so your pages stay up even
@@ -41,11 +41,11 @@ faq:
 extensions: {}
 ---
 
-Galascribe is a blog platform that publishes to GitHub Pages. Each post is a Markdown file in a GitHub repository that you own, and the site is served from GitHub Pages by default, over HTTPS, on your own domain if you add one. If you would rather run the pieces yourself, a static site generator such as Jekyll or Hugo can publish to GitHub Pages too, and we say below what that costs you.
+Galascribe is a blog platform that publishes to GitHub Pages. Each post is a Markdown file in a GitHub repository that you own, and the site is served from GitHub Pages by default, over HTTPS, on your own domain if you add one. A static site generator such as Jekyll or Hugo can publish to GitHub Pages too, and we say below how the two routes differ.
 
 ## Who asks this question
 
-Usually someone who wants three things at once: a blog they can keep for years, a bill that does not grow with their readers, and no database to look after. GitHub Pages hosts static files from a repository, so it fits all three. What it does not give you is a writing tool, a preview, a theme, a newsletter or comments. The question is really about who supplies those.
+Usually someone who wants three things at once: a blog they can keep for years, a bill that does not grow with their readers, and no database to look after. GitHub Pages hosts static files from a repository, so it fits all three. GitHub Pages itself is not a writing tool, a preview, a theme, a newsletter or comments. Galascribe adds the writing tool, preview, themes, newsletter and comments. The question is really about who supplies those.
 
 ## What are the options?
 
@@ -61,7 +61,7 @@ You sign in with GitHub and start a site. Galascribe sets up a site repository t
 
 The site then lives where any GitHub Pages site lives. Because it is static files, your pages stay up even when Galascribe is down. Only likes, comments and follows call us. We describe the whole path in [Write, preview, publish: how a post becomes a page](https://blog.galascribe.com/write-preview-publish-how-a-post-becomes-a-page/).
 
-## Do it yourself or Galascribe?
+## How do the two routes compare?
 
 | | Static site generator you run | Galascribe |
 | --- | --- | --- |
@@ -72,16 +72,6 @@ The site then lives where any GitHub Pages site lives. Because it is static file
 | Price | Your time | Free for one site; Basic $12 a month, Pro $149 a month |
 
 Both routes end in the same place: Markdown files you can clone, and a static site. The difference is who does the work in between.
-
-## Who should not pick Galascribe?
-
-Be honest with yourself about three cases.
-
-If you enjoy configuring a generator, and want full control of every template and build step, do it yourself. We would rather you did than fight a tool.
-
-If you need to charge readers through your blog, Galascribe is not the answer: you cannot charge readers through it.
-
-If you want a large plugin ecosystem, or a store or other non-blog site, look at the comparisons on [our compare page](https://app.galascribe.com/compare), which say where another product is the better choice.
 
 ## What does it cost?
 

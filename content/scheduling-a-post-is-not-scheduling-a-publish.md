@@ -16,10 +16,10 @@ tags:
 status: draft
 publishAfter: '2027-01-22'
 createdAt: '2026-10-25T04:01:09.000Z'
-summary: 'The Schedule button schedules one deploy at one instant, with one pending schedule per site, so it cannot run a blog calendar. Galascribe added Staggered release instead: a draft carries a publishAfter date and a sweep every ten minutes publishes due drafts in the site''s time zone. It has no time of day and needs our API to be running.'
+summary: 'In October 2026 the Schedule button scheduled one deploy at one instant, with one pending schedule per site, so it could not run a blog calendar. Galascribe added Staggered release instead: a draft carries a publishAfter date and a sweep every ten minutes publishes due drafts in the site''s time zone. It has no time of day and needs our API to be running.'
 faq:
 - question: 'Why can''t the Galascribe Schedule button run a blog calendar?'
-  answer: 'It schedules a publish: one deploy at one instant, and a site can have one schedule pending at a time. API keys have no scope to schedule, the editor''s publishedAt keeps the save date, and editing a scheduled post cancels the schedule.'
+  answer: 'When we checked on 2026-10-24 it scheduled a publish: one deploy at one instant, and a site could have one schedule pending at a time; API keys had no scope to schedule, the editor''s publishedAt kept the save date, and editing a scheduled post cancelled the schedule. Since 2026-10-25 the editor''s Schedule button sets a draft''s release date instead.'
 - question: 'What is Staggered release on Galascribe?'
   answer: 'A setting in the site''s Settings, off by default, that releases scheduled drafts on their dates. A draft carries a publishAfter date in its front matter, written as YYYY-MM-DD, and the site''s time zone is chosen from the browser''s IANA list. The Posts page marks such drafts as Scheduled.'
 - question: 'How does a staggered release publish a post?'
@@ -37,21 +37,23 @@ listen:
 extensions: {}
 ---
 
-The plan we wrote on 2026-10-20 for this blog was eighteen posts, two a week, from 2026-10-25 to 2026-12-25. Galascribe already had a Schedule button, and the API answers a second pending schedule on the same site with a `409 SCHEDULE_EXISTS`. That one fact ruled out the obvious feature. Three more finished the job, and what we built instead was a different feature that happens to share the word.
+The plan we wrote on 2026-10-20 for this blog was eighteen posts, two a week, from 2026-10-25 to 2026-12-25. Galascribe already had a Schedule button that set a date and time for a publish, and the API answered a second pending schedule on the same site with a `409 SCHEDULE_EXISTS`. That one fact ruled out the obvious feature. Three more finished the job, and what we built instead was a different feature that happens to share the word.
 
 ## Why the Schedule button could not run a blog
 
-The button schedules a publish: one deploy at one instant. You save the post, which makes a branch and a pull request in your repository, then choose a date and time, and at that moment the named changes are merged and the site is built. The API accepts a time between 5 minutes and 366 days ahead. Against a blog's calendar it has four problems, all of which we checked in code on 2026-10-24.
+On 2026-10-24 the button scheduled a publish: one deploy at one instant. You saved the post, which made a branch and a pull request in your repository, then chose a date and time, and at that moment the named changes were merged and the site was built. The API accepted a time between 5 minutes and 366 days ahead, and still does for tools that call it directly. Against a blog's calendar it had four problems, all of which we checked in code that day.
 
-First, a site can have one schedule pending at a time. The App says so in its own words: "There can be one at a time." A single schedule can name several changes, but they all go out together. Eighteen posts on eighteen dates means eighteen separate sittings, each started after the previous post has gone live.
+First, a site could have one schedule pending at a time. The App said so in its own words, and still does for a schedule already pending: "There can be one at a time." A single schedule can name several changes, but they all go out together. Eighteen posts on eighteen dates means eighteen separate sittings, each started after the previous post has gone live.
 
-Second, a key cannot schedule. Our API keys carry scopes for reading, writing content and publishing, and the capability to schedule is in none of them. Scheduling also needs a recent sign-in. The tool that was going to push this blog's posts could not set their dates.
+Second, a key could not schedule. Our API keys carried scopes for reading, writing content and publishing, and the capability to schedule was in none of them. Scheduling also needed a recent sign-in. The tool that was going to push this blog's posts could not set their dates.
 
-Third, the dates come out wrong. The editor fills a post's `publishedAt` with the moment of saving, and the Schedule button does not change it, so every post would be dated the day we saved it, not the day it went live.
+Third, the dates came out wrong. The editor filled a post's `publishedAt` with the moment of saving, and the Schedule button did not change it, so every post would have been dated the day we saved it, not the day it went live.
 
-Fourth, editing a post that sits in a schedule cancels the schedule. The editor warns you: "Saving your changes cancels that schedule." A calendar you cannot touch is a poor calendar for writers who keep revising.
+Fourth, editing a post that sat in a schedule cancelled the schedule. The editor warned you, and still does for a pending schedule: "Saving your changes cancels that schedule." A calendar you cannot touch is a poor calendar for writers who keep revising.
 
 Our own v1 definition had asked for something else. It said posts were staggered: published at a future preset date declared in the Markdown file itself, written as `YYYY-MM-DD`, read in the owner's time zone, with day-level precision judged sufficient. The v2 button is a scheduled publish. A blog needs a date on each post. On 2026-10-24 I asked for the second as an option, switchable per site.
+
+The next day the button itself changed. Since 2026-10-25 the editor's Schedule press queues the draft on its release date, and the publish sheet offers no date and no time: it says the post goes out on its release date and waits on your site as a draft until then. A timed publish can still be made by a tool that calls the API with `scheduledFor`, and a schedule already pending still shows in the bar and can be cancelled. What follows is the feature that press now runs.
 
 ## What we built instead
 
@@ -78,8 +80,8 @@ It has no time of day. A post dated a Sunday goes out within about ten minutes o
 
 A release is also deliberately cautious. It goes out only when what is live is exactly the head of the repository it was made on, so a site that holds work nobody has published yet waits until someone publishes it. That keeps the sweep from shipping a half-finished edit along with the post.
 
-It does not hide the draft either. A dated draft is a file in your repository, and a change saved with the Schedule button waits in a pull request there. If the repository is public, as it must be for Pages on a free GitHub account, anyone can read the post before its day.
+It does not hide the draft either. A dated draft is a file in your repository. If the repository is public, as it must be for Pages on a free GitHub account, anyone can read the post before its day.
 
-If you want a post live on a particular date, switch on Staggered release, pick the time zone you think in and put the date on the draft.
+If you want a post live on a particular date, switch on Staggered release, pick the time zone you think in and put the date on the draft, in the editor's Release on field or with its Schedule button.
 
 To set up a site of your own, the start flow is at [app.galascribe.com](https://app.galascribe.com/)

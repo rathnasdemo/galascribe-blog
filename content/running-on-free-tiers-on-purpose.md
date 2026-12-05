@@ -25,9 +25,9 @@ faq:
 - question: 'What happens to published Galascribe sites if the API is down?'
   answer: 'Every published page still loads, because the decision record requires that published author sites stay readable when the control plane is down. The exception is likes and comments, which need our API. The article loads as before and its reaction section says responses are unavailable.'
 - question: 'Why did Galascribe stop using GitHub Actions for private repositories?'
-  answer: 'One push to the API repository cost 15 to 20 minutes, and GitHub''s free plan gives an account''s private repositories 2,000 minutes a month. By 2026-09-27 GitHub declined to start jobs. We now deploy from the workstation, with guards, and push private commits with skip actions.'
+  answer: 'One push to the API repository cost 15 to 20 minutes, and GitHub''s free plan gave an account''s private repositories 2,000 minutes a month; its billing page, read again on 2026-12-05, states the same allowance as $12 of included compute a month, which at its standard Linux rate of $0.006 a minute is 2,000 minutes. By 2026-09-27 GitHub declined to start jobs. We now deploy from the workstation, with guards, and push private commits with skip actions.'
 - question: 'What are the limits of GitHub Pages for creators?'
-  answer: 'As read on 2026-10-24, GitHub documents a published site of no more than 1 GB, a soft bandwidth limit of 100 GB a month and a 10-minute deployment timeout. On GitHub Free the repository must be public. We measured a cache max-age of 600 seconds, so we poll for about eleven minutes to verify a publish.'
+  answer: 'As read on 2026-10-24 and again on 2026-12-05, GitHub documents a published site of no more than 1 GB, a soft bandwidth limit of 100 GB a month and a 10-minute deployment timeout. On GitHub Free the repository must be public. We measured a cache max-age of 600 seconds, so we poll for about eleven minutes to verify a publish.'
 slug: running-on-free-tiers-on-purpose
 redirects: []
 listen:
@@ -37,7 +37,7 @@ listen:
 extensions: {}
 ---
 
-Fifteen to twenty minutes: that is what one push to the main branch of our API repository used to cost in GitHub Actions. The quality gate, the release gate, the image build, the vulnerability scan and the deploy all ran. A pull request cost about eight. GitHub's free plan gives an account's private repositories 2,000 minutes a month between them, which is 100 to 133 pushes, or three to four a day, with nothing left for pull requests. By 2026-09-27 we had none. GitHub declined to start jobs on our private repositories until the account's spending limit was raised.
+Fifteen to twenty minutes: that is what one push to the main branch of our API repository used to cost in GitHub Actions. The quality gate, the release gate, the image build, the vulnerability scan and the deploy all ran. A pull request cost about eight. GitHub's free plan gave an account's private repositories 2,000 minutes a month between them, which is 100 to 133 pushes, or three to four a day, with nothing left for pull requests. (GitHub's billing page, read again on 2026-12-05, states the free plan's allowance as $12 of included compute a month; at its standard Linux rate of $0.006 a minute that is the same 2,000 minutes. Runs in public repositories, for GitHub Pages and for Dependabot stay free.) By 2026-09-27 we had none. GitHub declined to start jobs on our private repositories until the account's spending limit was raised.
 
 That ceiling is the limit of the free plan, and we answered it on purpose by moving the deploy to a workstation, described below. The rest of the stack was a deliberate split, decided on 2026-09-09: free hosting wherever it can carry the load, paid compute where it cannot, and nothing in a reader's path that depends on our servers. Here is what that looks like in practice, including the parts that are not free.
 
@@ -47,7 +47,7 @@ Every creator's site is served by GitHub Pages from a repository the creator own
 
 Our App is a set of static files on Cloudflare Pages. The decision record for the hosting layout lists what the Cloudflare free plan supplies: DNS for our domain, proxying and TLS for the API, the managed firewall rule set available on that plan, the redirect from the bare domain to the App, and static hosting. It also names what we do not depend on: load balancing, Argo, Access and the other paid products.
 
-Our packages (the schemas, the renderer, the themes and the publishing toolchain) live in public repositories, which do not draw on the 2,000 minutes, so their checks and npm releases cost us none of them.
+Our packages (the schemas, the renderer, the themes and the publishing toolchain) live in public repositories, which do not draw on that allowance, so their checks and npm releases cost us none of them.
 
 The part of the product that a creator's readers touch should cost us nothing per reader, and the decision record states the requirement: published author sites must stay readable when our control plane is down. We think that is the right constraint for a creator product. Your archive is files in your repository, served by a host we do not run, so reading it does not depend on our servers or on our bill being paid.
 
@@ -61,7 +61,7 @@ When the API is down, every published page still loads, by the rule above. The o
 
 ## Where the free tiers set limits
 
-- **GitHub Pages.** Its limits become our creators' limits. GitHub's documentation, read on 2026-10-24, gives a published site no more than 1 GB, a soft bandwidth limit of 100 GB a month and a 10-minute deployment timeout, which is what we had recorded in August 2026. Its cache is a limit too. On 2026-10-22 we measured `max-age=600`, and neither a unique query string nor a no-cache request header got past it, so we verify that a publish is live by polling for up to about eleven minutes and never trust a single read. GitHub's documentation also says that on GitHub Free the repository must be public, and that a Pages site is publicly available on the internet even if its repository is private.
+- **GitHub Pages.** Its limits become our creators' limits. GitHub's documentation, read on 2026-10-24 and again on 2026-12-05, gives a published site no more than 1 GB, a soft bandwidth limit of 100 GB a month and a 10-minute deployment timeout, which is what we had recorded in August 2026. Its cache is a limit too. On 2026-10-22 we measured `max-age=600`, and neither a unique query string nor a no-cache request header got past it, so we verify that a publish is live by polling for up to about eleven minutes and never trust a single read. GitHub's documentation also says that on GitHub Free the repository must be public, and that a Pages site is publicly available on the internet even if its repository is private.
 - **Cloudflare in front of the API.** Its protection refuses GitHub-hosted runners, so the deploy's canary check of the API was designed to run from the host itself.
 
 The third limit is the one that changed how we work. On 2026-09-27 we moved every repository to main, stopped opening pull requests, and began deploying from the workstation. Since 2026-10-06 each commit pushed to a private repository ends with `[skip actions]`, and any run a push still starts is cancelled, because a run in progress also blocks the local deploy script. Gates run on the workstation from clean clones. By 2026-10-18 our notes counted 296 recorded deploys. The public repositories still release through Actions, which we accepted because their minutes are free.

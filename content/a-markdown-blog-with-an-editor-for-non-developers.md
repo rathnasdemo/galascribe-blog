@@ -49,7 +49,7 @@ Or you can use a platform that was built around both halves. That is what Galasc
 
 ## What does the editor do?
 
-You sign in with GitHub, start a site, and write in the app. The editor has live preview, drafts and scheduled release, so you can set one post for an exact time or give each draft its own day. You can preview a post on desktop and on a phone before you publish. Pressing Publish builds the site and puts it on GitHub Pages.
+You sign in with GitHub, start a site, and write in the app. The editor has live preview, drafts and scheduled release, so you can give each draft its own release day. You can preview a post on desktop and on a phone before you publish. Pressing Publish builds the site and puts it on GitHub Pages.
 
 Behind that, nothing is hidden. Each post is one Markdown file in `content/`, with a short block of settings at the top called front matter. Your settings are JSON files in `gala/`. The app writes those files for you, and you can open them in any editor you like.
 

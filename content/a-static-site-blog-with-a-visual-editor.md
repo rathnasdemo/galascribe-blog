@@ -65,7 +65,7 @@ Reader features. Likes, comments and follows cannot live in static files, so the
 | --- | --- | --- |
 | Editor | A text editor | App editor with live preview |
 | Preview | On your machine | In the app, desktop and phone |
-| Scheduling | You build it | Per post, by date and time |
+| Scheduling | You build it | Per post, by date |
 | Reader likes and comments | You find a separate service | Included, held by us |
 | Output | Static files | Static files on GitHub Pages |
 

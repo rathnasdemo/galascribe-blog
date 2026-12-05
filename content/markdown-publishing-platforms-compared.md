@@ -38,9 +38,9 @@ faq:
     default.
 - question: Which Markdown publishing platform has scheduled publishing and built-in
     themes?
-  answer: 'Galascribe has both. You can schedule a publish for a date and time you
-    choose, up to a year ahead, and pick from six built-in themes: Default, Amaze,
-    Flashy, Minimal, Zebra and Editorial, each with light and dark modes.'
+  answer: 'Galascribe has both. You can schedule a post for a date you choose, up
+    to a year ahead, and pick from six built-in themes: Default, Amaze, Flashy,
+    Minimal, Zebra and Editorial, each with light and dark modes.'
 - question: Which Markdown publishing platform suits a personal writing site?
   answer: One where the files are yours and nothing needs a server. A hosted Markdown
     publishing platform such as Galascribe keeps every post as a Markdown file in your
@@ -95,7 +95,7 @@ This table states what each kind is by definition. For Galascribe, every cell is
 | Where your posts live | Files in a folder or repository you choose | In the platform's own storage | Markdown files in a GitHub repository you own |
 | Who runs the build | You | The platform | GitHub, in your own account |
 | Editor | Whatever text editor you bring | The platform's editor | A visual editor with a Markdown view |
-| Scheduled publishing | Whatever you build or add | Depends on the platform | Pick a date and time, up to a year ahead |
+| Scheduled publishing | Whatever you build or add | Depends on the platform | Pick a date, up to a year ahead |
 | Themes | Whatever you choose or write | Depends on the platform | Six built-in themes with light and dark modes |
 | RSS | Whatever you set up | Depends on the platform | Full-text RSS and Atom feeds of the 50 newest posts |
 | What leaving takes | Nothing, you already have the files | An export, in the platform's format | A git clone |
@@ -114,7 +114,7 @@ Likes, comments and follows are held by our service, because a static site canno
 
 With a static site generator, both are things you add. You can build scheduling with an automated job and pick a theme from the generator's community, and plenty of people do. It is work you take on and maintain.
 
-Galascribe has them built in. You can schedule a publish for a date and time you choose, up to a year ahead. You can also give a draft a release date and have it publish on that day in your time zone.
+Galascribe has them built in. You give a post a release date, up to a year ahead, and it is published on that day in your time zone.
 
 The six themes are Default, Amaze, Flashy, Minimal, Zebra and Editorial. Each has light and dark modes, and you can pick one of six colour sets or use your own colours. The full list is on our [features page](https://app.galascribe.com/features), and the [Markdown publishing platform page](https://app.galascribe.com/markdown-publishing-platform) covers the same ground in one place. How a post moves from draft to page is in [Write, preview, publish](https://blog.galascribe.com/write-preview-publish-how-a-post-becomes-a-page/).
 

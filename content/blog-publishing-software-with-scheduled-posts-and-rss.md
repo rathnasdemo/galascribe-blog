@@ -26,7 +26,7 @@ faq:
 - question: Which blog publishing software is worth a look for an independent writing site?
   answer: Look at where the posts live, who runs the build and what leaving takes. Galascribe publishes an independent writing site to GitHub Pages in your own GitHub account, on your own domain if you want one, and it has a free plan for one site.
 - question: How far ahead can I schedule a post?
-  answer: On Galascribe you can schedule a publish for a date and time you choose, up to a year ahead. You can also give a draft a release date and Galascribe publishes it on that day.
+  answer: On Galascribe you give a post a release date, up to a year ahead, and Galascribe publishes it on that day.
 - question: Does Galascribe have an RSS feed?
   answer: Yes. Every site has full-text RSS and Atom feeds of the 50 newest posts, at /feed/rss.xml and /feed/atom.xml.
 - question: What happens to my archive if I stop using Galascribe?
@@ -41,7 +41,7 @@ We make one of these tools, so we will say where we sit as we go.
 
 Scheduled publishing lets you write a post today and have it go live on the day it should. A good schedule has a date, a time and a long enough horizon to plan a season of writing.
 
-On Galascribe you can schedule a publish for a date and time you choose, up to a year ahead. You can also give a draft a release date, and Galascribe publishes it on that day. You switch release dates on in Settings.
+On Galascribe you give a post a release date, up to a year ahead, and Galascribe publishes it on that day, at the start of the day in your site's time zone. You switch release dates on in Settings.
 
 Other tools differ. As we read their pages on 19 November 2026, Ghost says newsletters can be scheduled. For scheduled posts on Ghost, Substack and WordPress.com, the vendor's own documentation is the place to read.
 
@@ -61,7 +61,7 @@ Your archive is every post you have written. Control over it comes down to where
 | --- | --- | --- | --- |
 | Where your posts live | Files in a folder or repository you keep | In the platform's own storage | Markdown files in a GitHub repository you own |
 | Who runs the build | You | The platform | GitHub, in your own account |
-| Scheduled posts | Whatever you build or add | Depends on the platform | A date and time you choose, up to a year ahead |
+| Scheduled posts | Whatever you build or add | Depends on the platform | A date you choose, up to a year ahead |
 | RSS feeds | Whatever you set up | Depends on the platform | Full-text RSS and Atom feeds of the 50 newest posts |
 | Search on the site | Whatever you add | Depends on the platform | A search dialog over your posts and pages |
 | What leaving takes | Nothing, you already hold the files | An export, in the platform's format | A git clone |

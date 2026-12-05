@@ -25,7 +25,7 @@ faq:
 - question: 'How does a staggered release publish a post?'
   answer: 'A sweep in the API''s worker runs every ten minutes. For each site with the setting on, it takes dated drafts whose date is today or earlier in the site''s time zone, sets status to published, sets publishedAt to the release moment and removes publishAfter, in one commit and one publish.'
 - question: 'Can I set a time of day for a staggered release?'
-  answer: 'No. The release has day precision only, so a post dated a Sunday goes out within about ten minutes of midnight at the start of that Sunday in the site''s zone. If you need one change at an exact minute, the Schedule button still does that, one at a time.'
+  answer: 'No. The release has day precision only, so a post dated a Sunday goes out within about ten minutes of midnight at the start of that Sunday in the site''s zone.'
 - question: 'Does Staggered release hide the draft until its date?'
   answer: 'No. A dated draft is a file in your repository. If the repository is public, as it must be for Pages on a free GitHub account, anyone can read the post before its day. If the site requires review, the sweep writes nothing and shows the post as waiting for review.'
 slug: scheduling-a-post-is-not-scheduling-a-publish
@@ -80,6 +80,6 @@ A release is also deliberately cautious. It goes out only when what is live is e
 
 It does not hide the draft either. A dated draft is a file in your repository, and a change saved with the Schedule button waits in a pull request there. If the repository is public, as it must be for Pages on a free GitHub account, anyone can read the post before its day.
 
-If you want a post live on a particular date, switch on Staggered release, pick the time zone you think in and put the date on the draft. If you need one change at an exact minute, the Schedule button still does that, one at a time.
+If you want a post live on a particular date, switch on Staggered release, pick the time zone you think in and put the date on the draft.
 
 To set up a site of your own, the start flow is at [app.galascribe.com](https://app.galascribe.com/)

@@ -90,7 +90,7 @@ Every site also has a sitemap, a robots.txt file, structured data, llms.txt and 
 
 You write in a visual editor with a Markdown view, and a post is saved as Markdown. You can preview it on a desktop and on a phone. Posts can hold tables, code blocks with syntax highlighting, images and galleries.
 
-Your site lives in your own GitHub account, and you write in the Galascribe editor. You can schedule a publish for a date and time you choose, up to a year ahead. Why the files live in a repository you own is explained in [Your writing should live in a repository you own](https://blog.galascribe.com/your-writing-should-live-in-a-repository-you-own/).
+Your site lives in your own GitHub account, and you write in the Galascribe editor. You can schedule a post for a date you choose, up to a year ahead. Why the files live in a repository you own is explained in [Your writing should live in a repository you own](https://blog.galascribe.com/your-writing-should-live-in-a-repository-you-own/).
 
 ## Can I use my own domain?
 

@@ -70,7 +70,7 @@ The Free plan costs $0 and covers one site and one collaborator. You start by si
 
 Watch [the 60-second demo](https://youtu.be/XV7DaspVizg): a post is written in the editor, previewed on a desktop and on a phone, and published.
 
-The editor is visual, with a Markdown view. You can schedule a publish for a date and time you choose, up to a year ahead. The [features page](https://app.galascribe.com/features) lists every part of a site.
+The editor is visual, with a Markdown view. You can schedule a post for a date you choose, up to a year ahead. The [features page](https://app.galascribe.com/features) lists every part of a site.
 
 ## After you have tried it
 

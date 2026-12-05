@@ -78,7 +78,7 @@ The editor is visual, with a Markdown view, and a post is saved as Markdown. You
 
 There are six built-in themes: Default, Amaze, Flashy, Minimal, Zebra and Editorial. Minimal is a quiet chronological home and a prose-first reading experience. Each theme has light and dark modes, with six color sets or your own colors.
 
-You can schedule a publish for a date and time you choose, up to a year ahead. A search button in the header of every site opens a search dialog over your posts and pages. The site can use a custom domain with HTTPS.
+You can schedule a post for a date you choose, up to a year ahead. A search button in the header of every site opens a search dialog over your posts and pages. The site can use a custom domain with HTTPS.
 
 ## How do readers follow me without a platform feed?
 

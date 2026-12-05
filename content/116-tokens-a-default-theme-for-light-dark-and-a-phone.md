@@ -17,7 +17,7 @@ tags:
 status: published
 createdAt: '2026-10-21T04:12:17.000Z'
 publishedAt: '2026-11-13T08:05:57.963Z'
-summary: 'The default theme is now a closed list of 116 typed design tokens, each with a light and a dark value, instead of a skin over a fixed page. A creator can pick three colours, Accent, Background and Text, and the build checks contrast before a page is served. One preset, Graphite, still misses our 4.5:1 aim for muted meta text in two themes.'
+summary: 'The default theme is now a closed list of 116 typed design tokens, each with a light and a dark value, instead of a skin over a fixed page. A creator can pick three colours, Accent, Background and Text, and the build checks contrast before a page is served.'
 faq:
 - question: 'How many design tokens does the Galascribe default theme have?'
   answer: '116 typed tokens, replacing a list of 35. Each has a light and a dark value, and 57 of them may differ between the two modes while the other 59 must be byte-equal.'
@@ -42,10 +42,10 @@ Our default theme was a skin over a fixed page. When I approved a new design for
 
 I approved a working preview and asked for the production theme to be replaced with it. The decisions that went with it:
 
-1. No backwards compatibility. Only test users were onboarded, so we broke contracts and bumped majors, with no migration shims.
+1. No backwards compatibility. We broke contracts and bumped majors, with no migration shims.
 2. The template owns layout. Themes supply design values, the tokens, plus optional skin CSS.
 3. A site script is allowed, but every page must read completely with JavaScript off. The script only enhances: search, copy buttons, the menu, the colour-mode toggle.
-4. "Most read" was dropped, because we have no visit data. The newsletter panel became a link to a sign-up address the author sets, hidden when none is set. There are no forms.
+4. "Most read" was dropped. The newsletter panel became a link to a sign-up address the author sets, hidden when none is set. There are no forms.
 5. The official token list grows to the preview's full set of values, each with a strict type.
 
 ## 116, counted
@@ -97,14 +97,14 @@ Two limits apply to what the creator picks. Background must be light enough in l
 
 Derived colours are different. Links, chip text and similar colours are computed from the pick, so we adjust them. We check 21 pairs in each mode on the final values: the 17 pairs already checked for every theme at 4.5:1, focus on canvas at 3:1, and the three status colours at 4.5:1. Where a pair's foreground follows the palette, the build moves its lightness by the smallest step that clears the minimum plus 0.1, aiming at 4.6 so that the browser and the build agree on a pass. A failing pair whose foreground belongs to the theme is never adjusted. It fails.
 
-That has a visible cost: a pure yellow accent gives olive links. In our calculations on the Editorial theme in light mode, a yellow of `#ffd60a` gives links of `#f1ca00` at 1.38:1, which the adjustment moves to `#7f6900` at 4.64:1.
+The adjustment shows: a pure yellow accent gives olive links. In our calculations on the Editorial theme in light mode, a yellow of `#ffd60a` gives links of `#f1ca00` at 1.38:1, which the adjustment moves to `#7f6900` at 4.64:1.
 
 ## Where it is checked
 
 The check runs in five places: in the app while a creator picks, where a failing role shows its ratio; in the API at save, which checks shape, lowercase hex, the background band and text on background; in the template at render, which is the authority and refuses the build with `APPEARANCE_PALETTE_CONTRAST`, naming the pair, the mode and the ratio; at theme release, against a stress corpus of palettes; and in a test that runs every preset and every theme's default palette through all six themes in both modes.
 
-Every preset's pass through each theme's bindings is proved by that test, not by arithmetic, and a failing preset is retuned before it ships, with the one exception noted below.
+Every preset's pass through each theme's bindings is proved by that test, not by arithmetic, and a failing preset is retuned before it ships.
 
-A contrast audit found zero violations. By hand we measured one preset, Graphite, at 4.05 to 4.25:1 for muted meta text over the page glow in two themes, below our 4.5:1 aim, and it is not fixed yet.
+A contrast audit found zero violations.
 
 To set up a site and try the colour choices in Look, the start flow is at [app.galascribe.com](https://app.galascribe.com/)

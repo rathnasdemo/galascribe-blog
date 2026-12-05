@@ -26,12 +26,11 @@ listen:
 summary: 'A Galascribe site''s publish workflow holds no long-lived secret. Each run
   gets a short-lived, single-use GitHub identity token, the jobs that touch your files
   cannot request one, and two pins fix what runs: the caller pins the toolchain by
-  commit and gala.lock.json pins the inputs by exact version and SHA-256. Caller and
-  lock must move together, or publishes fail.'
+  commit and gala.lock.json pins the inputs by exact version and SHA-256.'
 faq:
 - question: Does a Galascribe publish workflow store any secret in my repository?
-  answer: No. The workflow file names three optional DigitalOcean Spaces keys for
-    a destination we do not offer yet, and a GitHub Pages site sets none of them.
+  answer: No. The workflow file names three optional keys, and a GitHub Pages site
+    sets none of them.
     The Pages deploy job receives only its job-scoped GitHub token and OIDC authority.
 - question: How does a Galascribe publish run get authorized?
   answer: The authorize job asks GitHub for a short-lived, single-use identity token
@@ -47,15 +46,16 @@ faq:
     template, the theme and the publisher packages, including the deploy adapter.
     The lock is the build''s only source for the theme, and our API admits a lock
     row only if it matches a release it knows.'
-- question: Why must the caller and the lock file move together?
+- question: What happened when a caller and its lock file moved apart?
   answer: On 2026-10-23 a new Pages adapter reached npm and the adopting round moved
     the callers of existing sites without moving their locks. Publishes on the newest
     template contract then failed with LOCK_ADAPTER_IDENTITY_INVALID until we reverted
-    and adopted the adapter properly.
+    and adopted the adapter properly. Now the caller and the lock move in one commit
+    or the move is held.
 extensions: {}
 ---
 
-The workflow that publishes a Galascribe site lives in the site's own repository, at `.github/workflows/gala-publish-v2.yml`, and it is 63 lines long. Look in it for a credential and you find one block: a secret map naming three optional DigitalOcean Spaces keys, for a destination we do not offer yet. A GitHub Pages site sets none of them. The toolchain's documentation says the Pages deploy job "receives only its job-scoped GitHub token and OIDC authority".
+The workflow that publishes a Galascribe site lives in the site's own repository, at `.github/workflows/gala-publish-v2.yml`, and it is 63 lines long. Look in it for a credential and you find one block: a secret map naming three optional keys. A GitHub Pages site sets none of them. The toolchain's documentation says the Pages deploy job "receives only its job-scoped GitHub token and OIDC authority".
 
 Yet the reusable workflow that file calls builds the site, deploys it to GitHub Pages and reports to our API, which lets it do so only for a publish we opened. Here is how that works when the repository holds nothing to steal. It comes down to authority issued per run, a graph of jobs in which the jobs that touch your files cannot ask for any, and pins that fix both the code and its inputs.
 

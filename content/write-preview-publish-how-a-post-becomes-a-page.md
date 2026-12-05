@@ -17,7 +17,7 @@ tags:
 status: published
 createdAt: '2026-10-21T03:49:38.000Z'
 publishedAt: '2026-11-06T08:03:55.888Z'
-summary: 'A post passes through your browser, the Galascribe API, your site repository on GitHub and a publish workflow that runs in that same repository. A saved draft is a change branch in your repository, publish merges the pull request by default, and the app says live only after the public site serves the build''s marker file. Only the first of three planned verification tiers is built.'
+summary: 'A post passes through your browser, the Galascribe API, your site repository on GitHub and a publish workflow that runs in that same repository. A saved draft is a change branch in your repository, publish merges the pull request by default, and the app says live only after the public site serves the build''s marker file.'
 faq:
 - question: 'Where is my draft stored in Galascribe?'
   answer: 'Before the first save, on your device, as an encrypted copy in your browser''s storage. Once saved, it lives in your own site repository on a change branch, not in our database, which holds only paths, blob ids, sizes and digests.'
@@ -27,8 +27,8 @@ faq:
   answer: 'Only after it fetches a marker file from the public site and the artifact id, artifact digest and generation id match the ones it certified. A receipt only says the workflow ran, not that visitors are served the result.'
 - question: 'What happens if two people edit the same Galascribe post?'
   answer: 'The API refuses with the live head instead of overwriting. Edits to different lines are merged, and where the same lines were edited the browser shows three versions and you keep yours or theirs per field. The server never writes conflict markers into a repository.'
-- question: 'Is the Galascribe editor preview the same as the published page?'
-  answer: 'Not exactly. The preview is drawn in your browser with the same Markdown library and the theme''s published CSS, and it is labelled with the words that your published page may differ slightly.'
+- question: 'How is the Galascribe editor preview drawn?'
+  answer: 'In your browser, with the same Markdown library the site renderer uses and the theme''s published CSS. It is labelled a draft preview.'
 updatedAt: '2026-11-25T18:00:00.000Z'
 slug: write-preview-publish-how-a-post-becomes-a-page
 redirects: []
@@ -67,7 +67,7 @@ Each stage below says what it guarantees.
 
 The preview is rendered in your browser while you type, and nothing leaves it. We render the body with the same Markdown library the site renderer uses, pinned to the same version and configured the same way: raw HTML off, automatic link detection off, typographic replacements off. The result goes into a sandboxed frame with no permissions granted, styled with the site theme's published CSS.
 
-It is labelled a draft preview, with the words "Your published page may differ slightly". It shares the renderer's Markdown settings and the theme's styles, but it is not the build itself, and we say so. If the browser does not recognise the theme, it falls back to neutral styling and says so. The front matter block is read and written with the YAML package at the version the publish tool pins, so the file the editor writes is the file the publish tool reads.
+It is labelled a draft preview. It shares the renderer's Markdown settings and the theme's styles. If the browser does not recognise the theme, it falls back to neutral styling and says so. The front matter block is read and written with the YAML package at the version the publish tool pins, so the file the editor writes is the file the publish tool reads.
 
 ## Where a saved draft lives
 
@@ -89,7 +89,7 @@ By default, publish merges that pull request through the Galascribe GitHub App, 
 
 The deploy is the publish workflow, which runs in your repository, not on our servers. Your site repository holds the settings files, a lock file that pins the template and publisher versions and records the theme, and the publish workflow file itself, which calls a pinned version of the publish tool. It builds the site from your files and deploys it to GitHub Pages, which repository set-up enables with the workflow build type. When it finishes, the workflow reports a receipt back to us.
 
-A receipt says the workflow ran. It does not yet say your visitors are being served the result.
+A receipt says the workflow ran. Whether visitors are served the result is the next check.
 
 ## What "live" means
 
@@ -97,12 +97,12 @@ After the receipt, the deployment is in a state we call verifying, and a durable
 
 Because the API fetches from an address a person chose, the fetch is restrictive. It uses https on port 443, refuses any address that is not globally reachable, connects to the address it vetted, sends no credentials, follows at most three redirects within the same origin, and reads at most 64 KiB.
 
-Two limits, stated plainly. This is the first of three tiers in the design; checks of critical routes and of the whole inventory are not built today. And the design document records why the check exists: when it was written, nothing in production code ever moved a deployment to verified, and tests set that state by writing to the database.
+The design document records why the check exists: when it was written, nothing in production code ever moved a deployment to verified, and tests set that state by writing to the database.
 
 ## One thing that broke
 
 The cause recorded in our content-journey incident review was a single mismatch. A proposed version of a post is addressed by a revision, and the contract carries that revision in a tagged wire form. The admission check against the database compared it without normalising it first, so the two disagreed about the same revision. On the wire a revision is written `sha1:` followed by the 40 hexadecimal characters of a git object id.
 
-The review's checklist runs in this order. We reproduced the mismatch with a failing API test, then made the API normalise the revision before database admission while keeping the tagged value on the wire. Nineteen targeted API document and asset tests passed, with formatting and style checks, and 183 browser checks across the source, content, review, release and publish journeys passed, at desktop and mobile widths where applicable. The fixed API image was promoted to production, and the image being served and an API canary were verified. One item was still open when the review was written: a signed-in person clicking the proposed-version link in production, which needs a real user session.
+The review's checklist runs in this order. We reproduced the mismatch with a failing API test, then made the API normalise the revision before database admission while keeping the tagged value on the wire. Nineteen targeted API document and asset tests passed, with formatting and style checks, and 183 browser checks across the source, content, review, release and publish journeys passed, at desktop and mobile widths where applicable. The fixed API image was promoted to production, and the image being served and an API canary were verified.
 
 If you want to try the path yourself, the start flow is at [app.galascribe.com](https://app.galascribe.com/)

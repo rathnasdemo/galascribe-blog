@@ -25,8 +25,6 @@ faq:
   answer: 'Sound like no one else. It comes from a video by Sandeep Swadia on writing with AI, which promised writing that is clearer, more insightful and unmistakably yours.'
 - question: 'Can a Galascribe author schedule posts?'
   answer: 'Yes. Staggered release lets an author write several posts at once and have them go out on dates they choose, instead of all at once.'
-- question: 'Does Galascribe judge the quality of writing?'
-  answer: 'Not yet. The founder has ideas about how to measure quality but will not claim any of them until they are tested on real writers and proven to work.'
 updatedAt: '2026-11-25T18:00:00.000Z'
 createdAt: '2026-10-29T06:19:21.000Z'
 slug: three-hours-on-x-and-the-video-that-gave-galascribe-its-direction
@@ -56,8 +54,6 @@ Here is what that means in the product today, without dressing it up:
 - **Posts can arrive on a schedule.** Staggered release lets an author write several posts at once and have them go out on dates they choose, instead of all at once.
 - **We practise the pace ourselves.** This blog publishes two posts a week, Sunday and Friday. Not because we can't write more, but because nobody needs more from us than that.
 
-What it does not do yet is judge quality. I have ideas about how to measure it and what to lift up or push down, but I won't claim any of them until they're tested on real writers and proven to work. A platform that says it rewards quality and can't show how is just another marketing line.
-
 ## How I drifted
 
 Building a product pulls you towards whatever is easiest to explain. For a while our pitch was "Articles from your videos, on a website you own." It described one feature well. It was also narrow, and it didn't give anyone much reason to try us. Worse, it had quietly moved me away from why I started. That line is about producing more content faster, with AI doing the work and the person tidying up after it. I set out to do the opposite: to help people's own work, and let AI serve it.
@@ -74,7 +70,7 @@ That phrase stayed with me, and it's where our new line comes from. We changed w
 
 The debt is plain, and I'd rather say so than pretend we got there alone.
 
-His VOICE steps changed how we work too. This post was written that way: I was interviewed one question at a time about what actually happened, my answers were checked against our own code and records, and every claim about the product that couldn't be verified was cut. Further out, I'd like Galascribe to offer authors a VOICE-style review of their own drafts. That is a plan, not a feature, and it will stay a plan until it's built and tested.
+His VOICE steps changed how we work too. This post was written that way: I was interviewed one question at a time about what actually happened, my answers were checked against our own code and records, and every claim about the product that couldn't be verified was cut.
 
 ## What I believe
 
@@ -88,7 +84,7 @@ The difference comes down to a few things:
 - **Ordinary is fine.** A moderate, simple post that teaches one person one useful thing is a good post. Not every piece has to perform.
 - **Try things anyway.** I'd rather encourage people to be a little shameless, publish the idea, and see what happens, than wait until it's perfect.
 
-None of this asks writers to give up reach. Post your links wherever your readers are. We are just not going to build another place that rewards stunts over substance. We are not trying to please every audience either. A handful of readers and writers at first is enough, if a few of them spend one fewer evening the way I spent that one in July.
+None of this asks writers to give up reach. Post your links wherever your readers are. We are just not going to build another place that rewards stunts over substance. We are not trying to please every audience either.
 
 ## Where this leaves us
 

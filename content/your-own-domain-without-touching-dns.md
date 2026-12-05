@@ -92,7 +92,7 @@ The first deploy of the fix did not move the blog. Production held rows in state
 
 The mechanics apply to any GitHub Pages project site, with or without us.
 
-1. GitHub redirects the github.io address to your custom domain as soon as the domain is set, before the certificate arrives. If your site is served under the repository name, change your generator's base address at the same time, or your asset paths will 404 on the new domain.
+1. GitHub redirects the github.io address to your custom domain as soon as the domain is set, before the certificate arrives. If your site is served under the repository name, change your generator's base address at the same time.
 2. Keep Cloudflare records set to DNS only (the grey cloud) until GitHub has issued the certificate.
 3. Budget up to 24 hours for the certificate, and treat a "new certificate" notice after adding `www` as routine.
 4. After the address changes, publish once and open the site in a fresh browser.

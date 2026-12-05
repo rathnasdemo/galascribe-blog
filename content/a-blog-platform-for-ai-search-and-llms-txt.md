@@ -16,7 +16,7 @@ tags:
 status: draft
 publishAfter: '2026-12-16'
 createdAt: '2026-11-25T18:00:00.000Z'
-summary: Every Galascribe site publishes llms.txt, llms-full.txt, a sitemap, robots.txt and structured data, so crawlers and assistants can read it. We cannot promise that any AI assistant or search engine will cite a page, and nobody honestly can. Whatever platform you pick, the files are only a way to be read, not a way to be chosen.
+summary: Every Galascribe site publishes llms.txt, llms-full.txt, a sitemap, robots.txt and structured data, so crawlers and assistants can read it. We cannot promise that any AI assistant or search engine will cite a page, and nobody honestly can. The files are only a way to be read, not a way to be chosen.
 faq:
 - question: 'What is llms.txt?'
   answer: 'A Markdown file at the root of a site, in the llmstxt.org layout, that gives language-model assistants an index of the site. A companion llms-full.txt can carry the full text of every article.'
@@ -64,7 +64,7 @@ You do not write any of this by hand. It is generated when your site is built.
 
 Whether an assistant reads the file, whether it quotes you, and what it says when it does. We make no claim about what any search engine or assistant rewards. We write posts that answer one question plainly, and we publish the files so they are available. That is the whole of the method.
 
-## Do it yourself or Galascribe?
+## A generator you run, next to Galascribe
 
 | | Static site generator you run | Galascribe |
 | --- | --- | --- |
@@ -72,12 +72,6 @@ Whether an assistant reads the file, whether it quotes you, and what it says whe
 | Sitemap and robots.txt | You configure them | Generated for every site |
 | Structured data | You add it to your templates | Generated for every site |
 | Promise of being cited | None | None |
-
-## Who should not pick Galascribe?
-
-If your reason is a guarantee of citations or ranking, no platform can give you one, and you should be wary of any that does.
-
-If you want to charge readers through your blog, you cannot do that through Galascribe. If you want a large plugin ecosystem, another product is the better fit; our [choosing blog publishing software page](https://app.galascribe.com/best-blog-publishing-software) says which to consider for which need.
 
 ## How do I try it?
 

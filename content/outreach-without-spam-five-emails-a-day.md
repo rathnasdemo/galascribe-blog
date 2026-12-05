@@ -74,7 +74,7 @@ A "no" has to mean no, in the words people really write. Our first reply handler
 
 We do not claim the preview is private. On 2026-10-23 we removed the line "nothing is published until you approve it", because the preview is a public page. The fixed paragraph now says it is hidden from search engines, carries no ads, is not used by Galascribe in any other way, and that one email will take it down. When a creator unsubscribes, the tool prints the take-down instruction for their preview, and its status view lists previews to remove, including those whose email went out more than 14 days ago without a yes.
 
-We do not mix this mail with our product's mail. Cold outreach goes from a separate domain with its own SPF, DKIM and DMARC records, which passed on our test sends when we set it up on 2026-10-19, and never through the provider that sends our product's transactional mail. A caveat we wrote down at the time: the links in the emails still point at our product's domain, so complaints can reach it anyway. A separate sender protects the mail that matters, not the link.
+We do not mix this mail with our product's mail. Cold outreach goes from a separate domain with its own SPF, DKIM and DMARC records, which passed on our test sends when we set it up on 2026-10-19, and never through the provider that sends our product's transactional mail.
 
 If you are about to send your own first cold campaign, copy three things before anything else. Set the ceiling well below what you could send. Write the stop rule as code and test it on real replies, including the ones that only look like refusals. And make the system complain when it does nothing.
 

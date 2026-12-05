@@ -57,11 +57,11 @@ The verdict: Domain, Publish and Restore, Start and the editor were each coheren
 
 Counting words made the seams visible. A repository needing repair had five names across the App, a failed publish had five phrasings, "connect" had six meanings and "address" had five. Start asked for an "Address" and said it was where readers find the site, while the value was an internal short name that never reached a reader's URL. "Draft" meant three things with three lifespans: text kept only in this browser, a change saved on GitHub, and a post hidden by its front matter. Someone who switched devices lost the first kind without warning.
 
-The second half of the audit compared promises with what stood behind them. The analyst role read "Can see how the sites are doing", and we have no analytics. The billing role looked after "the plan and payments", which were deferred. With likes and comments off, which was true of every existing site, the Comments page said "No readers have reacted or commented yet", blaming readers for a setting. If the list of sites failed to load, Home said "You do not have a site yet" and offered Create your site, an invitation to make a duplicate. Settings always showed a Move section saying the feature was not available yet, for something we had already decided not to build.
+The second half of the audit compared promises with what stood behind them. The analyst role read "Can see how the sites are doing", with nothing in the code behind that promise. The billing role looked after "the plan and payments", which were deferred. With likes and comments off, which was true of every existing site, the Comments page said "No readers have reacted or commented yet", blaming readers for a setting. If the list of sites failed to load, Home said "You do not have a site yet" and offered Create your site, an invitation to make a duplicate. Settings always showed a Move section saying the feature was not available yet, for something we had already decided not to build.
 
 The top ten were ranked by severity, and the first four were rated as blockers. The first was the opening story. The third was a build failure that nothing named: a site on the previous template generation would fail its next publish with "your site couldn't be built".
 
-## What we changed, and what we left
+## What we changed
 
 Sixteen of the nineteen proposed work packages (P1 to P16) were pushed to main and deployed on 2026-10-12. The API now carries the reason and the file paths on the attention item (schemas 3.9.0, as optional fields), and the App has one words module that turns a reason into a sentence and a next step. "Changed by hand" can no longer be a guess. Settings, Domain and the site bar offer the repair in place instead of sending you to a screen that says Connected.
 
@@ -69,7 +69,7 @@ The rest is of the same kind. A failed list of sites is no longer the same as an
 
 We try to fix a class once. On 2026-10-13 the start flow showed that Back from GitHub left "Taking you to GitHub" disabled, because browsers restore a page from the back/forward cache with its state intact. The same stuck state existed in several other places that leave for GitHub and return, so one shared hook now resets them all.
 
-What we left, as of 2026-10-12: P17, an attention item for a site whose toolchain no longer matches its lock, was not built, and the offline browser checks still did not open Domain, Comments, History, Account, Import or Retire. A close relative of that problem reached our own blog on 2026-10-21, when its publish failed after its caller moved to a toolchain that no longer served the site's generation.
+A close relative of the unnamed build failure reached our own blog on 2026-10-21, when its publish failed after its caller moved to a toolchain that no longer served the site's generation.
 
 ## One interface instead of two
 

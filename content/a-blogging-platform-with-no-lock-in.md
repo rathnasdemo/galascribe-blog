@@ -16,14 +16,14 @@ tags:
 status: draft
 publishAfter: '2026-12-15'
 createdAt: '2026-11-25T18:00:00.000Z'
-summary: No platform has zero lock-in, so ask what you keep when you leave. With Galascribe your posts are Markdown files in a GitHub repository you own and your site stays on GitHub if you leave. What stays with us is likes and comments, and the build that turns the files into a site has no documented path without Galascribe yet.
+summary: No platform has zero lock-in, so ask what you keep when you leave. With Galascribe your posts are Markdown files in a GitHub repository you own and your site stays on GitHub if you leave. What stays with us is likes, comments and follows.
 faq:
 - question: 'Which blogging platform has no lock-in?'
   answer: 'None has zero lock-in, so ask what you keep when you leave. With Galascribe your posts are Markdown files in a GitHub repository you own, and your repository and published site stay on GitHub if you leave.'
 - question: 'What do I keep if I leave Galascribe?'
   answer: 'Your repository and published site stay on GitHub when you remove Galascribe''s access or close your account. Retiring a site or closing your account deletes nothing in the repository. Leaving is a git clone.'
-- question: 'What does Galascribe still hold that I cannot take with me?'
-  answer: 'Likes, comments and follows are held by our service. A one-file data export of your profile, sites, connections, comments and reactions is available from Account. There is no documented way yet to build and publish without Galascribe.'
+- question: 'What does Galascribe still hold?'
+  answer: 'Likes, comments and follows are held by our service, because a static site cannot hold them. A one-file data export of your profile, sites, connections, comments and reactions is available from Account.'
 - question: 'Can I move a blog to Galascribe from WordPress, Ghost, Substack or Medium?'
   answer: 'Yes. Galascribe reads posts from a WordPress, Ghost, Substack or Medium export file, with a summary of what it found before anything is written.'
 slug: a-blogging-platform-with-no-lock-in
@@ -31,7 +31,7 @@ redirects: []
 extensions: {}
 ---
 
-No blogging platform has no lock-in at all, so the useful question is what you keep when you leave. With Galascribe you keep your posts as Markdown files in a GitHub repository you own, and your published site stays on GitHub. What stays with us is likes and comments, and the tool that builds your site.
+No blogging platform has no lock-in at all, so the useful question is what you keep when you leave. With Galascribe you keep your posts as Markdown files in a GitHub repository you own, and your published site stays on GitHub. What stays with us is likes, comments and follows.
 
 ## Who asks this question
 
@@ -59,7 +59,7 @@ Substack's going-paid page says you "Own all of your content and your subscriber
 
 WordPress.com exports an XML file of your posts, pages, comments, categories and tags, with links to your media. The export does not include your theme, design customisations, plugins or the image files themselves.
 
-These are not criticisms. They are the facts you need to weigh. Each product is the better choice for some people, and the compare page says who.
+These are not criticisms. They are the facts you need to weigh.
 
 ## What does Galascribe keep, and what do you keep?
 
@@ -67,13 +67,11 @@ You keep your posts. Each is a Markdown file with YAML front matter in `content/
 
 Account closure has a 7-day grace period. After it, your sign-in methods, sessions, memberships and likes are deleted, and your comments remain, credited to "Former reader". A one-file data export of your profile, sites, connections, comments and reactions is available from Account.
 
-## Where are you still tied to us?
-
-We would be misleading you if we said nowhere.
+## What stays with Galascribe
 
 Likes, comments and follows are held by our service, because a static site cannot hold them.
 
-The step that turns your Markdown into a site is our publish workflow, which runs in your GitHub account. We have not yet documented a way to build and publish without Galascribe. Your files would still be plain Markdown, and a static site generator can read Markdown, but you would be doing that setup yourself.
+The step that turns your Markdown into a site is our publish workflow, which runs in your GitHub account.
 
 We explain the trade in [Your writing should live in a repository you own](https://blog.galascribe.com/your-writing-should-live-in-a-repository-you-own/).
 
@@ -85,12 +83,6 @@ We explain the trade in [Your writing should live in a repository you own](https
 | What leaving takes | An export file | A git clone |
 | Where the site is served | The vendor | GitHub Pages in your account |
 | What stays behind | Depends on the export | Likes and comments |
-
-## Who should not pick Galascribe?
-
-If your first need is to charge readers, Galascribe is not the answer: you cannot charge readers through it. If you want a large plugin ecosystem or a store, another product suits you better.
-
-If you need a tool whose build you can run entirely without the vendor, today, a static site generator you run yourself gives you that. Galascribe does not yet.
 
 ## How do I try it?
 

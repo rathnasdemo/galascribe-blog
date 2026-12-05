@@ -69,12 +69,6 @@ No, but you will pick it up. The preview shows the result as you type, so you ca
 
 Both ways work on the same repository, so the files stay yours whichever way you edit. A push you make by hand is safe, but it does not publish anything by itself.
 
-## Who should not pick Galascribe?
-
-If your whole team lives in git and wants every change to go through a pull request, you may find the app's editor gets in your way, and a plain static site generator will suit you better.
-
-If you want to charge readers through your blog, Galascribe does not do that: you cannot charge readers through it.
-
 ## How do I try it?
 
 Open [app.galascribe.com](https://app.galascribe.com/) and sign in with GitHub. The Free plan is $0 for one site and one collaborator, and the [pricing page](https://app.galascribe.com/pricing) lists Basic ($12 a month or $96 a year) and Pro ($149 a month or $1,188 a year). If you want to see how it compares with other products before you start, the [compare page](https://app.galascribe.com/compare) sets Galascribe beside Ghost, Substack and WordPress, with sources.

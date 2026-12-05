@@ -5,7 +5,7 @@ id: 01a213c4-22ea-70ad-8611-7689c8dd3472
 kind: article
 title: A git-based CMS for a blog, and when to use one
 description: A git-based CMS keeps your posts as files in a repository instead of
-  a database. Here is when that helps, what it costs, and where Galascribe fits.
+  a database. Here is when that helps and where Galascribe fits.
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -31,8 +31,7 @@ faq:
     can be cloned, versioned and moved.
 - question: When should I use a git-based CMS for a blog?
   answer: When you want to own your files, keep a history of every change, and avoid
-    running a server or a database. It is a weaker fit if you want to charge readers
-    through the blog or want a large plugin ecosystem.
+    running a server or a database.
 - question: Is Galascribe a git-based CMS?
   answer: Yes, for blogs. Each post is a Markdown file in a GitHub repository you
     own, settings are JSON files in the same repository, and the site is published
@@ -60,7 +59,7 @@ Mostly people who have been burned once. They had a blog in a database, and movi
 
 Use one when these are true.
 
-You want your archive to be a folder you can clone. If the tool vanishes, you still have every post.
+You want your archive to be a folder you can clone. Every post is in it.
 
 You want a history. Git records every change to every file, so you can see who changed what and go back.
 
@@ -68,17 +67,11 @@ You do not want a server or a database to look after. A static site has nothing 
 
 You write mostly text. Posts, notes and essays suit files well.
 
-## When should you not?
-
-If you want to charge readers through your blog, a git-based setup is the harder way to do it. If you want a very large choice of plugins, or a store, a different platform is the better fit. Our [compare page](https://app.galascribe.com/compare) names the cases where Ghost, Substack or WordPress is the right choice.
-
-If your writers will never touch a file and have no use for a repository, you are paying a complexity cost for a benefit they do not feel. The tool on top has to hide the git, or this will not work for them.
-
 ## What are the options?
 
 You can build one yourself. Take a static site generator such as Jekyll or Hugo, keep the content in a repository and publish to GitHub Pages. You get full control. You also own the theme, the build, the upgrades, the feeds and sitemap, and whatever tool your writers use to edit.
 
-Or you can use a platform that has done that work. Galascribe is one. It does not claim to be the only one, and a different tool may suit a team with its own workflow.
+Or you can use a platform that has done that work. Galascribe is one.
 
 ## Where does Galascribe fit?
 

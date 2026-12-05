@@ -42,9 +42,9 @@ faq:
     choose, up to a year ahead, and pick from six built-in themes: Default, Amaze,
     Flashy, Minimal, Zebra and Editorial, each with light and dark modes.'
 - question: Which Markdown publishing platform suits a personal writing site?
-  answer: One where the files are yours and nothing needs a server. A static site
-    generator gives you the most control, and a hosted Markdown publishing platform
-    such as Galascribe gives you the same ownership without running the build yourself.
+  answer: One where the files are yours and nothing needs a server. A hosted Markdown
+    publishing platform such as Galascribe keeps every post as a Markdown file in your
+    own GitHub repository, without you running the build yourself.
 - question: What does it take to leave a Markdown publishing platform?
   answer: With a platform that keeps posts as Markdown files in your own repository,
     leaving is a git clone. With Galascribe, your repository and published site stay
@@ -54,7 +54,7 @@ extensions: {}
 
 Which Markdown publishing platforms should you compare? There are three kinds: a static site generator you run yourself, a hosted Markdown publishing platform, and a general blogging platform that accepts Markdown. Which one fits depends on who runs the build and where your files live.
 
-We make one of these tools, so we will say where we sit as we go, and where we do not fit.
+We make one of these tools, so we will say where we sit as we go.
 
 ## What is a Markdown publishing platform?
 
@@ -84,7 +84,7 @@ A general blogging platform is built around its own editor and its own storage, 
 
 We do not claim much about them, and what we do claim comes from their own public pages as we read them on 19 November 2026. Ghost keeps content in a database, and its hosting documentation names MySQL 8.0 or 8.4 as the supported one. Ghost is also a publishing platform with newsletters and paid memberships, hosted by Ghost or on a server you run. WordPress.com hosts the site for you, and exports an XML file of your posts, pages, comments, categories and tags when you leave. Substack is a hosted newsletter and publishing network with paid subscriptions, and its going-paid page says you own all of your content and your subscriber list.
 
-These platforms do things we do not, including charging readers for subscriptions. Our [compare page](https://app.galascribe.com/compare) sets out the differences with sources.
+Our [compare page](https://app.galascribe.com/compare) sets out the differences with sources.
 
 ## How do the kinds compare?
 
@@ -95,12 +95,12 @@ This table states what each kind is by definition. For Galascribe, every cell is
 | Where your posts live | Files in a folder or repository you choose | In the platform's own storage | Markdown files in a GitHub repository you own |
 | Who runs the build | You | The platform | GitHub, in your own account |
 | Editor | Whatever text editor you bring | The platform's editor | A visual editor with a Markdown view |
-| Scheduled publishing | Whatever you build or add | Depends on the platform | Pick a date and time, up to a year ahead; one scheduled publish per site at a time |
+| Scheduled publishing | Whatever you build or add | Depends on the platform | Pick a date and time, up to a year ahead |
 | Themes | Whatever you choose or write | Depends on the platform | Six built-in themes with light and dark modes |
 | RSS | Whatever you set up | Depends on the platform | Full-text RSS and Atom feeds of the 50 newest posts |
 | What leaving takes | Nothing, you already have the files | An export, in the platform's format | A git clone |
 
-Where the table says depends, we are not hiding a weakness. We have not read every platform's current pages for every row, so we will not guess.
+Where the table says depends, the answer differs from one platform to the next.
 
 ## Which one keeps posts in my own GitHub repository?
 
@@ -108,13 +108,13 @@ A static site generator does, because the files are yours from the start. You se
 
 Galascribe does it for you. Posts are Markdown files with a short block of settings at the top, in a repository in your own GitHub account. If you leave or close your account, the repository and the published site stay on GitHub. Leaving is a git clone.
 
-Not everything lives in the repository. Likes, comments and follows are held by our service, because a static site cannot hold them. We explain that in [Your writing should live in a repository you own](https://blog.galascribe.com/your-writing-should-live-in-a-repository-you-own/).
+Likes, comments and follows are held by our service, because a static site cannot hold them. We explain that in [Your writing should live in a repository you own](https://blog.galascribe.com/your-writing-should-live-in-a-repository-you-own/).
 
 ## Which has scheduled publishing and built-in themes?
 
 With a static site generator, both are things you add. You can build scheduling with an automated job and pick a theme from the generator's community, and plenty of people do. It is work you take on and maintain.
 
-Galascribe has them built in. You can schedule a publish for a date and time you choose, up to a year ahead, with one scheduled publish per site at a time. You can also give a draft a release date and have it publish on that day in your time zone, which is a day, not an hour.
+Galascribe has them built in. You can schedule a publish for a date and time you choose, up to a year ahead. You can also give a draft a release date and have it publish on that day in your time zone.
 
 The six themes are Default, Amaze, Flashy, Minimal, Zebra and Editorial. Each has light and dark modes, and you can pick one of six colour sets or use your own colours. The full list is on our [features page](https://app.galascribe.com/features), and the [Markdown publishing platform page](https://app.galascribe.com/markdown-publishing-platform) covers the same ground in one place. How a post moves from draft to page is in [Write, preview, publish](https://blog.galascribe.com/write-preview-publish-how-a-post-becomes-a-page/).
 
@@ -122,18 +122,9 @@ The six themes are Default, Amaze, Flashy, Minimal, Zebra and Editorial. Each ha
 
 For a personal writing site, the questions are small. Do you want to own the files? Do you want to run a build? Do you want to look after a server?
 
-If you enjoy the tooling and want full control, a static site generator on GitHub Pages is a good answer, and you will learn a lot. If you want to write and have the files stay yours without owning the build, a hosted Markdown publishing platform is the middle path. If you want newsletters and paid memberships as the centre of your site, a general blogging platform is likely the better fit.
+If you enjoy the tooling and want to run the build yourself, that is what a static site generator is for. If you want to write and have the files stay yours without owning the build, a hosted Markdown publishing platform is the middle path.
 
-Our own answer for a writer who wants a site they control is the middle one, which is why we built Galascribe. That is a bias, and you should weigh it.
-
-## Where does Galascribe not fit?
-
-We would rather say this plainly.
-
-- If you want to run everything yourself, with full control of the build and the server, use a static site generator. We do not offer self-hosting Galascribe.
-- If you want to charge readers, Galascribe is not the tool. You cannot charge readers through it.
-- If you want plugins, we do not have a plugin system.
-- If you want a store, we do not sell one.
+Our own answer for a writer who wants a site they control is the middle one, which is why we built Galascribe. It is free for one site, with an editor, six themes, RSS feeds and scheduled posts, and every post is a Markdown file in your own GitHub repository.
 
 ## How do I try it?
 

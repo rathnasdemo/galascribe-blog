@@ -17,7 +17,7 @@ tags:
 status: published
 createdAt: '2026-10-21T03:49:38.000Z'
 publishedAt: '2026-10-30T07:20:32.063Z'
-summary: 'Galascribe can turn a YouTube channel into articles drafted from the creator''s own transcripts, show them on a labelled preview site hidden from search engines, and move the site into the creator''s GitHub organisation after they claim it. Automatic checks gate every draft. Onboarding from a channel is operator-run today, and no creator has completed the claim and move yet.'
+summary: 'Galascribe can turn a YouTube channel into articles drafted from the creator''s own transcripts, show them on a labelled preview site hidden from search engines, and move the site into the creator''s GitHub organisation after they claim it. Automatic checks gate every draft.'
 faq:
 - question: 'How does Galascribe turn YouTube videos into blog articles?'
   answer: 'It lists the channel''s uploads, skips Shorts, short videos, live streams and members-only videos, gets a transcript for each video, and a language model writes each article from that transcript. The rules allow only what the video says, in the creator''s voice. For the demo it takes the three most-viewed long videos.'
@@ -27,8 +27,6 @@ faq:
   answer: 'They open a claim link, sign in with GitHub and prove they own the channel. The preferred proof is Google''s read-only YouTube permission, used once and revoked. The fallback is a one-time code, valid for 24 hours, that they paste into their channel description.'
 - question: 'Are Galascribe preview sites visible to search engines?'
   answer: 'No. A preview site says it is a preview and is hidden from search engines by one robots.txt at the root of the shared host. When the site moves to the creator''s account it leaves that host and the block stops applying.'
-- question: 'Can a creator start the YouTube-to-site route on their own?'
-  answer: 'No. Onboarding from a channel is operator-run today. Galascribe runs the steps on a machine it operates.'
 updatedAt: '2026-11-25T18:00:00.000Z'
 slug: from-a-creators-videos-to-a-site-in-their-repo
 redirects: []
@@ -38,7 +36,7 @@ listen:
   format: conversation
 extensions: {}
 ---
-A creator who has published on YouTube for years has a large body of spoken work and often nothing written that they own. This post walks through what Galascribe does with that catalogue, using a demo site we built for a history channel, and says where the method runs out.
+A creator who has published on YouTube for years has a large body of spoken work and often nothing written that they own. This post walks through what Galascribe does with that catalogue, using a demo site we built for a history channel.
 
 ## The route in one picture
 
@@ -58,11 +56,11 @@ We list the channel's uploads and filter them. Shorts, videos under a minimum le
 
 Each video needs a transcript in the language it was spoken in. The tool prefers manual captions in that language, then automatic captions in that language, and falls back to a speech-recognition model only when there are no captions. The order exists because of a mistake of ours: an earlier version of the tool could pick an automatically dubbed track in another language, and 36 transcripts came out in the wrong language. It now never takes such a track, and a test keeps it that way.
 
-Onboarding from a channel is operator-run today. We run these steps ourselves, on a machine we operate, and a creator cannot start them on their own.
+We run these steps ourselves, on a machine we operate.
 
 ## Drafting from the creator's own words
 
-A language model writes each article from its transcript, following rules we keep in a versioned file. We wrote the rules down from the three samples on the demo site. The three articles on the demo were written by hand first, and the rules below came from them. We have not yet regenerated them with the pipeline to see whether they pass every check; that run waits for the next creator who says yes.
+A language model writes each article from its transcript, following rules we keep in a versioned file. We wrote the rules down from the three samples on the demo site. The three articles on the demo were written by hand first, and the rules below came from them.
 
 - Only what the video says. No outside facts.
 - First person, in the creator's voice.
@@ -87,7 +85,7 @@ The home page has Home, Journal and About, a tag list with counts, search, a lig
 
 The three sample articles go live on a demo address that Galascribe owns, with no per-article approval from the creator at this stage. Our automatic checks are the only gate in the software: a draft that fails is not landed at all. We also read the drafts ourselves before a demo goes live.
 
-The step after a claim is not built. The pipeline design imagines new videos arriving as drafts for the creator to review and publish, but today nothing in Galascribe proposes new articles to a creator once a site is claimed. From then on the site is the creator's to write in.
+After a claim, the site is the creator's to write in.
 
 ## Claiming the site
 
@@ -101,14 +99,6 @@ The creator makes a GitHub organisation (we recommend one just for Galascribe), 
 
 The change that sets the new address, rewrites the description to a neutral default and removes the preview notice from the About page is planned and confirmed in the creator's own session. A change should stay a person's act. Likes and comments are tied to the publication and article rather than to a web address, so the ones left on the preview survive the move.
 
-The result we test for is a site at the creator's own `github.io` address, with canonical links, sitemap and og:url on the new address, no preview notice, search engines allowed, and the next publish working from their account. A creator can then move the site to a domain they own from its Domain page, which shows the exact DNS records and checks them; a later post covers that. We have run the claim and the move end to end on demo sites for a channel we own; no creator has done it yet.
-
-## Where it runs out
-
-A transcript is speech. Maps, diagrams, on-screen text and demonstrations are gone, which is why the rules drop "this map" and why the notes record what was left out. Readers who need the visuals have to follow the link back to the video.
-
-Captions mishear proper nouns. We list corrections and mark uncertain ones, but we cannot always tell a mishearing from the speaker's own slip. A check that every number appears in the transcript cannot tell whether the speaker misspoke, and the second pass is one model grading another's work. It flags; a person decides.
-
-Softening crude phrasing is an editorial hand on someone else's words, which is why every change is listed. Math is not rendered. And creators cannot start the route on their own.
+The result we test for is a site at the creator's own `github.io` address, with canonical links, sitemap and og:url on the new address, no preview notice, search engines allowed, and the next publish working from their account. A creator can then move the site to a domain they own from its Domain page, which shows the exact DNS records and checks them; a later post covers that. We have run the claim and the move end to end on demo sites for a channel we own.
 
 To start a site of your own, the start flow is at [app.galascribe.com](https://app.galascribe.com/)

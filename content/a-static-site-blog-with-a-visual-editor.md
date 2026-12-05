@@ -25,7 +25,7 @@ faq:
 - question: 'Can I preview a post on a phone before I publish it?'
   answer: 'Yes. Galascribe previews a post on desktop and on a phone before you press Publish.'
 - question: 'Can I schedule posts on a static site blog?'
-  answer: 'Yes. In Galascribe you can set one post for an exact time, or give each draft its own day.'
+  answer: 'Yes. In Galascribe you give each draft its own release day, and it goes live on that day.'
 slug: a-static-site-blog-with-a-visual-editor
 redirects: []
 extensions: {}
@@ -51,7 +51,7 @@ The other route is an app that supplies the editor and keeps the files in a repo
 
 ## What does the editor give you?
 
-Live preview while you type, drafts, and scheduled release. You can preview a post on desktop and on a phone before it goes out. You can set one post for an exact time, or give each draft its own day. There are also tags and series, RSS and Atom feeds, a sitemap, and site search, which the site ships without you adding them.
+Live preview while you type, drafts, and scheduled release. You can preview a post on desktop and on a phone before it goes out. You give each draft its own release day, and it goes live on that day. There are also tags and series, RSS and Atom feeds, a sitemap, and site search, which the site ships without you adding them.
 
 We describe the path from the editor to the page in [Write, preview, publish: how a post becomes a page](https://blog.galascribe.com/write-preview-publish-how-a-post-becomes-a-page/).
 

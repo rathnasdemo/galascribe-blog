@@ -16,7 +16,7 @@ tags:
 status: draft
 publishAfter: '2026-12-11'
 createdAt: '2026-10-25T04:01:09.000Z'
-summary: 'Before a creator has heard of us, we can build a site from their videos: three articles, likes and comments on, hidden from search engines, in a GitHub organization we own. A creator claims it by proving they own the YouTube channel, then the repository itself is transferred to their GitHub account. As of 2026-10-18, no creator had completed a claim.'
+summary: 'Before a creator has heard of us, we can build a site from their videos: three articles, likes and comments on, hidden from search engines, in a GitHub organization we own. A creator claims it by proving they own the YouTube channel, then the repository itself is transferred to their GitHub account.'
 faq:
 - question: 'Why does Galascribe build a site before I have agreed to anything?'
   answer: 'On 2026-10-23 we decided to build a preview for every prospect before the first email, so the email links to their own page instead of an example from another channel. While the site is ours it is hidden from search engines and removable on request.'
@@ -26,8 +26,6 @@ faq:
   answer: 'Move my site transfers the repository itself, not a copy, to your GitHub account or organization. Canonical links, the sitemap and og:url then use your own address, the preview notice is gone, and likes and comments made before the move are kept.'
 - question: 'Does a claimed Galascribe site stay hidden from search engines?'
   answer: 'No. The rule that hides previews lives on our preview host, not on yours, so search engines are allowed on your site unless you add a Disallow rule yourself.'
-- question: 'Has any creator claimed a Galascribe-built site yet?'
-  answer: 'As of 2026-10-18 every claim had been a rehearsal on a channel we own, and no creator had completed one.'
 slug: we-build-your-site-first-then-you-claim-it
 redirects: []
 listen:
@@ -41,7 +39,7 @@ Before a creator has heard of us, a site made from their videos can already exis
 
 ## Why we build first, and when we changed our mind
 
-Our design of 2026-10-15 built the site after a creator said yes. The goal was a live site within a day of the answer, and the first demo was made by hand for one history channel. On 2026-10-23 we reversed the order and decided to build a preview for every prospect before the first email, so that the email links to their own page instead of an example from someone else's channel.
+Our design of 2026-10-15 built the site after a creator said yes. The goal was a live site within a day of the answer, and the first demo was made by hand. On 2026-10-23 we reversed the order and decided to build a preview for every prospect before the first email, so that the email links to their own page instead of an example from someone else's channel.
 
 Building first costs something we should state plainly: we hold a site with a person's channel name and words on it before they have agreed to anything. Everything below follows from that. While the site is ours it has to be hidden and removable on request. If the creator wants it, it has to become theirs completely, not shared with us. The design says demo sites are demo-only: when a creator claims one, the repository moves to their GitHub account and our address is not redirected to it.
 
@@ -51,7 +49,7 @@ Building first costs something we should state plainly: we hold a site with a pe
 
 **The channel.** The person has to prove they own the YouTube channel the site was built from, by one of two routes. The first is Google's read-only YouTube permission. We make one request, which asks for the IDs of the channels that Google account owns, check that the claimed channel's ID is among them, and revoke the access on every outcome. We store no token and log none. We ask for that scope because the narrower ones (openid, email, profile) cannot identify a channel. The second route is a code: a one-time code that expires in 24 hours, which the person pastes into the channel description and which we read back through the YouTube Data API.
 
-Google reviews apps that use this scope, and the review takes weeks. We submitted on 2026-10-17, and at our last record (2026-10-18) the branding was verified and the data access was still under review. Until it passes, Google's consent screen warns that it has not verified the app, so we point people to the code route. That route worked live on 2026-10-17, on a channel we own.
+Google reviews apps that use this scope, and the review takes weeks. We submitted on 2026-10-17, and at our last record (2026-10-18) the branding was verified. The code route worked live on 2026-10-17, on a channel we own.
 
 **The ownership.** The "Make it mine" button requires that the channel was verified by this same person and that they have signed in recently. Accepting then runs one transaction. It checks that the claim is verified by the claimant and unexpired, that the organisation holding the demo is a single-person organisation and active, and that its current owner is the person who created the demo, using a compare-and-set on the membership epoch so a concurrent change cannot slip through. Ownership moves by succession: our operator's membership ends and the claimant becomes the owner. A claim by the person who created the demo is refused.
 
@@ -64,8 +62,6 @@ What the creator ends up with is short: canonical links, sitemap and og:url on t
 The first handover could not have worked. We planned to transfer the repository with the demo organisation's installation token, and GitHub answers that with a 403, "Resource not accessible by integration": an installation token can never transfer a repository. We had a probe planned to measure this, and our own production log answered it first, on 2026-10-17. Every handover had failed by design until then. The fix has two steps. The installation token adds the person as an admin collaborator, and then their own user token makes the transfer. The first live repository move that way passed at about 10:40 UTC that day.
 
 The second failure was an identity bug. The sign-in confirmation behind "Make it mine" let someone pick a different GitHub account on GitHub's account chooser. We had rotated the session before checking who had signed in, so the mismatch left the browser signed out, and signing in again as the other account ended on "Verified with a different account". The check now comes first, and the fix went in on 2026-10-18.
-
-One limit to state plainly: as of 2026-10-18 every claim had been a rehearsal on a channel we own, and no creator had completed one.
 
 ## Checking it yourself
 

@@ -59,7 +59,7 @@ We describe the path from the editor to the page in [Write, preview, publish: ho
 
 Reader features. Likes, comments and follows cannot live in static files, so they call Galascribe. Everything else, including every page and every post, is served from GitHub Pages, so your pages stay up even when Galascribe is down. If our service is unavailable, readers can still read; they cannot like or comment until it is back.
 
-## Do it yourself or Galascribe?
+## A generator you run, next to Galascribe
 
 | | Static site generator you run | Galascribe |
 | --- | --- | --- |
@@ -68,14 +68,6 @@ Reader features. Likes, comments and follows cannot live in static files, so the
 | Scheduling | You build it | Per post, by date and time |
 | Reader likes and comments | You find a separate service | Included, held by us |
 | Output | Static files | Static files on GitHub Pages |
-
-## Who should not pick Galascribe?
-
-If you want a drag-and-drop page builder for any kind of site, a blog platform is the wrong tool. Galascribe is for blogs.
-
-If you want to own the whole stack, including how likes and comments are stored, you will want to build that part yourself.
-
-If you want to charge readers through your blog, you cannot do that through Galascribe. The [best blog publishing software page](https://app.galascribe.com/best-blog-publishing-software) says which products to consider for which need.
 
 ## How do I try it?
 

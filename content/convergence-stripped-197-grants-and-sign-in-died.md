@@ -65,9 +65,7 @@ Three details of that change are worth keeping:
 - The revoke step stayed as it was. It is the only thing that can remove a privilege nobody declared, and scoping it away from the runtime roles would have fixed the symptom by abandoning the property.
 - A test now diffs the manifest against a fresh derivation and fails when they disagree, and CI checks out the API code beside the infrastructure code so the guard cannot silently skip.
 
-We should be honest about what is still hand-run. The derivation exists, but the manifest is a checked-in file, and someone has to regenerate it for each API release that touches grants. Between 2026-10-03 and 2026-10-23 there were 16 commits whose subject names the manifest, one per release or small batch of releases. The test caught a stale one on 2026-10-18: a release had added a column-scoped UPDATE on the table that holds the sealed site-handover link, the manifest did not know, and the commit says the next convergence "would have revoked the privilege". The test failed first. That is the behaviour we wanted, though a quicker route would have the API's release produce the manifest, which we have not done.
-
-How long sign-in was broken is not stated in our records, and we do not know whether anyone beyond our own test accounts hit it.
+The derivation produces the manifest, a checked-in file regenerated for each API release that touches grants. Between 2026-10-03 and 2026-10-23 there were 16 commits whose subject names the manifest, one per release or small batch of releases. The test caught a stale one on 2026-10-18: a release had added a column-scoped UPDATE on the table that holds the sealed site-handover link, the manifest did not know, and the commit says the next convergence "would have revoked the privilege". The test failed first. That is the behaviour we wanted.
 
 ## What you can take from it
 

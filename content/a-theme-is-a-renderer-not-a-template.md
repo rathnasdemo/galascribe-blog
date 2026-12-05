@@ -17,7 +17,7 @@ tags:
 status: published
 createdAt: '2026-10-21T04:12:17.000Z'
 publishedAt: '2026-11-08T08:04:36.702Z'
-summary: 'A Galascribe site is built from your content, a theme and a renderer called the template. The template owns layout, a theme supplies typed values such as 116 tokens, and the lock file in your repository decides which theme version a build uses. The strictness costs us work, and serving two theme generations at once is a proposal that is not built yet.'
+summary: 'A Galascribe site is built from your content, a theme and a renderer called the template. The template owns layout, a theme supplies typed values such as 116 tokens, and the lock file in your repository decides which theme version a build uses.'
 faq:
 - question: 'What does a Galascribe theme control?'
   answer: 'A theme supplies values, not layout. It is a package of files: theme.json, tokens.css, components.css, an optional utilities.css, print.css and any passive assets. theme.json declares 116 typed tokens with a light and a dark value each.'
@@ -36,7 +36,7 @@ listen:
   format: conversation
 extensions: {}
 ---
-A Galascribe site is built from three parts that know little about each other: your content, a theme, and the renderer we call the template, the package that builds your pages. Most of our decisions about themes come down to who is allowed to decide what. This post covers the division we settled on, how a build chooses its theme, and what the division costs us.
+A Galascribe site is built from three parts that know little about each other: your content, a theme, and the renderer we call the template, the package that builds your pages. Most of our decisions about themes come down to who is allowed to decide what. This post covers the division we settled on, how a build chooses its theme, and what a build refuses.
 
 ## Why five themes were not enough
 
@@ -58,47 +58,13 @@ Which theme builds your site? The lock file in your site repository decides, not
 
 Before it renders anything, the template treats the theme as lower-trust input than your own writing. `theme.json` is validated against the theme contract schema first. Its `contractVersion`, `stylingContractDigest` and `templateRange` are checked against the template's own styling contract. Every declared file's length and SHA-256 is compared with the bytes read, and the theme's size budgets are enforced.
 
-While writing the design below we found a gap in how the theme folder is located. As of our design note of 12 October, the resolver looked first in the repository's own `node_modules` and checked only name and version strings, so a theme folder committed by an author would render while the provenance still named the registry digest. The design recommends closing it by resolving themes for managed builds only from the toolchain's own install. That change has not shipped.
+## When the toolchain moved to generation 4
 
-## Two generations at once (a proposal)
+The day the toolchain moved to generation 4, it could no longer build the two sites still on generation 3, and we migrated them by hand. The toolchain could hold only one version of each theme package: one catalog row per package, one directory per name, an exact version check. A second step did the actual damage, the sweep that moves every site's publish workflow to the newest toolchain pin.
 
-None of this is built yet. Today the toolchain serves one generation, and a site on the previous one has to be migrated by hand. This mattered the day the toolchain moved to generation 4. It could no longer build the two sites still on generation 3, and we migrated them by hand. The toolchain could hold only one version of each theme package: one catalog row per package, one directory per name, an exact version check. A second step did the actual damage, the sweep that moves every site's publish workflow to the newest toolchain pin.
+## What the contract refuses
 
-The goal we wrote down: a toolchain update never breaks a live site, and a site changes generation only when a person asks.
-
-What follows is the design's intent. A theme generation would be the template's major version, which is also the styling contract's major version and the `contractVersion` in the lock's template row. The template already enforces that binding, and inside a generation the contract does not move: the styling contract file stayed unchanged from template 3.0.0 through 3.2.1. The catalog would be keyed by package and generation. The toolchain would serve the newest generation and one before it, installed side by side under local alias names in the one install root, so there would still be one lockfile, one audit and one SBOM.
-
-```
-gala.lock.json                         what the toolchain would serve
-  schemas   exact row  --+
-  template  exact row  --+--> must byte-equal the rows of ONE generation
-  theme     exact row  --+
-  lockDigest
-
-generation 3   template 3.2.1   contract 3.0.0   schemas 3.3.0   5 themes
-generation 4   template 4.0.0   contract 4.0.0   schemas 3.8.0   6 themes
-
-all three rows match one generation ....... build
-older minor or patch of that generation ... LOCK_ROW_STALE
-rows from two generations ................. LOCK_THEME_GENERATION_MIXED
-generation retired ........................ THEME_GENERATION_RETIRED
-anything else ............................. LOCK_THEME_GENERATION_UNKNOWN
-```
-
-The rows are the ones in the design when we wrote it, and the finding names are the design's. Galascribe would refresh a stale row inside a served generation. The other findings would be refusals with a plain recovery message, such as "Choose the theme again in Look."
-
-The sweep would follow the same rule. It could refresh a row within its generation, and move the workflow pin when the new toolchain still serves the site's generation. It would never change the template's major, the theme package or the contract version. Moving to generation 4 would be an explicit appearance change that rewrites the lock's three rows and the theme range. It would go through the normal publish workflow like any edit, and if its build failed, the live site would keep serving its previous artifact.
-
-## What this costs
-
-Every theme must satisfy a contract, and the contract is strict. A theme with a bad digest, a template range that excludes the renderer, an exceeded size budget or an invalid `theme.json` is refused. Since template 4.1.0, a theme with no `palette` block is refused too, with the code `THEME_PALETTE_MISSING`. A mismatch refuses the build instead of falling back to something close.
-
-There are other costs:
-
-- A theme author who wants a layout we do not have cannot add one. The layout has to be added to the template, where every theme can use it.
-- The toolchain would carry more. In the design, seven package entries become thirteen aliases, and every pairing of generation and theme gets its own test.
-- Each generation we kept serving would be one we have to retire eventually.
-- The hand migration of our own two sites was a small version of the bill. Strictness moves work onto the people who ship themes, and onto us.
+Every theme must satisfy a contract. A theme with a bad digest, a template range that excludes the renderer, an exceeded size budget or an invalid `theme.json` is refused. Since template 4.1.0, a theme with no `palette` block is refused too, with the code `THEME_PALETTE_MISSING`. A mismatch refuses the build instead of falling back to something close.
 
 ## Why that is the point
 

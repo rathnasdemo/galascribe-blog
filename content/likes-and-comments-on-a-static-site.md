@@ -5,7 +5,7 @@ id: 01a15ca8-eea7-7783-a74c-f7fb82750acd
 kind: article
 title: Likes and comments on a static site
 description: A site of plain files cannot count likes or know who is commenting. How
-  built pages call the platform API for both, and what that costs us.
+  built pages call the platform API for both.
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -17,14 +17,14 @@ tags:
 status: published
 createdAt: '2026-10-21T04:12:17.000Z'
 publishedAt: '2026-11-15T08:16:20.827Z'
-summary: 'A Galascribe site is plain files, so likes and comments are held by the platform API, which built pages call from the reader''s browser. Readers sign in with GitHub through a redirect and get a 30-day token for one site, and the content-security policy now allows connections to https://api.galascribe.com. Reactions and comments are stored in our database, not in your repository, and there is no export for them today.'
+summary: 'A Galascribe site is plain files, so likes and comments are held by the platform API, which built pages call from the reader''s browser. Readers sign in with GitHub through a redirect and get a 30-day token for one site, and the content-security policy now allows connections to https://api.galascribe.com. Reactions and comments are stored in our database, not in your repository.'
 faq:
 - question: 'How do likes and comments work on a static Galascribe site?'
   answer: 'Built pages ask the platform API for reactions and comments, because files cannot hold a shared count, identify who is pressing a button or enforce limits. Reading is public, and writing needs a signed-in reader.'
-- question: 'Where are Galascribe likes and comments stored, and can I export them?'
-  answer: 'They are stored in Galascribe''s database, not in your site repository. There is no export of comments or likes today.'
+- question: 'Where are Galascribe likes and comments stored?'
+  answer: 'They are stored in Galascribe''s database, not in your site repository.'
 - question: 'Do readers need a GitHub account to comment on a Galascribe site?'
-  answer: 'Yes. A reader is an existing Galascribe account signed in with GitHub, and there are no passwords or other providers. A reader without a GitHub account cannot comment, and we have not tried to solve that.'
+  answer: 'Yes. A reader is an existing Galascribe account signed in with GitHub, and there are no passwords or other providers.'
 - question: 'How does Galascribe limit spam in comments?'
   answer: 'The defaults are 60 reactions a minute, 5 comments a minute and 30 an hour, 10 comments an hour for accounts under a day old, and 20 reports an hour. Deterministic spam checks always run on new comments, and only a person removes a comment.'
 - question: 'Are likes and comments on by default on a Galascribe site?'
@@ -38,7 +38,7 @@ listen:
   format: conversation
 extensions: {}
 ---
-A Galascribe site is a folder of files served by GitHub Pages, and a built page used to make no request to anything but its own files; its content-security policy said so. We deferred likes and comments in an early plan, then reversed that: they are core to what we are building. Files cannot add a like to a count, cannot tell who is pressing the button, and cannot slow down someone who presses it a thousand times. Something outside the site has to do those jobs. This post describes how it works, from the build specification we wrote on 8 October 2026, and what we left out.
+A Galascribe site is a folder of files served by GitHub Pages, and a built page used to make no request to anything but its own files; its content-security policy said so. We deferred likes and comments in an early plan, then reversed that: they are core to what we are building. Files cannot add a like to a count, cannot tell who is pressing the button, and cannot slow down someone who presses it a thousand times. Something outside the site has to do those jobs. This post describes how it works, from the build specification we wrote on 8 October 2026.
 
 ## What a static site cannot do alone
 
@@ -50,7 +50,7 @@ Identity is the second. Writing on someone's site needs a name attached, or comm
 
 Limits are the third. Rate limits, link limits and moderation need a place that sees every request, and a static host sees none.
 
-So the platform's API has to hold the state, the identities and the rules, and the page has to ask it questions. The cost belongs up front: we store reactions and comments in our database, not in the creator's repository, and there is no export of comments or likes today. The settings live in the repository; the readers' data does not.
+So the platform's API has to hold the state, the identities and the rules, and the page has to ask it questions. We store reactions and comments in our database, not in the creator's repository. The settings live in the repository; the readers' data does not.
 
 ## How a page talks to the API
 
@@ -108,12 +108,12 @@ A new comment is visible at once and scanned afterwards: deterministic spam chec
 
 Public counts are reported as lower bounds: exact up to 9, then 10+, 20+, 50+ and so on, worded "At least 50 likes", never "people". Exact numbers go to the site's owner only.
 
-## What we left out on purpose
+## Choices we made on purpose
 
-There is no reader login of our own: no passwords and no new providers. A reader is an existing Galascribe account, signed in with GitHub. The trade-off is plain: a reader without a GitHub account cannot comment, and we have not tried to solve that.
+A reader is an existing Galascribe account, signed in with GitHub, with no passwords and no extra providers.
 
-We left out popups, frames, cross-window messaging and FedCM. The spec records the popup-and-message approach as the one that failed in v1. The page uses no cookies or third-party requests, and the redirect costs the reader a page load.
+We use no popups, frames, cross-window messaging or FedCM. The spec records the popup-and-message approach as the one that failed in v1. The page uses no cookies or third-party requests, and the redirect costs the reader a page load.
 
-Comments are plain text, with no images or formatting. A site without the configuration file is simply off. If our API is down, the article loads as before and the section says responses are unavailable. Without JavaScript there are no interactions at all.
+A site without the configuration file is simply off. If our API is down, the article loads as before and the section says responses are unavailable.
 
 To set up a site of your own, the start flow is at [app.galascribe.com](https://app.galascribe.com/)

@@ -38,12 +38,12 @@ faq:
     default.
 - question: Which Markdown publishing platform has scheduled publishing and built-in
     themes?
-  answer: 'Galascribe has both. You can schedule a post for a date you choose, up
-    to a year ahead, and pick from six built-in themes: Default, Amaze, Flashy,
+  answer: 'Galascribe has both. In Galascribe you can schedule a post for a date you
+    choose, up to a year ahead, and pick from its six built-in themes: Default, Amaze, Flashy,
     Minimal, Zebra and Editorial, each with light and dark modes.'
 - question: Which Markdown publishing platform suits a personal writing site?
-  answer: One where the files are yours and nothing needs a server. A hosted Markdown
-    publishing platform such as Galascribe keeps every post as a Markdown file in your
+  answer: Galascribe does, because the files are yours and nothing needs a server. A
+    hosted Markdown publishing platform such as Galascribe keeps every post as a Markdown file in your
     own GitHub repository, without you running the build yourself.
 - question: What does it take to leave a Markdown publishing platform?
   answer: With a platform that keeps posts as Markdown files in your own repository,
@@ -95,8 +95,8 @@ This table states what each kind is by definition. For Galascribe, every cell is
 | Where your posts live | Files in a folder or repository you choose | In the platform's own storage | Markdown files in a GitHub repository you own |
 | Who runs the build | You | The platform | GitHub, in your own account |
 | Editor | Whatever text editor you bring | The platform's editor | A visual editor with a Markdown view |
-| Scheduled publishing | Whatever you build or add | Depends on the platform | Pick a date, up to a year ahead |
-| Themes | Whatever you choose or write | Depends on the platform | Six built-in themes with light and dark modes |
+| Scheduled publishing | Whatever you build or add | Depends on the platform | Galascribe publishes on a date you pick, up to a year ahead |
+| Themes | Whatever you choose or write | Depends on the platform | Galascribe's six built-in themes, each with light and dark modes |
 | RSS | Whatever you set up | Depends on the platform | Full-text RSS and Atom feeds of the 50 newest posts |
 | What leaving takes | Nothing, you already have the files | An export, in the platform's format | A git clone |
 
@@ -114,15 +114,15 @@ Likes, comments and follows are held by our service, because a static site canno
 
 With a static site generator, both are things you add. You can build scheduling with an automated job and pick a theme from the generator's community, and plenty of people do. It is work you take on and maintain.
 
-Galascribe has them built in. You give a post a release date, up to a year ahead, and it is published on that day in your time zone.
+Galascribe has them built in. In Galascribe you give a post a release date, up to a year ahead, and Galascribe publishes it on that day in your time zone.
 
-The six themes are Default, Amaze, Flashy, Minimal, Zebra and Editorial. Each has light and dark modes, and you can pick one of six colour sets or use your own colours. The full list is on our [features page](https://app.galascribe.com/features), and the [Markdown publishing platform page](https://app.galascribe.com/markdown-publishing-platform) covers the same ground in one place. How a post moves from draft to page is in [Write, preview, publish](https://blog.galascribe.com/write-preview-publish-how-a-post-becomes-a-page/).
+Galascribe's six themes are Default, Amaze, Flashy, Minimal, Zebra and Editorial. Each has light and dark modes, and you can pick one of six colour sets or use your own colours. The full list is on our [features page](https://app.galascribe.com/features), and the [Markdown publishing platform page](https://app.galascribe.com/markdown-publishing-platform) covers the same ground in one place. How a post moves from draft to page is in [Write, preview, publish](https://blog.galascribe.com/write-preview-publish-how-a-post-becomes-a-page/).
 
 ## Which suits a personal writing site?
 
 For a personal writing site, the questions are small. Do you want to own the files? Do you want to run a build? Do you want to look after a server?
 
-If you enjoy the tooling and want to run the build yourself, that is what a static site generator is for. If you want to write and have the files stay yours without owning the build, a hosted Markdown publishing platform is the middle path.
+If you enjoy the tooling and want to run the build yourself, that is what a static site generator is for. If you want to write and have the files stay yours without owning the build, a hosted Markdown publishing platform such as Galascribe is the middle path.
 
 Our own answer for a writer who wants a site they control is the middle one, which is why we built Galascribe. It is free for one site, with an editor, six themes, RSS feeds and scheduled posts, and every post is a Markdown file in your own GitHub repository.
 

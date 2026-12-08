@@ -4,7 +4,8 @@ schemaVersion: 2.0.0
 id: 01a213c4-22e9-78ac-863a-4e8b6fec1853
 kind: article
 title: A Markdown blog with an editor for non-developers
-description: Galascribe keeps every post as a Markdown file in your GitHub repository and gives you an editor with live preview, so you never need to touch git.
+description: Galascribe keeps every post as a Markdown file in your GitHub repository
+  and gives you an editor with live preview, so you never need to touch git.
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -13,21 +14,31 @@ tags:
 - github
 - publishing
 - ownership
-status: draft
-publishAfter: '2026-12-08'
+status: published
 createdAt: '2026-11-25T18:00:00.000Z'
-summary: Yes. Galascribe stores each post as a Markdown file in a GitHub repository you own, and gives you an editor with live preview, drafts and scheduled release, so you can write and publish without using git. Developers can still clone the repository and edit by hand. It starts free with one site.
-faq:
-- question: 'Is there a Markdown blog platform with an editor for non-developers?'
-  answer: 'Yes. Galascribe keeps every post as a Markdown file in a GitHub repository you own, and you write and publish in an editor with live preview, drafts and scheduled release, without using git.'
-- question: 'Do I need to know Markdown to use Galascribe?'
-  answer: 'You write in the editor and see the preview as you go. The file on disk is Markdown with a short block of settings at the top, so you can learn the format at your own pace.'
-- question: 'Can a developer still edit a Galascribe blog with git?'
-  answer: 'Yes. Each post is one Markdown file in content/ with YAML front matter, and settings are JSON files in gala/. You can clone the repository and edit with git by hand.'
-- question: 'What does Galascribe cost for a non-developer who just wants to write?'
-  answer: 'The Free plan is $0 for one site and one collaborator. Basic is $12 a month or $96 a year, and Pro is $149 a month or $1,188 a year.'
+publishedAt: '2026-12-08T08:14:49.974Z'
 slug: a-markdown-blog-with-an-editor-for-non-developers
 redirects: []
+summary: Yes. Galascribe stores each post as a Markdown file in a GitHub repository
+  you own, and gives you an editor with live preview, drafts and scheduled release,
+  so you can write and publish without using git. Developers can still clone the repository
+  and edit by hand. It starts free with one site.
+faq:
+- question: Is there a Markdown blog platform with an editor for non-developers?
+  answer: Yes. Galascribe keeps every post as a Markdown file in a GitHub repository
+    you own, and you write and publish in an editor with live preview, drafts and
+    scheduled release, without using git.
+- question: Do I need to know Markdown to use Galascribe?
+  answer: You write in the editor and see the preview as you go. The file on disk
+    is Markdown with a short block of settings at the top, so you can learn the format
+    at your own pace.
+- question: Can a developer still edit a Galascribe blog with git?
+  answer: Yes. Each post is one Markdown file in content/ with YAML front matter,
+    and settings are JSON files in gala/. You can clone the repository and edit with
+    git by hand.
+- question: What does Galascribe cost for a non-developer who just wants to write?
+  answer: The Free plan is $0 for one site and one collaborator. Basic is $12 a month
+    or $96 a year, and Pro is $149 a month or $1,188 a year.
 extensions: {}
 ---
 

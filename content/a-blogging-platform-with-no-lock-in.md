@@ -14,7 +14,7 @@ tags:
 - markdown
 - hosting
 status: draft
-publishAfter: '2026-12-15'
+publishAfter: '2026-12-11'
 createdAt: '2026-11-25T18:00:00.000Z'
 summary: No platform has zero lock-in, so ask what you keep when you leave. With Galascribe your posts are Markdown files in a GitHub repository you own and your site stays on GitHub if you leave. What stays with us is likes, comments and follows.
 faq:
@@ -71,6 +71,8 @@ Account closure has a 7-day grace period. After it, your sign-in methods, sessio
 
 Likes, comments and follows are held by our service, because a static site cannot hold them.
 
+The newsletter subscriber list is held by our service too. You can export it as a CSV file at any time.
+
 The step that turns your Markdown into a site is our publish workflow, which runs in your GitHub account.
 
 We explain the trade in [Your writing should live in a repository you own](https://blog.galascribe.com/your-writing-should-live-in-a-repository-you-own/).
@@ -87,3 +89,5 @@ We explain the trade in [Your writing should live in a repository you own](https
 ## How do I try it?
 
 Start free at [app.galascribe.com](https://app.galascribe.com/). Free is $0 for one site; Basic ($12 a month or $96 a year) and Pro ($149 a month or $1,188 a year) are on the [pricing page](https://app.galascribe.com/pricing). If you are coming from another platform, our [alternatives page](https://app.galascribe.com/alternatives) explains how to move, and Galascribe reads posts from a WordPress, Ghost, Substack or Medium export file.
+
+Own your audience instead of renting it.

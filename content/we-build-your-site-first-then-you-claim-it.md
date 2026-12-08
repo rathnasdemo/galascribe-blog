@@ -14,7 +14,7 @@ tags:
 - handover
 - trust
 status: draft
-publishAfter: '2026-12-11'
+publishAfter: '2026-12-15'
 createdAt: '2026-10-25T04:01:09.000Z'
 summary: 'Before a creator has heard of us, we can build a site from their videos: three articles, likes and comments on, hidden from search engines, in a GitHub organization we own. A creator claims it by proving they own the YouTube channel, then the repository itself is transferred to their GitHub account.'
 faq:

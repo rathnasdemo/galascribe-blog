@@ -72,3 +72,5 @@ Reader features. Likes, comments and follows cannot live in static files, so the
 ## How do I try it?
 
 Open [app.galascribe.com](https://app.galascribe.com/), sign in with GitHub and start a free site. The Free plan is $0 for one site and one collaborator; Basic and Pro are on the [pricing page](https://app.galascribe.com/pricing). If you leave, your repository and your published site stay on GitHub.
+
+Own your audience instead of renting it.

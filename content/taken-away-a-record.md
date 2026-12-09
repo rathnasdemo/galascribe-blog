@@ -35,6 +35,8 @@ The record is kept by Galascribe, which makes blog software, so read it knowing 
 
 Last added to on 9 December 2026. Newest first.
 
+There is a one-minute film of these notice periods: [34 days](https://youtu.be/UaP8R3hAAus).
+
 ## 2026
 
 **Listed. Closing 31 December 2026.** The blogging platform from the makers of Standard Notes carries this note on its front page: "The Listed platform will permanently shut down December 31, 2026." What writers keep: "Your data published on Listed will still be available in your personal Standard Notes account." The notice gives no date for when it was posted. Source: [listed.to](https://listed.to/), read 8 December 2026.

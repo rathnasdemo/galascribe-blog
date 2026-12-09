@@ -22,7 +22,7 @@ extensions: {}
 summary: A standing record, kept by Galascribe, of the times a publishing platform closed, deleted writers' work or moved something they relied on behind a price. Each entry gives the date, what happened, what writers were given to leave with, and the platform's own words with a link. It starts with nine entries from 2019 to 2026 and is added to as new ones are confirmed. It ends with what our own entry would say.
 faq:
 - question: Which blogging and newsletter platforms have shut down?
-  answer: Among those recorded here with a source are consumer Google+ (2 April 2019), Facebook Bulletin (announced October 2022), Revue (data deleted after 18 January 2023), TinyLetter (29 February 2024), Cohost (read-only from 2 October 2024), Typepad (30 September 2025), Pillowfort (4 December 2026) and Listed (31 December 2026).
+  answer: Among those recorded here with a source are consumer Google+ (2 April 2019), Yahoo Groups (15 December 2020), Facebook Bulletin (announced October 2022), Revue (data deleted after 18 January 2023), TinyLetter (29 February 2024), Cohost (read-only from 2 October 2024), Typepad (30 September 2025), Pillowfort (4 December 2026) and Listed (31 December 2026).
 - question: How much notice do writers get when a platform closes?
   answer: In the closures recorded here that state both dates, the time from the announcement to the cut-off was 34 days for Typepad, 35 for Revue, 46 for Pillowfort, 62 for consumer Google+ and 92 for TinyLetter.
 - question: How do I add or correct an entry?
@@ -63,13 +63,17 @@ Last added to on 9 December 2026. Newest first.
 
 **Bulletin (Facebook). Announced October 2022, to close "by early next year".** What writers were given, in a Meta spokesperson's words to Nieman Lab: "they can keep their subscription revenue and subscriber email lists. In terms of content, they can archive all content and move it to a new platform of their choice." Contracts were paid in full. Source: [Nieman Lab](https://www.niemanlab.org/2022/10/facebook-will-shut-down-bulletin-its-newsletter-service-by-early-2023/), October 2022, read 8 December 2026.
 
+## 2020
+
+**Yahoo Groups. Uploaded content removed December 2019, closed 15 December 2020.** Yahoo's help page for the closing gave the last step: "December 15 - You'll no longer be able to send and receive emails from Yahoo Groups. The website will no longer be accessible." The archives had gone a year earlier: "we removed all of user-generated content (photos, files, attachments etc) from the site in December 2019." What people were given: in 2019, a window to ask for a download, with Yahoo's support account writing that it would not delete the content "until all requests submitted prior to Jan 31, 2020 have been processed"; in 2020, a group's admin could export the list of members, and of everything uploaded the page said "This content is no longer available for download". Source: [Yahoo Help](https://web.archive.org/web/20201116074518/https://help.yahoo.com/kb/SLN35505.html) as archived on 16 November 2020, and Yahoo Customer Care's message of 10 December 2019 as quoted by [Search Engine Journal](https://www.searchenginejournal.com/yahoo-groups-to-fully-shut-down-on-december-15-2020/384313/), 18 October 2020; both read 9 December 2026.
+
 ## 2019
 
 **Google+ for consumers. Announced 30 January 2019, closed 2 April 2019. 62 days.** Accounts and pages were shut down and their content deleted. "If you have Google+ content that you would like to save, you must do so before April 2nd." What people were given: instructions for downloading their content. Source: [Google](https://workspace.google.com/blog/product-announcements/what-you-need-to-know-about-the-sunset-of-consumer-google-plus-on-april-second), read 8 December 2026.
 
 ## What the entries have in common
 
-Eight of the ten are closures. Where both dates are stated, the time between the announcement and the cut-off was 34, 35, 46, 62 and 92 days. In each of those five, what a writer could take away depended on a tool the closing platform still had to keep running, or had not finished building.
+Nine of the eleven are closures. Where both dates are stated, the time between the announcement and the cut-off was 34, 35, 46, 62 and 92 days. In each of those five, what a writer could take away depended on a tool the closing platform still had to keep running, or had not finished building.
 
 The two that are not closures moved something behind a price. One of them protected the writers who already had it.
 
@@ -79,7 +83,7 @@ Medium's rules say: "We strive to be fair, but we reserve the right to suspend a
 
 ## What is not here
 
-Events we believe happened and could not read on a primary page are left out until we can: Yahoo Groups, Ghost's plan change of July 2025, Medium's changes to subscriber emails, Weebly's wind-down in some countries. If you have the platform's own notice for any of them, send it.
+Events we believe happened and could not read on a primary page are left out until we can: Ghost's plan change of July 2025, Medium's changes to subscriber emails, Weebly's wind-down in some countries. If you have the platform's own notice for any of them, send it.
 
 ## Our own entry, if it ever comes
 

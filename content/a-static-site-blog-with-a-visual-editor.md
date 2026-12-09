@@ -4,7 +4,8 @@ schemaVersion: 2.0.0
 id: 01a213c4-22eb-7a03-a972-55bedf1bae06
 kind: article
 title: A static site blog with a visual editor
-description: Yes, a static site blog can have an editor with live preview. Galascribe writes Markdown to your repository and publishes static files to GitHub Pages.
+description: Yes, a static site blog can have an editor with live preview. Galascribe
+  writes Markdown to your repository and publishes static files to GitHub Pages.
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -13,21 +14,30 @@ tags:
 - github-pages
 - publishing
 - markdown
-status: draft
-publishAfter: '2026-12-09'
+status: published
 createdAt: '2026-11-25T18:00:00.000Z'
-summary: Yes. A static site is built ahead of time from files, and an editor can sit in front of those files. Galascribe is an app with live preview, drafts and scheduled release that writes Markdown to your GitHub repository and publishes the static result to GitHub Pages. Only likes, comments and follows need a server, and that server is ours.
-faq:
-- question: 'Can a static site blog have a visual editor?'
-  answer: 'Yes. The editor writes the post files and a build turns them into static pages. Galascribe is one example: an app with live preview that writes Markdown to your GitHub repository and publishes to GitHub Pages.'
-- question: 'Does a static site blog need a server?'
-  answer: 'The pages do not. Your Galascribe site is static files on GitHub Pages and stays up even when Galascribe is down. Only likes, comments and follows call Galascribe.'
-- question: 'Can I preview a post on a phone before I publish it?'
-  answer: 'Yes. Galascribe previews a post on desktop and on a phone before you press Publish.'
-- question: 'Can I schedule posts on a static site blog?'
-  answer: 'Yes. In Galascribe you give each draft its own release day, and it goes live on that day.'
+publishedAt: '2026-12-09T08:20:01.867Z'
 slug: a-static-site-blog-with-a-visual-editor
 redirects: []
+summary: Yes. A static site is built ahead of time from files, and an editor can sit
+  in front of those files. Galascribe is an app with live preview, drafts and scheduled
+  release that writes Markdown to your GitHub repository and publishes the static
+  result to GitHub Pages. Only likes, comments and follows need a server, and that
+  server is ours.
+faq:
+- question: Can a static site blog have a visual editor?
+  answer: 'Yes. The editor writes the post files and a build turns them into static
+    pages. Galascribe is one example: an app with live preview that writes Markdown
+    to your GitHub repository and publishes to GitHub Pages.'
+- question: Does a static site blog need a server?
+  answer: The pages do not. Your Galascribe site is static files on GitHub Pages and
+    stays up even when Galascribe is down. Only likes, comments and follows call Galascribe.
+- question: Can I preview a post on a phone before I publish it?
+  answer: Yes. Galascribe previews a post on desktop and on a phone before you press
+    Publish.
+- question: Can I schedule posts on a static site blog?
+  answer: Yes. In Galascribe you give each draft its own release day, and it goes
+    live on that day.
 extensions: {}
 ---
 

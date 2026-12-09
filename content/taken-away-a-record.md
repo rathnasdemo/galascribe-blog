@@ -19,17 +19,17 @@ publishedAt: '2026-12-09T07:07:19.000Z'
 slug: taken-away-a-record
 redirects: []
 extensions: {}
-summary: A standing record, kept by Galascribe, of the times a publishing platform closed, deleted writers' work or moved something they relied on behind a price. Each entry gives the date, what happened, what writers were given to leave with, and the platform's own words with a link. It starts with nine entries from 2019 to 2026 and is added to as new ones are confirmed. It ends with what our own entry would say.
+summary: A standing record, kept by Galascribe, of the times a publishing platform closed, deleted writers' work or moved something they relied on behind a price. Each entry gives the date, what happened, what writers were given to leave with, and the platform's own words with a link. It holds thirty-one entries from 2008 to 2026 and is added to as new ones are confirmed. It ends with what our own entry would say.
 faq:
 - question: Which blogging and newsletter platforms have shut down?
-  answer: Among those recorded here with a source are consumer Google+ (2 April 2019), Yahoo Groups (15 December 2020), Facebook Bulletin (announced October 2022), Revue (data deleted after 18 January 2023), TinyLetter (29 February 2024), Cohost (read-only from 2 October 2024), Typepad (30 September 2025), Pillowfort (4 December 2026) and Listed (31 December 2026).
+  answer: Among those recorded here with a source are AOL Journals and AOL Hometown (2008), JournalSpace, Yahoo 360 and GeoCities (2009), Vox (2010), Posterous (2013), Yahoo Voices (2014), App.net (2017), Storify (2018), consumer Google+ (2019), Soup.io and Yahoo Groups (2020), Facebook Bulletin (announced 2022), Revue and Pebble (2023), TinyLetter (2024), Post News (announced 2024), Cohost (read-only from 2 October 2024), Typepad (30 September 2025), Pillowfort (4 December 2026) and Listed (31 December 2026).
 - question: How much notice do writers get when a platform closes?
-  answer: In the closures recorded here that state both dates, the time from the announcement to the cut-off was 34 days for Typepad, 35 for Revue, 46 for Pillowfort, 62 for consumer Google+ and 92 for TinyLetter.
+  answer: In the closures recorded here where both dates are known, the time from the announcement, or the first report of it, to the cut-off was 8 days for Pebble, 10 for Soup.io, 29 for Yahoo Voices, 34 for Typepad, 35 for Revue, 44 for Yahoo 360, 46 for Pillowfort, 60 for App.net, 62 for consumer Google+, 74 for Posterous and 92 for TinyLetter.
 - question: How do I add or correct an entry?
   answer: Write to support@galascribe.com with a link to the platform's own announcement or a news report that quotes it. An entry goes in only when its date and wording have been read on such a page.
 ---
 
-This is a record of the times a publishing platform closed, deleted what people had written there, or moved something writers relied on behind a price. It has one rule: an entry goes in only when its date and its wording have been read on the platform's own page, or in a news report that quotes the platform. Each entry says what writers were given to leave with, because that is the part that matters on the day.
+This is a record of the times a publishing platform closed, deleted what people had written there, or took away something writers relied on, sometimes by moving it behind a price. It has one rule: an entry goes in only when its date and its wording have been read on the platform's own page, or in a news report that quotes the platform. Each entry says what writers were given to leave with, because that is the part that matters on the day.
 
 The record is kept by Galascribe, which makes blog software, so read it knowing that. It takes no view of why a platform acted. Most of these decisions were made by people who had run out of money or time, and several of them said so plainly.
 
@@ -47,9 +47,13 @@ Last added to on 9 December 2026. Newest first.
 
 ## 2025
 
+**Ghost(Pro). July 2025. Paid subscriptions left the Starter plan.** A customer wrote in Ghost's forum on 29 July 2025: "Now that the starter plan no longer allows paid tiers". Ghost's staff answered in the same thread: "We regularly update Ghost(Pro) pricing and existing customers are always grandfathered on pricing." The thread's title gives the new prices as $15 a month for Starter and $29 a month for Publisher. We did not find an announcement by Ghost, so the first quote is a customer's wording. Source: [Ghost's forum](https://forum.ghost.org/t/updated-ghost-pro-pricing-july-2025-15-mo-starter-29-mo-publisher-199-mo-business/59090), 29 July 2025, read 9 December 2026.
+
 **Typepad. Announced 27 August 2025, closed 30 September 2025. 34 days.** As quoted by UPI: "Please note that after this date, your content will no longer be accessible to you and will not be available for export." What writers were given: until 30 September to take their content out. Source: [UPI, carried by Yahoo News](https://www.yahoo.com/news/articles/typepad-blogging-platform-close-delete-201444611.html), 28 August 2025, read 8 December 2026. Typepad's own post no longer opens.
 
 ## 2024
+
+**Post News. Announced 19 April 2024, to close "within the next few weeks".** Its founder Noam Bardin, as quoted by Daring Fireball: "It is with a heavy heart that I share this sad news with you." The quoted notice names nothing that writers were given to leave with, and no last day. Source: [Daring Fireball](https://daringfireball.net/linked/2024/04/19/post-post-news), 19 April 2024, read 9 December 2026.
 
 **Cohost. Announced September 2024, read-only from 2 October 2024.** TechCrunch reported that the site "will become read-only as of October 2, 2024", that the company cited "lack of funding and burnout", and that it had 30,000 monthly active users. What writers were given: engineers "will be focused on improving its data export system in the weeks ahead". Source: [TechCrunch](https://techcrunch.com/2024/09/12/cohost-the-x-rival-founded-with-an-anti-big-tech-manifesto-is-running-out-of-money-and-will-shut-down), 12 September 2024, read 8 December 2026.
 
@@ -57,13 +61,27 @@ Last added to on 9 December 2026. Newest first.
 
 **TinyLetter (Mailchimp). Announced 29 November 2023, closed 29 February 2024. 92 days.** Mailchimp's message to TinyLetter's writers: "On February 29, 2024, we will officially sunset the product and you'll no longer be able to access your TinyLetter account or letter archive." What writers were given: an "Export" button for the subscriber list and for sent letters, replies and drafts, which came out "as a CSV file with HTML". Pictures were not part of it: "After February 29, any images that were uploaded to your TinyLetter account will no longer be available." Source: the message as reproduced by [Spam Resource](https://www.spamresource.com/2023/11/mailchimp-to-shut-down-tinyletter-in.html), 30 November 2023, read 9 December 2026.
 
+**Tumblr. Announced 27 November 2023. Post+, its paid subscriptions for writers, ended.** TechCrunch reported that Post+ could no longer be switched on from 1 December and would close in early 2024, when "existing Post+ content will be set to private and new content can no longer be created". For the readers who paid: "Subscribers will no longer be billed starting in January 2024". Source: [TechCrunch](https://techcrunch.com/2023/11/28/tumblr-kills-post-its-ill-fated-subscription-offering-for-creators), 28 November 2023, read 9 December 2026.
+
+**Pebble, earlier called T2. Announced 24 October 2023, closed 1 November 2023. 8 days.** TechCrunch reported: "The Pebble website will be shut down on November 1st". What people were given: "early adopters will have the option of exporting their Pebble archive as a zip file". Source: [TechCrunch](https://techcrunch.com/2023/10/24/pebble-the-twitter-alternative-previously-known-as-t2-is-closing-down), 24 October 2023, read 9 December 2026.
+
+**Medium. Announced 18 July 2023, in force from 1 August 2023. Earning from the Partner Program now needs a paid membership.** Medium's post said: "Medium membership will now be a prerequisite for joining the Medium Partner Program". The same post ended another way of earning: "We're sunsetting the referral bonus program." Source: [Medium's blog](https://web.archive.org/web/20230725id_/https://blog.medium.com/new-partner-program-incentives-focus-on-high-quality-human-writing-7335f8557f6e) as archived on 25 July 2023, read 9 December 2026.
+
 ## 2022
 
 **Revue (Twitter). Announced 14 December 2022, data deleted after 18 January 2023. 35 days.** Revue's message to its writers: "We've made the difficult decision to shut down Revue." TechCrunch reported that writers had "until January 18, 2023 to retrieve their data before it all gets deleted." Source: [TechCrunch](https://techcrunch.com/2022/12/14/twitter-shuts-down-revue-its-newsletter-platform/), 14 December 2022, read 8 December 2026.
 
 **Bulletin (Facebook). Announced October 2022, to close "by early next year".** What writers were given, in a Meta spokesperson's words to Nieman Lab: "they can keep their subscription revenue and subscriber email lists. In terms of content, they can archive all content and move it to a new platform of their choice." Contracts were paid in full. Source: [Nieman Lab](https://www.niemanlab.org/2022/10/facebook-will-shut-down-bulletin-its-newsletter-service-by-early-2023/), October 2022, read 8 December 2026.
 
+**WordPress.com. April 2022. Storage on the free plan cut from 3 GB.** WP Tavern reported on 4 April 2022 that WordPress.com had "reduced the storage on the free plan 6x, from 3 GB to 500 MB". Two days later, after complaints: "The updated plans drop the traffic limits entirely and revise the Free plan storage limit to 1GB." What existing writers kept: "Customers on the old plans will not be affected." Sources: WP Tavern, [4 April](https://wptavern.com/wordpress-com-makes-major-unannounced-pricing-changes-slashes-free-storage-limits) and [6 April 2022](https://wptavern.com/wordpress-com-increases-traffic-and-storage-limits-on-new-plans-after-overwhelmingly-negative-feedback-on-initial-rollout), read 9 December 2026.
+
+## 2021
+
+**FeedBurner (Google). Announced 14 April 2021, email subscriptions ended in July 2021.** Blogs used FeedBurner to send their new posts to readers by email. Google's post said that from July "we will be turning down most non-core feed management features, including email subscriptions, at that time". What writers were given: the list of their email subscribers. "This data will also still be available for download after July." Source: [Google Search Central](https://developers.google.com/search/blog/2021/04/changes-to-feedburner), 14 April 2021, read 9 December 2026.
+
 ## 2020
+
+**Soup.io. Announced 10 July 2020, closed 20 July 2020. 10 days.** The notice on its own site said: "Soup.io will stop working in less than 10 days." What writers were given: ten days to copy their work themselves. "We will not keep backups nor can we recover your data". Source: the notice as reproduced by [Archive Team](https://wiki.archiveteam.org/index.php/Soup.io), read 9 December 2026.
 
 **Yahoo Groups. Uploaded content removed December 2019, closed 15 December 2020.** Yahoo's help page for the closing gave the last step: "December 15 - You'll no longer be able to send and receive emails from Yahoo Groups. The website will no longer be accessible." The archives had gone a year earlier: "we removed all of user-generated content (photos, files, attachments etc) from the site in December 2019." What people were given: in 2019, a window to ask for a download, with Yahoo's support account writing that it would not delete the content "until all requests submitted prior to Jan 31, 2020 have been processed"; in 2020, a group's admin could export the list of members, and of everything uploaded the page said "This content is no longer available for download". Source: [Yahoo Help](https://web.archive.org/web/20201116074518/https://help.yahoo.com/kb/SLN35505.html) as archived on 16 November 2020, and Yahoo Customer Care's message of 10 December 2019 as quoted by [Search Engine Journal](https://www.searchenginejournal.com/yahoo-groups-to-fully-shut-down-on-december-15-2020/384313/), 18 October 2020; both read 9 December 2026.
 
@@ -71,11 +89,49 @@ Last added to on 9 December 2026. Newest first.
 
 **Google+ for consumers. Announced 30 January 2019, closed 2 April 2019. 62 days.** Accounts and pages were shut down and their content deleted. "If you have Google+ content that you would like to save, you must do so before April 2nd." What people were given: instructions for downloading their content. Source: [Google](https://workspace.google.com/blog/product-announcements/what-you-need-to-know-about-the-sunset-of-consumer-google-plus-on-april-second), read 8 December 2026.
 
+## 2018
+
+**Tumblr. Announced 3 December 2018, enforced from 17 December 2018. 14 days.** Tumblr's staff post said: "Posts that contain adult content will no longer be allowed on Tumblr", and "Starting December 17, 2018, we will begin enforcing this new policy." What writers were given: notice of which of their posts were affected, a way to appeal, and steps to keep a copy outside Tumblr. Source: [Tumblr Staff](https://staff.tumblr.com/post/180758987165/a-better-more-positive-tumblr), 3 December 2018, read 9 December 2026.
+
+**Medium. Reported 4 September 2018. Custom domains ended for new publications.** Medium's support team, as quoted by Michael Tsai: "Medium is no longer offering new custom domains as a feature." And: "Instead, you can create a publication on Medium that will live on a medium.com/publication-name URL." What existing publications kept: their domains, which were to go on working "for the foreseeable future". The page gives no date for the decision itself. Source: [Michael Tsai](https://mjtsai.com/blog/2018/09/04/medium-deprecates-custom-domains), 4 September 2018, read 9 December 2026.
+
+**Storify (Adobe). Reported 13 December 2017, stories deleted 16 May 2018.** WP Tavern reported: "Storify has disabled new accounts from being created and will delete stories and accounts on May 16th, 2018." What writers were given: "The service has published a FAQ that includes directions on how to export content." Source: [WP Tavern](https://wptavern.com/storify-to-close-may-16-2018-wordpress-plugin-discontinued), 13 December 2017, read 9 December 2026.
+
+## 2017
+
+**App.net. Reported 13 January 2017, closed 14 March 2017. 60 days.** Engadget reported that "the service will be shutting down on March 14th, 2017, with all signups and subscription renewals suspended from today". What people were given: "you've got until the March deadline to clear out your stuff". Source: [Engadget](https://www.engadget.com/2017/01/13/app-net-dies-on-march-14th-2017/), 13 January 2017, read 9 December 2026.
+
+## 2014
+
+**Yahoo Voices and the Yahoo Contributor Network. Reported 2 July 2014, Voices closed 31 July 2014. 29 days.** Yahoo's notice, as carried by The Next Web: "On July 31, Voices.Yahoo.com will be shut down and at the end of August, Contributor.Yahoo.com closes." The report gives the dates and says nothing about what the writers who published there could take with them. Source: [The Next Web](https://thenextweb.com/news/yahoo-putting-products-pasture-focus), 2 July 2014, read 9 December 2026.
+
+## 2013
+
+**Posterous (Twitter). Reported 15 February 2013, closed 30 April 2013. 74 days.** The Next Web reported that "it will be shutting down as of April 30th", and added: "That means no more viewing or editing of content at all, period." What writers were given: a backup of their site as a zip file. Source: [The Next Web](https://thenextweb.com/news/the-posterous-rides-away-as-in-shuts-down-april-30t), 15 February 2013, read 9 December 2026.
+
+## 2010
+
+**Vox (Six Apart). Closed 30 September 2010.** CMSWire reported: "Vox will be officially kaput on September 30th". What writers were given: a timetable in three steps, with new posts ending on 15 September and, last, "September 30th: No more sign-ins, no more blogs." The report does not give the day of the announcement. Source: [CMSWire](https://www.cmswire.com/cms/web-publishing/six-apart-kills-vox-continues-to-deny-merger--008518.php), 7 September 2010, read 9 December 2026.
+
+**Blogger (Google). Announced 22 January 2010, FTP publishing ended 26 March 2010. 63 days.** Until then a Blogger blog could be published to the writer's own web server. Blogger's post said: "we will no longer support FTP publishing in Blogger after March 26, 2010", and gave its reason: "only .5% of active blogs are published via FTP". What writers were given: a tool to move the blog to an address managed by Blogger. Source: [the Blogger blog](https://blogger.googleblog.com/2010/01/important-note-to-ftp-users.html), 22 January 2010, read 9 December 2026.
+
+## 2009
+
+**GeoCities (Yahoo). Closed 26 October 2009.** Yahoo's final notice to its users, as quoted by Tom's Hardware: "On October 26, 2009, your GeoCities site will no longer appear on the Web, and you will no longer be able to access your GeoCities account and file". What people were given: an offer to move to Yahoo's paid hosting. "The Yahoo! service would cost users $4.95 per month for the first year and $9.95 per month after that." The report says the closing was announced in June and gives no day. Source: [Tom's Hardware](https://www.tomshardware.com/news/Yahoo-Closing-Geocities-Final-Notice,8812.html), October 2009, read 9 December 2026.
+
+**Yahoo 360. Reported 30 May 2009, closed 13 July 2009. 44 days.** The report said of the service's users and their content: "They will now be able to either export it into their Yahoo profiles or to a blogging platform like WordPress or Blogger". Source: [CBS News, from paidContent](https://www.cbsnews.com/news/yahoo-says-it-will-finally-close-yahoo-360), 30 May 2009, read 9 December 2026.
+
+**JournalSpace. Reported 2 January 2009.** Data Center Knowledge reported: "Journalspace is shutting down after all its user data was lost." There was no working backup. "The data was simply gone. Overwritten." What writers were given: nothing, because nothing was left to give. Source: [Data Center Knowledge](https://datacenterknowledge.com/business/data-loss-dooms-blog-hosting-service), 2 January 2009, read 9 December 2026.
+
+## 2008
+
+**AOL Journals and AOL Hometown. Reported 1 October 2008, to close within the month.** The report said AOL had announced the closing of its community blogs and home pages, and: "The two will disappear completely by the end of the month." The report names nothing that writers were given to leave with. Source: [CBS News, from paidContent](https://www.cbsnews.com/news/aol-shutters-blog-hub-hometown-journals), 1 October 2008, read 9 December 2026.
+
 ## What the entries have in common
 
-Nine of the eleven are closures. Where both dates are stated, the time between the announcement and the cut-off was 34, 35, 46, 62 and 92 days. In each of those five, what a writer could take away depended on a tool the closing platform still had to keep running, or had not finished building.
+Twenty-one of the thirty-one are closures. Where both dates are known, the time between the announcement, or the first report of it, and the cut-off was 8, 10, 29, 34, 35, 44, 46, 60, 62, 74 and 92 days. Once there was no notice at all: JournalSpace lost what its writers had written and closed. In several of the others, what a writer could take away depended on a tool the closing platform still had to keep running, or had not finished building.
 
-The two that are not closures moved something behind a price. One of them protected the writers who already had it.
+The other ten took something away without closing: a feature ended or moved to a paid plan, a free allowance was cut, or a kind of writing was no longer allowed. Four of them protected the writers who already had it.
 
 ## A standing term, not an event
 
@@ -83,7 +139,7 @@ Medium's rules say: "We strive to be fair, but we reserve the right to suspend a
 
 ## What is not here
 
-Events we believe happened and could not read on a primary page are left out until we can: Ghost's plan change of July 2025, Medium's changes to subscriber emails, Weebly's wind-down in some countries. If you have the platform's own notice for any of them, send it.
+Events we believe happened and could not read on a primary page are left out until we can: Medium's changes to subscriber emails, Weebly's wind-down in some countries, the end of Facebook Notes, Ello, Open Diary, Windows Live Spaces, and Medium's membership programme for publishers. If you have the platform's own notice for any of them, send it.
 
 ## Our own entry, if it ever comes
 

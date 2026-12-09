@@ -22,9 +22,9 @@ extensions: {}
 summary: A standing record, kept by Galascribe, of the times a publishing platform closed, deleted writers' work or moved something they relied on behind a price. Each entry gives the date, what happened, what writers were given to leave with, and the platform's own words with a link. It starts with nine entries from 2019 to 2026 and is added to as new ones are confirmed. It ends with what our own entry would say.
 faq:
 - question: Which blogging and newsletter platforms have shut down?
-  answer: Among those recorded here with a source are consumer Google+ (2 April 2019), Facebook Bulletin (announced October 2022), Revue (data deleted after 18 January 2023), Cohost (read-only from 2 October 2024), Typepad (30 September 2025), Pillowfort (4 December 2026) and Listed (31 December 2026).
+  answer: Among those recorded here with a source are consumer Google+ (2 April 2019), Facebook Bulletin (announced October 2022), Revue (data deleted after 18 January 2023), TinyLetter (29 February 2024), Cohost (read-only from 2 October 2024), Typepad (30 September 2025), Pillowfort (4 December 2026) and Listed (31 December 2026).
 - question: How much notice do writers get when a platform closes?
-  answer: In the closures recorded here that state both dates, the time from the announcement to the cut-off was 34 days for Typepad, 35 for Revue, 46 for Pillowfort and 62 for consumer Google+.
+  answer: In the closures recorded here that state both dates, the time from the announcement to the cut-off was 34 days for Typepad, 35 for Revue, 46 for Pillowfort, 62 for consumer Google+ and 92 for TinyLetter.
 - question: How do I add or correct an entry?
   answer: Write to support@galascribe.com with a link to the platform's own announcement or a news report that quotes it. An entry goes in only when its date and wording have been read on such a page.
 ---
@@ -53,6 +53,10 @@ Last added to on 9 December 2026. Newest first.
 
 **Cohost. Announced September 2024, read-only from 2 October 2024.** TechCrunch reported that the site "will become read-only as of October 2, 2024", that the company cited "lack of funding and burnout", and that it had 30,000 monthly active users. What writers were given: engineers "will be focused on improving its data export system in the weeks ahead". Source: [TechCrunch](https://techcrunch.com/2024/09/12/cohost-the-x-rival-founded-with-an-anti-big-tech-manifesto-is-running-out-of-money-and-will-shut-down), 12 September 2024, read 8 December 2026.
 
+## 2023
+
+**TinyLetter (Mailchimp). Announced 29 November 2023, closed 29 February 2024. 92 days.** Mailchimp's message to TinyLetter's writers: "On February 29, 2024, we will officially sunset the product and you'll no longer be able to access your TinyLetter account or letter archive." What writers were given: an "Export" button for the subscriber list and for sent letters, replies and drafts, which came out "as a CSV file with HTML". Pictures were not part of it: "After February 29, any images that were uploaded to your TinyLetter account will no longer be available." Source: the message as reproduced by [Spam Resource](https://www.spamresource.com/2023/11/mailchimp-to-shut-down-tinyletter-in.html), 30 November 2023, read 9 December 2026.
+
 ## 2022
 
 **Revue (Twitter). Announced 14 December 2022, data deleted after 18 January 2023. 35 days.** Revue's message to its writers: "We've made the difficult decision to shut down Revue." TechCrunch reported that writers had "until January 18, 2023 to retrieve their data before it all gets deleted." Source: [TechCrunch](https://techcrunch.com/2022/12/14/twitter-shuts-down-revue-its-newsletter-platform/), 14 December 2022, read 8 December 2026.
@@ -65,7 +69,7 @@ Last added to on 9 December 2026. Newest first.
 
 ## What the entries have in common
 
-Seven of the nine are closures. Where both dates are stated, the time between the announcement and the cut-off was 34, 35, 46 and 62 days. In each of those four, what a writer could take away depended on a tool the closing platform still had to keep running, or had not finished building.
+Eight of the ten are closures. Where both dates are stated, the time between the announcement and the cut-off was 34, 35, 46, 62 and 92 days. In each of those five, what a writer could take away depended on a tool the closing platform still had to keep running, or had not finished building.
 
 The two that are not closures moved something behind a price. One of them protected the writers who already had it.
 
@@ -75,7 +79,7 @@ Medium's rules say: "We strive to be fair, but we reserve the right to suspend a
 
 ## What is not here
 
-Events we believe happened and could not read on a primary page are left out until we can: TinyLetter's closure, Yahoo Groups, Ghost's plan change of July 2025, Medium's changes to subscriber emails, Weebly's wind-down in some countries. If you have the platform's own notice for any of them, send it.
+Events we believe happened and could not read on a primary page are left out until we can: Yahoo Groups, Ghost's plan change of July 2025, Medium's changes to subscriber emails, Weebly's wind-down in some countries. If you have the platform's own notice for any of them, send it.
 
 ## Our own entry, if it ever comes
 

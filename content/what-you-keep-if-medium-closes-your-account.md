@@ -26,7 +26,7 @@ faq:
 - question: Can I export my Medium stories and followers?
   answer: Medium's help page says you can "export your personal data and stories as HTML files in a .zip archive", from Settings, Security and apps, Download your information. The page does not mention your followers.
 - question: Is there a free alternative to Medium with my own domain?
-  answer: Galascribe is free for one site on your own domain, with an email newsletter to 50 subscribers, and $12 a month for up to 500. It reads Medium's export file. It has no network of readers and no partner program, so it suits a writer who wants a home of their own more than a feed.
+  answer: Galascribe is free for one site on your own domain, with an email newsletter to 50 subscribers, and $12 a month for up to 500. It reads Medium's export file. It does not put your posts in front of new readers and has no partner program, so it suits a writer who wants a home of their own more than an audience handed to them.
 ---
 
 Medium's rules have a sentence every writer there should read once: "We strive to be fair, but we reserve the right to suspend accounts or remove content, without notice, for any reason, particularly to protect our services, infrastructure, users, or community." A few lines above it: "Medium has the sole authority and final decision as to whether content or behavior violates our rules."
@@ -53,7 +53,7 @@ One site on Galascribe is free, on your own domain, with an email newsletter to 
 
 ## What you give up
 
-**Medium's readers.** Medium puts stories in front of people who never heard of you. We have no feed and no recommendations. People will find you through search, links and your own emails, which is slower.
+**Medium's readers.** Medium puts stories in front of people who never heard of you. We do not put your posts in front of strangers: there is no trending list and nothing that recommends you to readers. People will find you through search, links and your own emails, which is slower.
 
 **The Partner Program.** Galascribe cannot charge readers or pay you. If Medium earns you money, keep publishing there.
 

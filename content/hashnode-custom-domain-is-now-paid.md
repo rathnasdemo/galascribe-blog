@@ -19,7 +19,7 @@ publishedAt: '2026-12-09T04:40:52.000Z'
 slug: hashnode-custom-domain-is-now-paid
 redirects: []
 extensions: {}
-summary: Hashnode's pricing page lists a custom domain, the GraphQL API, the GitHub backup and the removal of Hashnode's branding under Pro, at $5 a month per seat. Galascribe is free for one site on your own domain, and every post is a Markdown file in a GitHub repository you own on every plan. It has no developer community or feed, and no Hashnode importer, so posts move one at a time through the editor's Markdown view. This post says who should stay and who might move.
+summary: Hashnode's pricing page lists a custom domain, the GraphQL API, the GitHub backup and the removal of Hashnode's branding under Pro, at $5 a month per seat. Galascribe is free for one site on your own domain, and every post is a Markdown file in a GitHub repository you own on every plan. It has no developer community and no Hashnode importer, so posts move one at a time through the editor's Markdown view. This post says who should stay and who might move.
 faq:
 - question: Is a custom domain free on Hashnode?
   answer: No. Hashnode's pricing page lists "Custom domain" under Pro, which is "$5 a month per seat", or $50 a year. We read it on 8 December 2026.
@@ -52,7 +52,7 @@ You sign in with GitHub. For most writers that is the odd part. For you it is on
 
 ## What it does not have
 
-**A developer community.** Hashnode shows your posts to other developers. We have no feed and no recommendations. People will find you through search, links and your own emails, which is slower.
+**A developer community.** Hashnode shows your posts to other developers. We do not put your posts in front of strangers: there is no trending list and nothing that recommends you to readers. People will find you through search, links and your own emails, which is slower.
 
 **An API.** There is no GraphQL endpoint. What you have instead is the repository: plain Markdown files you can clone, read and script against.
 

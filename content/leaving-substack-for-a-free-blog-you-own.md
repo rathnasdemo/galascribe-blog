@@ -47,6 +47,8 @@ We make Galascribe, which is blog publishing software, so this is a maker's answ
 
 **Substack's network.** Recommendations, Notes and the app's readers stay behind. People will find you through search, links and your own emails, which is slower.
 
+**Your pictures, for now.** The import cannot copy a picture from another site. Each one arrives as a link to where Substack keeps it, the import tells you how many, and you upload them again in the editor.
+
 **Likes and comments on old posts.** The export carries the posts, not the conversation under them.
 
 ## What it costs

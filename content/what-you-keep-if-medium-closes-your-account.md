@@ -43,7 +43,7 @@ Ask for the export today, while you can sign in. That costs nothing and does not
 
 ## A second home that is yours
 
-One site on Galascribe is free, on your own domain, with an email newsletter to 50 subscribers. Basic is $12 a month, or $96 a year, and takes the list to 500. Above 500 the next plan is $149 a month, so a large list is better served elsewhere.
+One site on Galascribe is free, on your own domain, with an email newsletter to 50 subscribers. Basic is $12 a month, or $96 a year, and takes the list to 500. Above 500 the next plan is $149 a month for 2,000, which is not priced for a large free list.
 
 **Your stories.** Galascribe reads Medium's zip in your browser and shows what it found before anything is written. Published stories and drafts are told apart.
 

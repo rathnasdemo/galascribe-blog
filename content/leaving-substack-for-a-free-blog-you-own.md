@@ -26,7 +26,7 @@ faq:
 - question: Can I move my Substack posts and subscribers?
   answer: Yes. Substack lets you download your posts and subscriber list from Settings, under Exports. Galascribe reads the export file in your browser, shows what it found before anything is written, and keeps each post's original date. Subscribers are imported from a CSV file.
 - question: What is the catch?
-  answer: You sign in with a free GitHub account, because every post is saved as a Markdown file in a repository that belongs to you. Readers cannot pay you through Galascribe. Above 500 subscribers the next plan is $149 a month, so it is not the right choice for a large list.
+  answer: You sign in with a free GitHub account, because every post is saved as a Markdown file in a repository that belongs to you. Readers cannot pay you through Galascribe. Above 500 subscribers the next plan is $149 a month for 2,000 and is not priced for a large free list.
 ---
 
 In the last weeks of November a lot of writers asked the same question in public: where do I go after Substack? Read enough of those posts and the same three wishes come back. Somewhere free. A painless move of years of posts and subscribers. No pressure to make money from it.

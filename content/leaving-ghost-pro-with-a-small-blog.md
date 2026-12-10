@@ -37,7 +37,7 @@ Ghost is good software, and none of this is a complaint about it. The question i
 
 One site on Galascribe is free, on your own domain, with an email newsletter to 50 subscribers. Basic is $12 a month, or $96 a year, and takes the list to 500. Ghost's pricing page listed its Starter plan at $18 a month billed yearly when we read it on 8 December 2026. On that page Starter has no paid subscriptions, a 5 MB limit on each uploaded file, and one built-in theme with no custom themes. Check it yourself, because prices and plans change.
 
-Above 500 subscribers our next plan is $149 a month. If your list is that large, stay where you are or host Ghost yourself.
+Above 500 subscribers our next plan is $149 a month, which is more than Ghost, so this guide is for a list of up to 500.
 
 ## What comes with you
 

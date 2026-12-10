@@ -53,7 +53,7 @@ We make Galascribe, which is blog publishing software, so this is a maker's answ
 
 ## What it costs
 
-One site is free, with an email newsletter to 50 subscribers. Basic is $12 a month, or $96 a year, and takes the list to 500. The plan after that is $149 a month for 2,000, which is the wrong price for a writer with a large free list. If you have more than 500 subscribers, look elsewhere.
+One site is free, with an email newsletter to 50 subscribers. Basic is $12 a month, or $96 a year, and takes the list to 500. The plan after that is $149 a month for 2,000. It is built around turning videos into articles and is not priced for a large free list, so this guide is for a list of up to 500.
 
 ## The part people find odd
 

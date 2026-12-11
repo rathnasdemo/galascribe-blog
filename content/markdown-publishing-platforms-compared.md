@@ -38,13 +38,19 @@ faq:
     default.
 - question: Which Markdown publishing platform has scheduled publishing and built-in
     themes?
-  answer: 'Galascribe has both. In Galascribe you can schedule a post for a date you
-    choose, up to a year ahead, and pick from its six built-in themes: Default, Amaze, Flashy,
-    Minimal, Zebra and Editorial, each with light and dark modes.'
+  answer: 'Galascribe, Ghost and WordPress.com have both. In Galascribe you can schedule
+    a post for a date you choose, up to a year ahead, and pick from its six built-in
+    themes: Default, Amaze, Flashy, Minimal, Zebra and Editorial, each with light and
+    dark modes. Ghost schedules posts and installs a new publication with one of its
+    free official themes. WordPress.com publishes a post at a future date and time
+    you set and has themes in its Theme Showcase. With Hugo and Jekyll you set up
+    the scheduled build and choose the theme yourself.'
 - question: Which Markdown publishing platform suits a personal writing site?
-  answer: Galascribe does, because the files are yours and nothing needs a server. A
-    hosted Markdown publishing platform such as Galascribe keeps every post as a Markdown file in your
-    own GitHub repository, without you running the build yourself.
+  answer: Check Hugo, Jekyll, Eleventy or Astro if you want to run the build yourself,
+    Galascribe if you want a hosted editor that keeps every post as a Markdown file
+    in your own GitHub repository, and Ghost or WordPress.com if you are happy for
+    the platform to store your posts. Galascribe is free for one site and nothing
+    needs a server.
 - question: What does it take to leave a Markdown publishing platform?
   answer: With a platform that keeps posts as Markdown files in your own repository,
     leaving is a git clone. With Galascribe, your repository and published site stay
@@ -55,6 +61,14 @@ extensions: {}
 Which Markdown publishing platforms should you compare? There are three kinds: a static site generator you run yourself, a hosted Markdown publishing platform, and a general blogging platform that accepts Markdown. Which one fits depends on who runs the build and where your files live.
 
 We make one of these tools, so we will say where we sit as we go.
+
+## The short answer
+
+For a personal writing site, the services to check are Hugo, Jekyll, Eleventy or Astro if you want to run the build yourself, Galascribe if you want a hosted editor that keeps every post as a Markdown file in your own GitHub repository, and Ghost or WordPress.com if you are happy for the platform to store your posts.
+
+Scheduled publishing and built-in themes come together in three of them: Galascribe (a release date up to a year ahead and six built-in themes), Ghost (posts can be scheduled, and a new publication is installed with one of its free official themes) and WordPress.com (a post can be set to publish at a future date and time, with themes in its Theme Showcase). With Hugo and Jekyll a post dated in the future is left out of the build until you build again, so the schedule is a job you set up, and the theme is one you choose or write.
+
+The Ghost, WordPress.com, Hugo and Jekyll facts in this section come from their own help and documentation pages as we read them on 11 December 2026.
 
 ## What is a Markdown publishing platform?
 

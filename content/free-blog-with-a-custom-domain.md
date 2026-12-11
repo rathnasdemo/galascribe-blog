@@ -4,7 +4,7 @@ schemaVersion: 2.0.0
 id: 01a262f4-37f0-700c-a16a-043cb13c6577
 kind: article
 title: 'Free blog with a custom domain: what each platform charges for your own domain'
-description: A free blog with a custom domain, platform by platform. What Medium, Hashnode, Substack, WordPress.com, Ghost and Galascribe charge, as their own pages say.
+description: A free blog with a custom domain, platform by platform. What Blogger, GitHub Pages, Outrank, Medium, Substack and Galascribe say on their own pages.
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -19,17 +19,17 @@ publishedAt: '2026-12-11T02:35:02.000Z'
 slug: free-blog-with-a-custom-domain
 redirects: []
 extensions: {}
-summary: A writer who searches for a free blog with a custom domain finds that most platforms charge for the domain feature. Medium needs a plan of $100 to $150 a year, Hashnode charges $5 a month, Substack charges $50 once, and WordPress.com does not offer it on its Free plan. Galascribe includes one site on your own domain in its free plan. This post gives each price in the vendor's own words, with the date read, then the steps on Galascribe and what you give up.
+summary: A writer who searches for a free blog with a custom domain finds that most platforms charge for the domain feature. Medium needs a plan of $100 to $150 a year, Hashnode charges $5 a month, Substack charges $50 once, and WordPress.com does not offer it on its Free plan. Blogger, GitHub Pages, Outrank Blogs and Galascribe let a free blog use a domain you own. This post gives each price in the vendor's own words, with the date read, then the steps on Galascribe and what you give up.
 faq:
 - question: Is there a free blog platform with a custom domain?
-  answer: Galascribe's free plan includes one site on your own domain, with an email newsletter to 50 subscribers. We make it, so check the other rows of the table against each vendor's page. You still buy the domain name from a registrar.
+  answer: Yes, four that we could read. Blogger, GitHub Pages, Outrank Blogs and Galascribe each let a free blog use a domain you own. Galascribe's free plan includes one site on your own domain, with an email newsletter to 50 subscribers. We make it, so check the other rows of the table against each vendor's page. You still buy the domain name from a registrar.
 - question: How much does Substack charge for a custom domain?
   answer: 'Substack''s pricing page lists "Custom domain: Optional, one-time $50". Its table is "as of November 2026", and we read the page on 8 December 2026.'
 - question: Can I use a custom domain on a free WordPress.com site?
   answer: Not on the Free plan, which uses a WordPress.com subdomain. WordPress.com's pricing page also says "Free sites display WordPress.com ads to visitors." We read it on 8 December 2026.
 ---
 
-If you type "free blog with custom domain" into a search box, you get a lot of platforms that start free and charge you the moment you want your own address. Here is what each one says on its own pages. We make Galascribe, so read this as a maker's answer. Every other platform's words below were read on 8 December 2026, and prices change, so check the vendor's page before you pay.
+If you type "free blog with custom domain" into a search box, you get a lot of platforms that start free and charge you the moment you want your own address. Here is what each one says on its own pages. We make Galascribe, so read this as a maker's answer. Every other platform's words below were read on 8 December 2026 (Blogger, GitHub Pages and Outrank on 11 December), and prices change, so check the vendor's page before you pay.
 
 If you search for a free blog platform with a custom domain, the short result is that only a few platforms give you the domain on a free plan. The table has what we could read.
 
@@ -43,6 +43,9 @@ If you search for a free blog platform with a custom domain, the short result is
 | WordPress.com | Not on Free | Free plan uses a WordPress.com subdomain |
 | Ghost | On every Ghost(Pro) plan | Starter is $18 a month, billed yearly |
 | beehiiv | Not stated on its pricing page as we read it | Free plan: "Up to 2,500" subscribers |
+| Blogger | In the blog's settings | "When you buy a domain from a domain provider, you can set up your domain and manage its settings in Blogger." |
+| GitHub Pages | Yes | "GitHub Pages supports using custom domains" |
+| Outrank Blogs | Free plan | "Free up to 10,000 visits a month per blog" |
 | Galascribe | Free plan | One site on your own domain |
 
 ## Platform by platform
@@ -58,6 +61,12 @@ If you search for a free blog platform with a custom domain, the short result is
 **Ghost.** Ghost(Pro) includes a custom domain on every plan, but no plan is free. Starter is $18 a month, billed yearly, with 1,000 members.
 
 **beehiiv.** Its pricing page lists a Free plan with up to 2,500 subscribers. We did not read whether the free plan allows a custom domain.
+
+**Blogger.** Blogger is Google's free blog service. Its help page "Set up a custom domain" says: "When you buy a domain from a domain provider, you can set up your domain and manage its settings in Blogger." The page names no charge for it. We did not read what Blogger's export holds.
+
+**GitHub Pages.** GitHub's documentation says "GitHub Pages supports using custom domains" and that Pages "is available in public repositories with GitHub Free". It serves files you give it, so you bring the site generator, the theme and the editor. A free Galascribe site is published to GitHub Pages in your own account, with the editor and the build done for you.
+
+**Outrank Blogs.** Its free-blog page is written for businesses and says: "Free up to 10,000 visits a month per blog, with unlimited posts and pages. Over the limit two months in a row, new posts pause until you upgrade; the blog stays online." On the domain it says: "You only pay your registrar for the domain." Its pricing page gives the paid plan as "$99 per month". We did not read where your posts are kept or how they are exported.
 
 ## How to do it on Galascribe
 

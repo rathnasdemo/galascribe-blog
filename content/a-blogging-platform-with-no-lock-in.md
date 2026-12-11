@@ -4,7 +4,8 @@ schemaVersion: 2.0.0
 id: 01a213c4-22ec-701f-adf9-3ad284d969e4
 kind: article
 title: A blogging platform with no lock-in
-description: No blogging platform has zero lock-in, but you can check what you keep. With Galascribe your posts are Markdown files in a repository you own.
+description: No blogging platform has zero lock-in, but you can check what you keep.
+  With Galascribe your posts are Markdown files in a repository you own.
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -13,21 +14,30 @@ tags:
 - github
 - markdown
 - hosting
-status: draft
-publishAfter: '2026-12-11'
+status: published
 createdAt: '2026-11-25T18:00:00.000Z'
-summary: No platform has zero lock-in, so ask what you keep when you leave. With Galascribe your posts are Markdown files in a GitHub repository you own and your site stays on GitHub if you leave. What stays with us is likes, comments and follows.
-faq:
-- question: 'Which blogging platform has no lock-in?'
-  answer: 'None has zero lock-in, so ask what you keep when you leave. With Galascribe your posts are Markdown files in a GitHub repository you own, and your repository and published site stay on GitHub if you leave.'
-- question: 'What do I keep if I leave Galascribe?'
-  answer: 'Your repository and published site stay on GitHub when you remove Galascribe''s access or close your account. Retiring a site or closing your account deletes nothing in the repository. Leaving is a git clone.'
-- question: 'What does Galascribe still hold?'
-  answer: 'Likes, comments and follows are held by our service, because a static site cannot hold them. A one-file data export of your profile, sites, connections, comments and reactions is available from Account.'
-- question: 'Can I move a blog to Galascribe from WordPress, Ghost, Substack or Medium?'
-  answer: 'Yes. Galascribe reads posts from a WordPress, Ghost, Substack or Medium export file, with a summary of what it found before anything is written.'
+publishedAt: '2026-12-11T08:10:08.538Z'
 slug: a-blogging-platform-with-no-lock-in
 redirects: []
+summary: No platform has zero lock-in, so ask what you keep when you leave. With Galascribe
+  your posts are Markdown files in a GitHub repository you own and your site stays
+  on GitHub if you leave. What stays with us is likes, comments and follows.
+faq:
+- question: Which blogging platform has no lock-in?
+  answer: None has zero lock-in, so ask what you keep when you leave. With Galascribe
+    your posts are Markdown files in a GitHub repository you own, and your repository
+    and published site stay on GitHub if you leave.
+- question: What do I keep if I leave Galascribe?
+  answer: Your repository and published site stay on GitHub when you remove Galascribe's
+    access or close your account. Retiring a site or closing your account deletes
+    nothing in the repository. Leaving is a git clone.
+- question: What does Galascribe still hold?
+  answer: Likes, comments and follows are held by our service, because a static site
+    cannot hold them. A one-file data export of your profile, sites, connections,
+    comments and reactions is available from Account.
+- question: Can I move a blog to Galascribe from WordPress, Ghost, Substack or Medium?
+  answer: Yes. Galascribe reads posts from a WordPress, Ghost, Substack or Medium
+    export file, with a summary of what it found before anything is written.
 extensions: {}
 ---
 

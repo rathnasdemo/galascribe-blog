@@ -87,7 +87,7 @@ If your source is "GitHub Actions" and the deploy job never finishes while GitHu
 - Permissions. "The job must have a minimum of pages: write and id-token: write permissions."
 - The link to the build job. The `needs` setting must name the build job. GitHub warns: "Not setting this parameter may result in an independent deployment that continuously searches for an artifact that hasn't been created."
 
-Two limits also apply. "GitHub Pages deployments will timeout if they take longer than 10 minutes." And for sites that publish from a branch: "GitHub Pages sites have a soft limit of 10 builds per hour. This limit does not apply if you build and publish your site with a custom GitHub Actions workflow." If you pushed many small commits in an hour, that limit is one more thing to rule out.
+Two limits also apply. "GitHub Pages deployments will timeout if they take longer than 10 minutes." If a deployment stops at that mark while it is still copying your files, check the size of the built site before you try again. GitHub's rule: "Published GitHub Pages sites may be no larger than 1 GB." And for sites that publish from a branch: "GitHub Pages sites have a soft limit of 10 builds per hour. This limit does not apply if you build and publish your site with a custom GitHub Actions workflow." If you pushed many small commits in an hour, that limit is one more thing to rule out.
 
 ### 5. The run is green and the page is old
 

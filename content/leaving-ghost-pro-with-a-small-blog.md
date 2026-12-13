@@ -53,6 +53,8 @@ Above 500 subscribers our next plan is $149 a month, which is more than Ghost, s
 
 **Paid memberships.** Galascribe cannot charge readers. If your Ghost site earns money, this is not your next home.
 
+Most Ghost sites do not. Synaps Media, a company that hosts Ghost sites, reads the public side of every live Ghost site it can find. Its report with data as of 1 December 2026 could read the membership settings of about 54,700 sites and says "12% sell paid subscriptions". Among the sites it sorts as Personal the share is 9%, and the median member count of those that posted in the last 90 days and show a count is 19 ([The State of Ghost, November 2026](https://www.synapsmedia.com/state-of-ghost/2026-november/), CC BY 4.0). It counts a site as selling when it has a paid tier and Stripe connected.
+
 **Your theme and integrations.** There are six built-in themes, and no theme upload.
 
 **Your pictures, for now.** The import cannot copy a picture from another site. Each one arrives as a link to the original, the import tells you how many, and you upload them again in the editor. Save your pictures before you close the Ghost plan, because the links stop working when the old site does.

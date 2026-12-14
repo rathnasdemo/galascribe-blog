@@ -24,7 +24,7 @@ faq:
 - question: Which blogging and newsletter platforms have shut down?
   answer: Among those recorded here with a source are AOL Journals and AOL Hometown (2008), JournalSpace, Yahoo 360 and GeoCities (2009), Vox (2010), Posterous (2013), Yahoo Voices (2014), App.net (2017), Storify (2018), consumer Google+ (2019), Soup.io and Yahoo Groups (2020), Facebook Bulletin (announced 2022), Revue and Pebble (2023), TinyLetter (2024), Post News (announced 2024), Cohost (read-only from 2 October 2024), Typepad (30 September 2025), Pillowfort (4 December 2026) and Listed (31 December 2026).
 - question: How much notice do writers get when a platform closes?
-  answer: In the closures recorded here where both dates are known, the time from the announcement, or the first report of it, to the cut-off was 8 days for Pebble, 10 for Soup.io, 29 for Yahoo Voices, 34 for Typepad, 35 for Revue, 44 for Yahoo 360, 46 for Pillowfort, 61 for App.net, 62 for consumer Google+, 74 for Posterous, 92 for TinyLetter and 155 for Storify.
+  answer: In the closures recorded here where both dates are known, the time from the announcement, or the first report of it, to the cut-off was 8 days for Pebble, 10 for Soup.io, 29 for Yahoo Voices, 34 for Typepad, 35 for Revue, 45 for Yahoo 360, 46 for Pillowfort, 61 for App.net, 62 for consumer Google+, 74 for Posterous, 92 for TinyLetter and 155 for Storify.
 - question: How do I add or correct an entry?
   answer: Write to support@galascribe.com with a link to the platform's own announcement or a news report that quotes it. An entry goes in only when its date and wording have been read on such a page.
 ---
@@ -105,7 +105,7 @@ There is a one-minute film of these notice periods: [34 days](https://youtu.be/U
 
 ## 2014
 
-**Yahoo Voices and the Yahoo Contributor Network. Reported 2 July 2014, Voices closed 31 July 2014. 29 days.** Yahoo's notice, as carried by The Next Web: "On July 31, Voices.Yahoo.com will be shut down and at the end of August, Contributor.Yahoo.com closes." The report gives the dates and says nothing about what the writers who published there could take with them. Source: [The Next Web](https://thenextweb.com/news/yahoo-putting-products-pasture-focus), 2 July 2014, read 9 December 2026.
+**Yahoo Voices and the Yahoo Contributor Network. Announced 2 July 2014, Voices closed 31 July 2014. 29 days.** Yahoo's own post said: "On July 31, Voices.Yahoo.com will be shut down and at the end of August, Contributor.Yahoo.com closes." What writers were given: the post names nothing they could take with them. It says only: "Yahoo will be notifying contributors and please refer to this FAQ for more details." Source: Yahoo's [own post](https://web.archive.org/web/20150106225006/https://yahoo.tumblr.com/post/90564142294/furthering-our-focus), 2 July 2014, as archived on 6 January 2015, read 13 December 2026; reported the same day by [The Next Web](https://thenextweb.com/news/yahoo-putting-products-pasture-focus).
 
 ## 2013
 
@@ -121,7 +121,7 @@ There is a one-minute film of these notice periods: [34 days](https://youtu.be/U
 
 **GeoCities (Yahoo). Closed 26 October 2009.** Yahoo's final notice to its users, as quoted by Tom's Hardware: "On October 26, 2009, your GeoCities site will no longer appear on the Web, and you will no longer be able to access your GeoCities account and file". What people were given: an offer to move to Yahoo's paid hosting. "The Yahoo! service would cost users $4.95 per month for the first year and $9.95 per month after that." The report says the closing was announced in June and gives no day. Source: [Tom's Hardware](https://www.tomshardware.com/news/Yahoo-Closing-Geocities-Final-Notice,8812.html), October 2009, read 9 December 2026.
 
-**Yahoo 360. Reported 30 May 2009, closed 13 July 2009. 44 days.** The report said of the service's users and their content: "They will now be able to either export it into their Yahoo profiles or to a blogging platform like WordPress or Blogger". Source: [CBS News, from paidContent](https://www.cbsnews.com/news/yahoo-says-it-will-finally-close-yahoo-360), 30 May 2009, read 9 December 2026.
+**Yahoo 360. Announced 29 May 2009, closed 13 July 2009. 45 days.** Its own post said: "Today, we’re able to firmly say that on July 13, 2009 Yahoo! 360° will be closing down". What writers were given: a blog inside the new Yahoo profile, or "the ability to export your blog and all of your content" to WordPress, Blogger or Movable Type, with an archive: "We’ll even generate an archive with all of your entries and photos and will send you a link to download the archive." Source: the Yahoo 360 team's [own post](https://web.archive.org/web/20090706021852/https://blog.360.yahoo.com/product_360), 29 May 2009, as archived on 6 July 2009, read 13 December 2026; reported the next day by [CBS News, from paidContent](https://www.cbsnews.com/news/yahoo-says-it-will-finally-close-yahoo-360).
 
 **JournalSpace. Reported 2 January 2009.** Data Center Knowledge reported: "Journalspace is shutting down after all its user data was lost." There was no working backup. "The data was simply gone. Overwritten." What writers were given: nothing, because nothing was left to give. Source: [Data Center Knowledge](https://datacenterknowledge.com/business/data-loss-dooms-blog-hosting-service), 2 January 2009, read 9 December 2026.
 
@@ -131,7 +131,7 @@ There is a one-minute film of these notice periods: [34 days](https://youtu.be/U
 
 ## What the entries have in common
 
-Twenty-one of the thirty-one are closures. Where both dates are known, the time between the announcement, or the first report of it, and the cut-off was 8, 10, 29, 34, 35, 44, 46, 61, 62, 74, 92 and 155 days. Once there was no notice at all: JournalSpace lost what its writers had written and closed. In several of the others, what a writer could take away depended on a tool the closing platform still had to keep running, or had not finished building.
+Twenty-one of the thirty-one are closures. Where both dates are known, the time between the announcement, or the first report of it, and the cut-off was 8, 10, 29, 34, 35, 45, 46, 61, 62, 74, 92 and 155 days. Once there was no notice at all: JournalSpace lost what its writers had written and closed. In several of the others, what a writer could take away depended on a tool the closing platform still had to keep running, or had not finished building.
 
 The other ten took something away without closing: a feature ended or moved to a paid plan, a free allowance was cut, or a kind of writing was no longer allowed. Four of them protected the writers who already had it.
 

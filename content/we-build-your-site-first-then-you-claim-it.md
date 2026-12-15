@@ -4,7 +4,8 @@ schemaVersion: 2.0.0
 id: 01a17138-2dd6-7aa4-a6cf-038e30e37582
 kind: article
 title: We build your site first, then you claim it
-description: We build a creator's site from their own videos before they ask, and hand it over only after they prove the channel is theirs.
+description: We build a creator's site from their own videos before they ask, and
+  hand it over only after they prove the channel is theirs.
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -13,25 +14,38 @@ tags:
 - claim
 - handover
 - trust
-status: draft
-publishAfter: '2026-12-15'
+status: published
 createdAt: '2026-10-25T04:01:09.000Z'
-summary: 'Before a creator has heard of us, we can build a site from their videos: three articles, likes and comments on, hidden from search engines, in a GitHub organization we own. A creator claims it by proving they own the YouTube channel, then the repository itself is transferred to their GitHub account.'
-faq:
-- question: 'Why does Galascribe build a site before I have agreed to anything?'
-  answer: 'On 2026-10-23 we decided to build a preview for every prospect before the first email, so the email links to their own page instead of an example from another channel. While the site is ours it is hidden from search engines and removable on request.'
-- question: 'How do I prove I own the YouTube channel for a Galascribe claim?'
-  answer: 'By one of two routes. Google''s read-only YouTube permission checks that the claimed channel''s ID is among the channels your account owns, and we revoke the access on every outcome. Or paste a one-time code that expires in 24 hours into the channel description.'
-- question: 'What happens to the repository when I claim a Galascribe site?'
-  answer: 'Move my site transfers the repository itself, not a copy, to your GitHub account or organization. Canonical links, the sitemap and og:url then use your own address, the preview notice is gone, and likes and comments made before the move are kept.'
-- question: 'Does a claimed Galascribe site stay hidden from search engines?'
-  answer: 'No. The rule that hides previews lives on our preview host, not on yours, so search engines are allowed on your site unless you add a Disallow rule yourself.'
+publishedAt: '2026-12-15T08:17:47.441Z'
 slug: we-build-your-site-first-then-you-claim-it
 redirects: []
 listen:
   audio: assets/listen/we-build-your-site-first-then-you-claim-it.mp3
   durationSeconds: 417
   format: conversation
+summary: 'Before a creator has heard of us, we can build a site from their videos:
+  three articles, likes and comments on, hidden from search engines, in a GitHub organization
+  we own. A creator claims it by proving they own the YouTube channel, then the repository
+  itself is transferred to their GitHub account.'
+faq:
+- question: Why does Galascribe build a site before I have agreed to anything?
+  answer: On 2026-10-23 we decided to build a preview for every prospect before the
+    first email, so the email links to their own page instead of an example from another
+    channel. While the site is ours it is hidden from search engines and removable
+    on request.
+- question: How do I prove I own the YouTube channel for a Galascribe claim?
+  answer: By one of two routes. Google's read-only YouTube permission checks that
+    the claimed channel's ID is among the channels your account owns, and we revoke
+    the access on every outcome. Or paste a one-time code that expires in 24 hours
+    into the channel description.
+- question: What happens to the repository when I claim a Galascribe site?
+  answer: Move my site transfers the repository itself, not a copy, to your GitHub
+    account or organization. Canonical links, the sitemap and og:url then use your
+    own address, the preview notice is gone, and likes and comments made before the
+    move are kept.
+- question: Does a claimed Galascribe site stay hidden from search engines?
+  answer: No. The rule that hides previews lives on our preview host, not on yours,
+    so search engines are allowed on your site unless you add a Disallow rule yourself.
 extensions: {}
 ---
 

@@ -74,6 +74,6 @@ The decision survived the rewrite for creators' pages. v1 had no hosted interfac
 
 Likes and comments are the one thing a page cannot do by itself. It cannot count them, so the built page asks our API for them as data. The page is still GitHub's.
 
-Before you put a publication on Pages, with us or without us, check three numbers against your own site: the size of the built output with every image, how long a full build and deploy takes, and your monthly traffic. If any of them is close to GitHub's limits, plan for that now.
+Here are our own three numbers for this blog, read on 2026-12-16, so you can set yours beside them. It had 42 published posts that day. The site its last publish handed to Pages was 41,672,727 bytes as GitHub's API reports the artifact, about 42 MB, or 4% of the size limit. The last seven publishes that ran to the end took between 207 and 256 seconds from start to live. Traffic is the easy one for us: the counter all our sites share showed about 520 visits from outside in 30 days, and if every one of them had downloaded the whole site, that would be about 22 GB of the 100. Of the three, time is the one we are nearest to. A whole publish already takes more than a third of ten minutes, though our count includes the build and GitHub's limit is on the deployment alone.
 
 To start a site on GitHub Pages, the start flow is at [app.galascribe.com](https://app.galascribe.com/)

@@ -4,7 +4,8 @@ schemaVersion: 2.0.0
 id: 01a213c4-22ed-76bb-b750-af26ae7a781f
 kind: article
 title: A blog platform for AI search and llms.txt
-description: Galascribe sites publish llms.txt, llms-full.txt, a sitemap, structured data and robots.txt. Nobody can promise an AI assistant will cite a page.
+description: Galascribe sites publish llms.txt, llms-full.txt, a sitemap, structured
+  data and robots.txt. Nobody can promise an AI assistant will cite a page.
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -13,21 +14,31 @@ tags:
 - llms-txt
 - publishing
 - hosting
-status: draft
-publishAfter: '2026-12-16'
+status: published
 createdAt: '2026-11-25T18:00:00.000Z'
-summary: Every Galascribe site publishes llms.txt, llms-full.txt, a sitemap, robots.txt and structured data, so crawlers and assistants can read it. We cannot promise that any AI assistant or search engine will cite a page, and nobody honestly can. The files are only a way to be read, not a way to be chosen.
-faq:
-- question: 'What is llms.txt?'
-  answer: 'A Markdown file at the root of a site, in the llmstxt.org layout, that gives language-model assistants an index of the site. A companion llms-full.txt can carry the full text of every article.'
-- question: 'Which blog platforms work with AI search and llms.txt?'
-  answer: 'Any site can publish an llms.txt file. Galascribe generates llms.txt and llms-full.txt for every site, with a sitemap, robots.txt and structured data, so you do not write them by hand.'
-- question: 'Will AI assistants cite my Galascribe blog?'
-  answer: 'We cannot promise that, and no platform honestly can. These files let crawlers and assistants read your site. Whether one cites a page is the assistant''s decision.'
-- question: 'Can I stop AI crawlers from reading my Galascribe site?'
-  answer: 'Galascribe has a setting for AI crawlers, and robots.txt can block them. Posts you mark to stay out of search results are left out of the sitemap and out of llms.txt.'
+publishedAt: '2026-12-16T08:28:43.811Z'
 slug: a-blog-platform-for-ai-search-and-llms-txt
 redirects: []
+summary: Every Galascribe site publishes llms.txt, llms-full.txt, a sitemap, robots.txt
+  and structured data, so crawlers and assistants can read it. We cannot promise that
+  any AI assistant or search engine will cite a page, and nobody honestly can. The
+  files are only a way to be read, not a way to be chosen.
+faq:
+- question: What is llms.txt?
+  answer: A Markdown file at the root of a site, in the llmstxt.org layout, that gives
+    language-model assistants an index of the site. A companion llms-full.txt can
+    carry the full text of every article.
+- question: Which blog platforms work with AI search and llms.txt?
+  answer: Any site can publish an llms.txt file. Galascribe generates llms.txt and
+    llms-full.txt for every site, with a sitemap, robots.txt and structured data,
+    so you do not write them by hand.
+- question: Will AI assistants cite my Galascribe blog?
+  answer: We cannot promise that, and no platform honestly can. These files let crawlers
+    and assistants read your site. Whether one cites a page is the assistant's decision.
+- question: Can I stop AI crawlers from reading my Galascribe site?
+  answer: Galascribe has a setting for AI crawlers, and robots.txt can block them.
+    Posts you mark to stay out of search results are left out of the sitemap and out
+    of llms.txt.
 extensions: {}
 ---
 

@@ -101,6 +101,26 @@ You can re-run a run from its page in the Actions tab. One detail is easy to mis
 
 After an incident, a re-run is often all that is needed. If a queued run never starts, one way out is to cancel it and push a small new commit.
 
+### 7. The retry itself stays queued and will not cancel
+
+This one is newer than the rest of this guide. Between 13 December 2026, 21:43 UTC, and 15 December, 08:36 UTC, four people opened the same question on GitHub's community forum (discussions 215503, 215506, 215507 and 215628). The build had passed. The Pages deployment had failed. The retry then sat in "Queued", and the Cancel button did nothing; one of them got HTTP 409 back. GitHub's status page showed no incident that names Pages or Actions in those days, only "Incident with Webhooks" on 13 December, so step 1 of this guide would have told you all was well.
+
+GitHub documents two calls that fit, and neither needs a new commit or a change in the Pages settings.
+
+**Force cancel the stuck run.** GitHub's REST documentation: "You should only use this endpoint to cancel a workflow run when the workflow run is not responding to `POST /repos/{owner}/{repo}/actions/runs/{run_id}/cancel`".
+
+```
+gh api -X POST repos/OWNER/REPO/actions/runs/RUN_ID/force-cancel
+```
+
+**Ask Pages for a build of the same commit.** This applies only to a site that publishes from a branch. The documentation: "This has the same effect as pushing a commit to your default branch, but does not require an additional commit."
+
+```
+gh api -X POST repos/OWNER/REPO/pages/builds
+```
+
+We have not seen either call clear this fault, and nobody in the four threads has written that one did. One report says the opposite of a plain re-run: in discussion 215628 another user advised cancelling the queued retry and re-running the first failed run, and on 16 December the person who asked wrote back, "The rerun landed in the same queue: attempt 1 has been queued since Dec 15, 15:30 UTC+2, with no jobs created and no new deployment. The status page shows Pages and Actions operational." So a re-run alone is not the fix here. Two answers in those threads say the force cancel can itself answer 409 when the retry never entered the queue. If it does that for you, post the response in your thread: it is the evidence that this is one fault on GitHub's side and not yours.
+
 ## HTTPS will not turn on
 
 ### 1. Wait an hour
@@ -158,6 +178,9 @@ Read on 10 December 2026.
 - GitHub Pages, troubleshooting custom domains: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/troubleshooting-custom-domains-and-github-pages
 - GitHub Pages, verifying your custom domain: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages
 - GitHub Actions, re-running workflows and jobs: https://docs.github.com/en/actions/how-tos/manage-workflow-runs/re-run-workflows-and-jobs
+- GitHub REST API, workflow runs (force cancel), read on 15 December 2026: https://docs.github.com/en/rest/actions/workflow-runs
+- GitHub REST API, Pages (request a build), read on 15 December 2026: https://docs.github.com/en/rest/pages/pages
+- GitHub community discussions 215503, 215506, 215507 and 215628, read on 15 and 16 December 2026: https://github.com/orgs/community/discussions/215628
 - GitHub Status, incident of 25 November 2026: https://stspg.io/5qj9j0p5g4cr
 - GitHub Status, incident of 7 December 2026: https://stspg.io/cnznxb68y8n8
 - GitHub Status, incident history: https://www.githubstatus.com/history

@@ -41,6 +41,8 @@ On 2026-10-21 our scheduled send job ran three times and sent nothing, and all t
 
 We built that window so that an email lands in the recipient's morning. It also meant nobody got one that day. That is how we want the brakes to behave: when the machine is late, it does nothing, and we fix the schedule instead of loosening the brake. Below is the whole machine as of 2026-10-24: how we find creators, who approves what, what the sender may do, and what we refuse to do.
 
+A note from 16 December 2026: we closed the campaigns this machine ran on 10 December. What follows describes it as it stood on 24 October, and the brakes are the part we would build the same way again.
+
 ## Finding is the slow part
 
 Our design note of 2026-10-18 set the shape: find about fifty candidate channels a day and send five to ten emails a day. The gap is on purpose: a person finds some addresses by hand and reads every draft, and a low send rate protects the sending domain's reputation.

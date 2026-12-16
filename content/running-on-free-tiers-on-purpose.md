@@ -14,7 +14,7 @@ tags:
 - github
 - cloudflare
 status: draft
-publishAfter: '2026-12-18'
+publishAfter: '2026-12-19'
 createdAt: '2026-10-25T04:01:09.000Z'
 summary: 'Galascribe serves every creator site from GitHub Pages and the App from Cloudflare Pages, so readers never touch our servers or bill. Paid compute is one DigitalOcean Droplet, a managed PostgreSQL database, storage and a registry, planned at about $49 a month on 2026-09-09. The free tiers cost us too: GitHub Actions minutes ran out, so we deploy from a workstation.'
 faq:

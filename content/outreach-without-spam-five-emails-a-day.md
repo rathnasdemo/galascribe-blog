@@ -4,8 +4,7 @@ schemaVersion: 2.0.0
 id: 01a17138-2dc9-77e0-aa2b-d7a46bacf101
 kind: article
 title: Outreach without spam, with a cap, a window and a person on every row
-description: How we find creators and email them, with a person approving every row,
-  sends capped at ten a weekday and a plain no ending the thread.
+description: 'How we emailed creators until we closed the campaigns on 10 December 2026: a person approved every row, ten sends a weekday at most, and a plain no ended it.'
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -23,11 +22,7 @@ listen:
   audio: assets/listen/outreach-without-spam-five-emails-a-day.mp3
   durationSeconds: 419
   format: conversation
-summary: Galascribe's cold outreach to creators has a person approving every row,
-  a ceiling of ten emails per weekday, a 09:00 to 12:00 Chicago send window and a
-  stop rule written as code. A plain no marks the address unsubscribed. As of 2026-10-24
-  about 2% of the channels we enrich pass our criteria, so supply limits volume, not
-  sending.
+summary: "Until we closed the campaigns on 10 December 2026, Galascribe's cold outreach to creators had a person approving every row, a ceiling of ten emails per weekday, a 09:00 to 12:00 Chicago send window and a stop rule written as code. A plain no marked the address unsubscribed. As of 2026-10-24 about 2% of the channels we enriched passed our criteria, so supply limited volume, not sending."
 faq:
 - question: How many cold emails does Galascribe send per day?
   answer: As of 2026-10-24 the ceiling is ten emails per weekday, counted on the Pacific

@@ -70,7 +70,7 @@ Nothing here asks you to stop writing on Medium. Keep the audience there and kee
 ## The steps
 
 1. On Medium: Settings, then Security and apps, then Download your information. Wait for the email and save the zip.
-2. At [app.galascribe.com](https://app.galascribe.com/), continue with GitHub and set up a site. It is four short steps.
+2. At [app.galascribe.com](https://app.galascribe.com/), start a blog. It is one step on GitHub: sign in there or make a free account, then press Install.
 3. Open Posts and choose Import. Choose the zip.
 4. Check what it found, import, read through the posts, and press Publish when they read right.
 5. Point your domain at the new site, and put its address in your Medium profile.

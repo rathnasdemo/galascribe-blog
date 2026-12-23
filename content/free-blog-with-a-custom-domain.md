@@ -72,7 +72,7 @@ If you search for a free blog platform with a custom domain, the short result is
 
 Galascribe's free plan is one site on your own domain, with an email newsletter to 50 subscribers. We do not charge for the domain feature. You buy the domain name itself from a registrar of your choice.
 
-1. At [app.galascribe.com](https://app.galascribe.com/), continue with GitHub and set up a site. It is four short steps.
+1. At [app.galascribe.com](https://app.galascribe.com/), start a blog. It is one step on GitHub: sign in there or make a free account, then press Install.
 2. Write a post, or import from Substack, WordPress, Medium or Ghost.
 3. Press Publish. The site is built from the files in your own GitHub repository.
 4. Point your domain at the site.

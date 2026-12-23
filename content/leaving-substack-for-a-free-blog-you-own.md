@@ -62,7 +62,7 @@ You sign in with a GitHub account. It is free, and the reason is the point of th
 ## The steps
 
 1. In Substack: Settings, then Exports. Download the zip file.
-2. At [app.galascribe.com](https://app.galascribe.com/), continue with GitHub and set up a site. It is four short steps.
+2. At [app.galascribe.com](https://app.galascribe.com/), start a blog. It is one step on GitHub: sign in there or make a free account, then press Install.
 3. Open Posts and choose Import. Choose the export file and check what it found.
 4. Import, look through the posts, and press Publish when they read right.
 5. Import your subscriber CSV, then tell your readers the new address from Substack before you stop writing there.

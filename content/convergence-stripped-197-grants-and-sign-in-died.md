@@ -4,7 +4,9 @@ schemaVersion: 2.0.0
 id: 01a1740c-9f8d-7e4b-b9ea-2a3d2f9b9531
 kind: article
 title: Convergence stripped 197 grants, and sign-in died with permission denied
-description: A deny-by-default database reset plus a hand-kept allow list removed 197 privileges and broke GitHub sign-in; deriving the list from the changelog fixed it.
+description: A deny-by-default database reset plus a hand-kept allow list removed
+  197 privileges and broke GitHub sign-in; deriving the list from the changelog fixed
+  it.
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -13,25 +15,37 @@ tags:
 - deploys
 - permissions
 - incidents
-status: draft
-publishAfter: '2026-12-25'
+status: published
 createdAt: '2026-10-25T17:12:26.000Z'
-summary: 'On 2026-09-25 every GitHub sign-in on production failed with ''permission denied for table''. Our deploy revokes the runtime roles'' privileges and re-grants only what a manifest lists, and the manifest declared 40 table authorities while the API''s changelog executes 357 privileges. Deriving the manifest from the changelog fixed it, and a test now fails when the two disagree.'
-faq:
-- question: 'Why did GitHub sign-in fail with ''permission denied for table''?'
-  answer: 'The deploy revoked the API runtime role''s privileges and re-granted only the manifest''s 40 table authorities, while the changelog executes 357. The role lost SELECT, INSERT and UPDATE on the table that stores sign-in credentials.'
-- question: 'How did Galascribe fix the missing database grants?'
-  answer: 'A script now replays every GRANT and REVOKE the changelog executes, in the order the migration tool applies them, and the manifest is its output. A test diffs the manifest against a fresh derivation and fails when they disagree.'
-- question: 'Why did local tests not catch the missing grants?'
-  answer: 'A superuser bypasses ownership checks, so the local harness never saw a silent no-op or a missing schema privilege. The post recommends running convergence and its checks as the least privileged identity production uses.'
-- question: 'What should I check if I reset privileges and re-grant from a list?'
-  answer: 'Count both sides of the list, generate the list from the source of truth, and run the convergence and its follow-up check as the least privileged identity your production database uses.'
+publishedAt: '2026-12-25T08:40:22.838Z'
 slug: convergence-stripped-197-grants-and-sign-in-died
 redirects: []
 listen:
   audio: assets/listen/convergence-stripped-197-grants-and-sign-in-died.mp3
   durationSeconds: 378
   format: conversation
+summary: On 2026-09-25 every GitHub sign-in on production failed with 'permission
+  denied for table'. Our deploy revokes the runtime roles' privileges and re-grants
+  only what a manifest lists, and the manifest declared 40 table authorities while
+  the API's changelog executes 357 privileges. Deriving the manifest from the changelog
+  fixed it, and a test now fails when the two disagree.
+faq:
+- question: Why did GitHub sign-in fail with 'permission denied for table'?
+  answer: The deploy revoked the API runtime role's privileges and re-granted only
+    the manifest's 40 table authorities, while the changelog executes 357. The role
+    lost SELECT, INSERT and UPDATE on the table that stores sign-in credentials.
+- question: How did Galascribe fix the missing database grants?
+  answer: A script now replays every GRANT and REVOKE the changelog executes, in the
+    order the migration tool applies them, and the manifest is its output. A test
+    diffs the manifest against a fresh derivation and fails when they disagree.
+- question: Why did local tests not catch the missing grants?
+  answer: A superuser bypasses ownership checks, so the local harness never saw a
+    silent no-op or a missing schema privilege. The post recommends running convergence
+    and its checks as the least privileged identity production uses.
+- question: What should I check if I reset privileges and re-grant from a list?
+  answer: Count both sides of the list, generate the list from the source of truth,
+    and run the convergence and its follow-up check as the least privileged identity
+    your production database uses.
 extensions: {}
 ---
 

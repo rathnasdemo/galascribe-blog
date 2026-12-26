@@ -39,8 +39,8 @@ faq:
 - question: Which Markdown publishing platform has scheduled publishing and built-in
     themes?
   answer: 'Galascribe, Ghost and WordPress.com have both. In Galascribe you can schedule
-    a post for a date you choose, up to a year ahead, and pick from its six built-in
-    themes: Default, Amaze, Flashy, Minimal, Zebra and Editorial, each with light and
+    a post for a date you choose, up to a year ahead, and pick from its seven built-in
+    themes: Default, Amaze, Flashy, Minimal, Zebra, Storybook and Editorial, each with light and
     dark modes. Ghost schedules posts and installs a new publication with one of its
     free official themes. WordPress.com publishes a post at a future date and time
     you set and has themes in its Theme Showcase. With Hugo and Jekyll you set up

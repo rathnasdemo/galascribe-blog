@@ -58,7 +58,7 @@ You sign in with GitHub. For most writers that is the odd part. For you it is on
 
 **An importer for Hashnode.** We read exports from Substack, WordPress, Medium and Ghost, and not from Hashnode. Posts move one at a time: copy a post's Markdown and paste it into the editor's Markdown view. Ten posts is an evening. Three hundred is a reason to stay.
 
-**Theme code.** There are six built-in themes, and no theme upload.
+**Theme code.** There are seven built-in themes, and no theme upload.
 
 ## Who should stay on Hashnode
 

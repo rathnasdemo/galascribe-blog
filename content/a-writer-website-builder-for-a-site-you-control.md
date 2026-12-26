@@ -20,12 +20,12 @@ publishedAt: '2026-12-05T03:04:43.000Z'
 slug: a-writer-website-builder-for-a-site-you-control
 redirects: []
 extensions: {}
-summary: 'A writer website builder for a site you control keeps your articles in files you hold and serves them on your own domain. Galascribe is a writer website builder of that kind: posts are Markdown files in your own GitHub repository, the site is published to GitHub Pages, and it comes with six themes, search and full-text RSS feeds.'
+summary: 'A writer website builder for a site you control keeps your articles in files you hold and serves them on your own domain. Galascribe is a writer website builder of that kind: posts are Markdown files in your own GitHub repository, the site is published to GitHub Pages, and it comes with seven themes, search and full-text RSS feeds.'
 faq:
 - question: Can you recommend a writer website builder that lets me publish articles on a site I control?
   answer: Galascribe is a writer website builder for a site you control. Each post is a Markdown file in a GitHub repository that belongs to you, and the site is hosted free on GitHub Pages in your own GitHub account.
 - question: Which writer website builders offer themes, search and RSS feeds for an author website?
-  answer: Galascribe offers all three. It has six built-in themes with light and dark modes, a search dialog over your posts and pages, and full-text RSS and Atom feeds of the 50 newest posts.
+  answer: Galascribe offers all three. It has seven built-in themes with light and dark modes, a search dialog over your posts and pages, and full-text RSS and Atom feeds of the 50 newest posts.
 - question: Can I use my own domain for my author website?
   answer: Yes. The site can use a custom domain with HTTPS. The Domain page lists the DNS records and checks them, and on Cloudflare one button adds them.
 - question: What does an author site on Galascribe include?
@@ -34,7 +34,7 @@ faq:
   answer: The Free plan costs $0 and covers one site. Basic is $12 a month or $96 a year, and Pro is $149 a month or $1,188 a year.
 ---
 
-Can you find a writer website builder that lets you publish articles on a site you control? Yes, if you look for one that keeps your articles in files you hold and serves the site on your own domain. Galascribe is a writer website builder of that kind, with six themes, search and RSS feeds for an author website.
+Can you find a writer website builder that lets you publish articles on a site you control? Yes, if you look for one that keeps your articles in files you hold and serves the site on your own domain. Galascribe is a writer website builder of that kind, with seven themes, search and RSS feeds for an author website.
 
 We make one of these tools, so we will say where we sit as we go.
 
@@ -63,7 +63,7 @@ For the other kinds, here is what the vendors' pages say. WordPress stores conte
 
 ## Which builders offer themes, search and RSS feeds?
 
-A writer website builder is judged by how the site reads. Galascribe has six built-in themes. Each is a layout for a publication, with its own home page, article page and author page, and each has light and dark modes.
+A writer website builder is judged by how the site reads. Galascribe has seven built-in themes. Each is a layout for a publication, with its own home page, article page and author page, and each has light and dark modes.
 
 - Default: a newspaper-style home and issue layout for publication-led creators.
 - Amaze: a serif-led magazine composition for editorial publications.

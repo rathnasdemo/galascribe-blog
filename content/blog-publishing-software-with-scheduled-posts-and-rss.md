@@ -86,7 +86,7 @@ Galascribe is blog publishing software for a site you own. Each post is a Markdo
 
 You write in a visual editor with a Markdown view, and a post is saved as Markdown. You can preview it on a desktop and on a phone. Posts can hold tables, code blocks with syntax highlighting, images and galleries.
 
-The site comes with six built-in themes: Default, Amaze, Flashy, Minimal, Zebra and Editorial. Each has light and dark modes, with six color sets (Midnight, Oxblood, Forest, Plum, Ember and Graphite) or your own colors. A search button in the header of every site opens a search dialog over an index of your posts and pages.
+The site comes with seven built-in themes: Default, Amaze, Flashy, Minimal, Zebra, Storybook and Editorial. Each has light and dark modes, and all but Storybook take six color sets (Midnight, Oxblood, Forest, Plum, Ember and Graphite) or your own colors. A search button in the header of every site opens a search dialog over an index of your posts and pages.
 
 Every site has archive pages by year, tags, series, author pages and an About page. When you rename a post, the old address redirects. The site can use a custom domain with HTTPS. The Domain page lists the DNS records and checks them, and on Cloudflare one button adds them.
 

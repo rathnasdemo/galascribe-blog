@@ -68,7 +68,7 @@ The site then lives where any GitHub Pages site lives. Because it is static file
 | Where posts live | Markdown files in your repository | Markdown files in your repository |
 | Where the site is served | GitHub Pages, or any static host | GitHub Pages by default |
 | Writing tool | Your text editor | An editor with live preview, drafts and scheduled release |
-| Theme | You choose or write one | One of six themes |
+| Theme | You choose or write one | One of seven themes |
 | Price | Your time | Free for one site; Basic $12 a month, Pro $149 a month |
 
 Both routes end in the same place: Markdown files you can clone, and a static site. The difference is who does the work in between.

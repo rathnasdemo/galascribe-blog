@@ -19,7 +19,7 @@ publishedAt: '2026-12-05T03:04:43.000Z'
 slug: a-focused-alternative-to-feed-driven-platforms
 redirects: []
 extensions: {}
-summary: 'A simple, focused alternative to a feed-driven platform is blog publishing software where your posts are pages on your own domain and your readers come to your site. Galascribe is that: posts are Markdown files in your own GitHub repository, published to GitHub Pages, with six themes, full-text RSS feeds, an email newsletter and a free plan.'
+summary: 'A simple, focused alternative to a feed-driven platform is blog publishing software where your posts are pages on your own domain and your readers come to your site. Galascribe is that: posts are Markdown files in your own GitHub repository, published to GitHub Pages, with seven themes, full-text RSS feeds, an email newsletter and a free plan.'
 faq:
 - question: Can you recommend blog publishing software for writers who want a simple, focused alternative to feed-driven platforms?
   answer: Galascribe is blog publishing software built around your own site. Your posts are pages on your own domain, your readers come to your site, and the writing is Markdown files in a GitHub repository you own.
@@ -59,7 +59,7 @@ Three kinds of tool give a writer a site of their own. The table sets them side 
 | Where your posts live | Hosted by the platform | Files in a folder or repository you keep | Markdown files in a GitHub repository you own |
 | Who runs the build | The platform | You | GitHub, in your own account |
 | Editor | The platform's editor | Any text editor you choose | A visual editor with a Markdown view |
-| Themes | The platform's own | You pick a theme or write your own templates | Six built-in themes with light and dark modes |
+| Themes | The platform's own | You pick a theme or write your own templates | Seven built-in themes with light and dark modes |
 | What leaving takes | Depends on the platform | Nothing, you already hold the files | A git clone |
 
 A static site generator, such as Hugo, Jekyll, Eleventy or Astro, reads a folder of Markdown files and writes a website. You install it, write its configuration and run the build yourself.
@@ -76,7 +76,7 @@ Each post is a Markdown file with YAML front matter in a GitHub repository that 
 
 The editor is visual, with a Markdown view, and a post is saved as Markdown. You can preview it on a desktop and on a phone. Posts can hold tables, code blocks with syntax highlighting, images and galleries.
 
-There are six built-in themes: Default, Amaze, Flashy, Minimal, Zebra and Editorial. Minimal is a quiet chronological home and a prose-first reading experience. Each theme has light and dark modes, with six color sets or your own colors.
+There are seven built-in themes: Default, Amaze, Flashy, Minimal, Zebra, Storybook and Editorial. Minimal is a quiet chronological home and a prose-first reading experience. Each theme has light and dark modes, and all but Storybook take six color sets or your own colors.
 
 You can schedule a post for a date you choose, up to a year ahead. A search button in the header of every site opens a search dialog over your posts and pages. The site can use a custom domain with HTTPS.
 

@@ -4,7 +4,8 @@ schemaVersion: 2.0.0
 id: 01a17138-2dd0-7bab-bfbf-8e438276e5e9
 kind: article
 title: The platform that serves no HTML
-description: Our first architecture record says the platform hosts nothing and GitHub Pages serves every page, which saved us infrastructure and sets author limits.
+description: Our first architecture record says the platform hosts nothing and GitHub
+  Pages serves every page, which saved us infrastructure and sets author limits.
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -13,25 +14,39 @@ tags:
 - github-pages
 - hosting
 - limits
-status: draft
-publishAfter: '2026-12-27'
+status: published
 createdAt: '2026-10-25T04:01:09.000Z'
-summary: 'GitHub Pages serves every page of a Galascribe site, and the platform hosts nothing. We chose this because mirroring articles on our own domain was blocked, and it removed duplicate content, media hosting and CDN cost. Authors inherit the Pages limits: 1 GB site size, 100 GB soft monthly bandwidth, 10-minute deploys.'
-faq:
-- question: 'Does Galascribe host my site?'
-  answer: 'No. All HTML is served by GitHub Pages, from your own domain or username.github.io. The platform hosts nothing. The app at app.galascribe.com is HTML we serve, but none of it is an author''s article.'
-- question: 'What are the GitHub Pages limits for a Galascribe site?'
-  answer: 'A published site may be no larger than 1 GB, with a soft bandwidth limit of 100 GB per month. Deployments time out after 10 minutes. The soft limit of 10 builds per hour does not apply to a custom GitHub Actions workflow, which is how Galascribe publishes.'
-- question: 'Why does Galascribe publish only to GitHub Pages?'
-  answer: 'The earlier design mirrored articles to a page on our own domain, and as we understood GitHub in August 2026 that was blocked outright, because it enforces one repository per custom domain. A reverse proxy or per-user subdomains would have brought back infrastructure and liability, so both were rejected.'
-- question: 'Can I sell products directly from a site on GitHub Pages?'
-  answer: 'Read GitHub''s terms first. Its page says Pages is not intended for or allowed to be used as a free web-hosting service to run your online business, and it extends that to sites mainly focused on commercial transactions or commercial software as a service.'
+publishedAt: '2026-12-27T08:38:31.708Z'
 slug: the-platform-that-serves-no-html
 redirects: []
 listen:
   audio: assets/listen/the-platform-that-serves-no-html.mp3
   durationSeconds: 412
   format: conversation
+summary: 'GitHub Pages serves every page of a Galascribe site, and the platform hosts
+  nothing. We chose this because mirroring articles on our own domain was blocked,
+  and it removed duplicate content, media hosting and CDN cost. Authors inherit the
+  Pages limits: 1 GB site size, 100 GB soft monthly bandwidth, 10-minute deploys.'
+faq:
+- question: Does Galascribe host my site?
+  answer: No. All HTML is served by GitHub Pages, from your own domain or username.github.io.
+    The platform hosts nothing. The app at app.galascribe.com is HTML we serve, but
+    none of it is an author's article.
+- question: What are the GitHub Pages limits for a Galascribe site?
+  answer: A published site may be no larger than 1 GB, with a soft bandwidth limit
+    of 100 GB per month. Deployments time out after 10 minutes. The soft limit of
+    10 builds per hour does not apply to a custom GitHub Actions workflow, which is
+    how Galascribe publishes.
+- question: Why does Galascribe publish only to GitHub Pages?
+  answer: The earlier design mirrored articles to a page on our own domain, and as
+    we understood GitHub in August 2026 that was blocked outright, because it enforces
+    one repository per custom domain. A reverse proxy or per-user subdomains would
+    have brought back infrastructure and liability, so both were rejected.
+- question: Can I sell products directly from a site on GitHub Pages?
+  answer: Read GitHub's terms first. Its page says Pages is not intended for or allowed
+    to be used as a free web-hosting service to run your online business, and it extends
+    that to sites mainly focused on commercial transactions or commercial software
+    as a service.
 extensions: {}
 ---
 

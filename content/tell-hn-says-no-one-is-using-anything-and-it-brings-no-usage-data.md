@@ -3,8 +3,8 @@ schemaId: urn:gala:schema:content-frontmatter:2.0.0
 schemaVersion: 2.0.0
 id: 01a2b8d7-49e3-7cfd-828b-6ea3e43c7f0b
 kind: article
-title: Tell HN says no one is using anything, and it brings no usage data
-description: On December 26, 2026, a Hacker News user named thelamer wrote that everyone is building something and no one is using anything.
+title: "The builders on Hacker News who did get users, and the ones who did not"
+description: "One developer worked 12 months for six sales. Another neared 1,000 downloads in five days. What a long Hacker News thread shows about who gets users."
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -21,47 +21,58 @@ redirects: []
 extensions: {}
 ---
 
-On December 26, 2026, a Hacker News user named thelamer wrote that everyone is building something and no one is using anything. If you build tools, the risk is plain: you can spend your evenings on good work that nobody installs. The post offers an observation and no usage data.
+A developer who goes by evill33t worked on one product for more than 12 months, with "thousands of hours and thousands of dollars in tokens", and [has six sales](https://news.ycombinator.com/item?id=51065326). Another, trentnix, built a video player for a niche gaming device with ChatGPT, and [five days after a release](https://news.ycombinator.com/item?id=51066303) it was about to pass 1,000 downloads.
 
-## How much weight to give it
+Both were answering the same Hacker News post, in which thelamer wrote that [everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881). The comments under it are better than the post, because people came with their own results. The numbers are their own and I can't check them. Read side by side, though, they show who gets users and who doesn't.
 
-One person saw a pattern and wrote it down. The pattern may be real. It may also be what the world looks like from one seat. From this post alone, you cannot tell which.
+## The ones who got users
 
-## What the post argues
+**trentnix** made MiSTerVision, a Plex and Jellyfin client for people who own a MiSTer FPGA. People have written in to say they use it and enjoy it. "1000 downloads is nothing earth shattering," trentnix wrote. "It won't even get me a coffee discount."
 
-Many good projects are released every day. People are not installing or using them. The people who would have been users are building their own tools instead.
+**kaonwarb** owns a digital weightlifting machine that used to work only with a subscription. A group of owners is writing new software for it, and [all of them use it](https://news.ycombinator.com/item?id=51064620).
 
-The last point is the interesting one. It says the missing user did not pick a rival product. The missing user became a maker. If that is true, a better landing page will not bring that person back, because they already have something shaped to their own problem.
+**eckelhesten** replaced the bloated system on one e-ink phone, the Bigme Hibreak Pro. People who installed it, the author says, [report "a night and day difference"](https://news.ycombinator.com/item?id=51071784).
 
-I am not ready to call it true. There is no install count here, no retention figure and no comparison with an earlier year. A claim about what 'no one' does needs more than a feeling, even a feeling that many builders may share.
+**pnw** put an app for "an old, obsolete piece of hardware" on GitHub and [got a note](https://news.ycombinator.com/item?id=51063822) from the person who created the hardware, and another from someone who was using the app.
 
-The replies did not all accept the gloomy reading. One point made there was that building for yourself is worthwhile even if nobody else adopts it. Another was that a successful project depends mostly on users, customers and distribution. In other words, writing the code was never the whole job.
+All four wrote for people who already owned a particular thing and were stuck with it. Nobody had to persuade those people that they had a problem.
+
+## The ones who didn't
+
+**AJPasha** spent months on a product and has "one very happy customer on the other side of the world". Marketing it has been ["like wading through treacle"](https://news.ycombinator.com/item?id=51064512).
+
+**nickandbro** published three browser games and gets ["mostly one or two users"](https://news.ycombinator.com/item?id=51066213).
+
+**VadimSmolensky** is the hardest one to read. After 30 years of work on a Japanese-English dictionary, the author says people "readily bought it" when it was half-done and full of holes. Now that it is finished, ["it's hardly possible to convince potential users even to download it"](https://news.ycombinator.com/item?id=51072172).
+
+So quality doesn't explain the split. The dictionary may well be the best thing in the whole thread.
+
+## What the buyer said
+
+Almost everyone in the discussion spoke as a maker. bojan noticed it: people were ["bragging they built bespoke software for their family and friends - but not the other way around"](https://news.ycombinator.com/item?id=51073475).
+
+crazygringo spoke as a customer, and that comment is the one I would pin above a desk. This person has bought [more small utilities in the past six months](https://news.ycombinator.com/item?id=51067322) than in the whole of their earlier career, most of them between $4.99 and $24.99. Why pay, when an AI could build the same thing? Because "it's real work" to design it, test it and list the bugs. "If it's $300 software, then building it yourself with tokens may be the way to go. If it's $10 software, [it's probably not](https://news.ycombinator.com/item?id=51069186)."
+
+And how does this buyer find things? "I just use ChatGPT/Claude to search for apps now. [I describe what I'm looking for](https://news.ycombinator.com/item?id=51069162)."
+
+Nothing in that story involves seeing a launch post. The buyer had a problem first and went looking. sithamet, who runs a small literary translation startup, reports the same thing from the seller's side: it grows ["solely from leads brought by ChatGPT(!!!) and Google AI overview"](https://news.ycombinator.com/item?id=51076932).
 
 ## Where I stand
 
-I hold that a tool nobody needs is not a feature, even if it is free. Price does not rescue it. Neither does the speed of building it. The test is whether someone has a problem and comes back to the tool to solve it.
+"No one is using anything" is wrong. People are using plenty, and some are paying. What has stopped working is showing a finished thing to other builders and waiting. A room full of makers is the worst place to look for a customer, since anyone there can say what several said in this thread: I'd rather make my own.
 
-This is also where I part from the headline reading. Few installs do not prove that nothing is being used. A script you wrote for your own weekly chore, and run every week, has a user. It passes my test. It may never get a second user, and that is fine if a second user was never the point.
+There is a fair objection. ramijames has two products with growing users and revenue, and says they work because they are ["wide"](https://news.ycombinator.com/item?id=51063220): simple, and useful to a large cross-section of people. So a narrow audience isn't a law. But the same comment names the usual mistake, which is building for a personal problem "without realizing that they are one of a very few people who have it".
 
-The trouble starts when you build for yourself and then expect strangers to need the same thing. Those are two different projects. The first one is finished when your problem is solved. The second one has barely started, because you still have to find the people, learn what they need and reach them.
+That is the question to settle before the first line of code. Who is already stuck, and where do they go to complain?
 
-I stay optimistic here. If more people can build the small tool they need, that is a good outcome for them. It is a harder market for anyone who ships something generic and waits.
+If the honest answer is "only me", good. Build it, use it and skip the launch. skyberrys [made an orchid journal](https://news.ycombinator.com/item?id=51063762), and after 13 years of killing orchids, has plants growing new flower spikes. That software has done its job, whether or not anyone else ever installs it.
 
-My forecast is specific enough to fail. Through 2027, I expect generic free utilities to struggle to find regular users, while tools built around a named group with a repeating problem keep theirs. If solid public data shows that new generic tools are gaining users as easily as before, I was wrong.
+## A test that takes five minutes
 
-## Should you stop building?
+Do what crazygringo does. Open ChatGPT or Claude and describe the problem your project solves, in the words of someone who has it. Leave out your project's name. See what comes back.
 
-No. Keep building, but decide who the thing is for before you start.
+If your project is missing, that buyer can't find you either. Read what it recommends instead, and look at the pages it cites. Those pages are where the people with your problem are being sent today.
 
-If it is for you, call it done when it solves your problem. You do not owe it a launch, a roadmap or a growth plan.
+What did you type, and what did it recommend instead of you?
 
-If it is for other people, look for them first. Ask one of them how they handle the problem today. If they have already built their own answer, find out what still annoys them about it. If nothing does, you have learned something useful before writing the code.
-
-Then do one check today. Take the last thing you shipped and name a person who used it this week. Write down what they needed it for. If you cannot fill in both, do that work before you add another feature. A longer list of options does not create a need that was never there.
-
-So my position stays simple: if nobody needs it, being free does not make it a feature. Who used the last thing you shipped, and what did they need it for?
-
-Sources:
-
-- https://news.ycombinator.com/item?id=51061881
-- https://hn.algolia.com/api/v1/items/51061881
+*Rewritten on December 27, 2026. The first version discussed the post and left out what people said under it.*

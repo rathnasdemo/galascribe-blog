@@ -3,8 +3,8 @@ schemaId: urn:gala:schema:content-frontmatter:2.0.0
 schemaVersion: 2.0.0
 id: 01a2b8d7-49e3-7cfd-828b-6ea3e43c7f0b
 kind: article
-title: "The builders on Hacker News who did get users, and the ones who did not"
-description: "One developer worked 12 months for six sales. Another neared 1,000 downloads in five days. What a long Hacker News thread shows about who gets users."
+title: "Nobody needs your app. They may need what it taught you."
+description: "Anyone can now rebuild your weekend project. What they cannot rebuild is what you found out by using it, and most builders never write that part down."
 language: en
 authors:
 - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
@@ -21,58 +21,49 @@ redirects: []
 extensions: {}
 ---
 
-A developer who goes by evill33t worked on one product for more than 12 months, with "thousands of hours and thousands of dollars in tokens", and [has six sales](https://news.ycombinator.com/item?id=51065326). Another, trentnix, built a video player for a niche gaming device with ChatGPT, and [five days after a release](https://news.ycombinator.com/item?id=51066303) it was about to pass 1,000 downloads.
+The most useful sentence in a very long argument about software is about orchids.
 
-Both were answering the same Hacker News post, in which thelamer wrote that [everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881). The comments under it are better than the post, because people came with their own results. The numbers are their own and I can't check them. Read side by side, though, they show who gets users and who doesn't.
+The argument was on Hacker News. Someone complained that [everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881), and well over a thousand comments followed. Deep in there, a person who had been killing orchids for 13 years described the small app they made to keep a journal of their plants. They weigh each pot and write down the water. Then they mention, in passing, [what the weighing taught them](https://news.ycombinator.com/item?id=51068038): once you own an orchid, its weight shouldn't move by more than about 100 grams unless you repot it. Pour in 300 ml of water and you can expect floppy leaves, then rot, then a dead plant.
 
-## The ones who got users
+Most people will never install that app. But anyone with an orchid on the windowsill and a kitchen scale can use that sentence tonight.
 
-**trentnix** made MiSTerVision, a Plex and Jellyfin client for people who own a MiSTer FPGA. People have written in to say they use it and enjoy it. "1000 downloads is nothing earth shattering," trentnix wrote. "It won't even get me a coffee discount."
+I think that is the answer to the whole complaint. Builders are offering strangers the wrong half of what they made.
 
-**kaonwarb** owns a digital weightlifting machine that used to work only with a subscription. A group of owners is writing new software for it, and [all of them use it](https://news.ycombinator.com/item?id=51064620).
+## The app is the half anyone can rebuild
 
-**eckelhesten** replaced the bloated system on one e-ink phone, the Bigme Hibreak Pro. People who installed it, the author says, [report "a night and day difference"](https://news.ycombinator.com/item?id=51071784).
+For a long time the two halves came stuck together. If you knew something useful about orchids, or invoices, or training for a marathon, and you wanted a tool that worked that way, the code was the expensive part. So the code was what you showed people.
 
-**pnw** put an app for "an old, obsolete piece of hardware" on GitHub and [got a note](https://news.ycombinator.com/item?id=51063822) from the person who created the hardware, and another from someone who was using the app.
+Now the code takes a weekend, for you and for everyone else. When you post your app, a reader with the same problem looks at it, likes the idea and asks an AI for their own version with the buttons where they want them. They aren't being rude. It really is less work for them than learning yours.
 
-All four wrote for people who already owned a particular thing and were stuck with it. Nobody had to persuade those people that they had a problem.
+The weekend wasn't the only thing you spent, though. You also spent the months after it, using the thing. You found out which number matters and which three you stopped recording. No prompt gives a stranger those months, because an AI can only write the app you ask for, and before you lived with it you would have asked for the wrong one.
 
-## The ones who didn't
+## Why nobody sees the other half
 
-**AJPasha** spent months on a product and has "one very happy customer on the other side of the world". Marketing it has been ["like wading through treacle"](https://news.ycombinator.com/item?id=51064512).
+It feels too small to post. "I made an orchid tracker" sounds like an announcement. "Weigh the pot" sounds like something you'd say to a neighbour. So the announcement gets the launch and the good part ends up in a reply, eight levels down, when somebody happens to ask.
 
-**nickandbro** published three browser games and gets ["mostly one or two users"](https://news.ycombinator.com/item?id=51066213).
+It's also invisible from the outside. An app shows its screens. It doesn't show that the screen used to have five fields and that four of them turned out to be useless, and that is the part that would save the next person half a year.
 
-**VadimSmolensky** is the hardest one to read. After 30 years of work on a Japanese-English dictionary, the author says people "readily bought it" when it was half-done and full of holes. Now that it is finished, ["it's hardly possible to convince potential users even to download it"](https://news.ycombinator.com/item?id=51072172).
+## The hard case
 
-So quality doesn't explain the split. The dictionary may well be the best thing in the whole thread.
+There's a comment in the same thread that I can't wave away. A developer spent [30 years building a Japanese-English dictionary](https://news.ycombinator.com/item?id=51072172). When it was half finished and full of mistakes, people bought it. Now it's finished, and people will hardly download it. This is somebody whose knowledge can't be rebuilt in a weekend, and it isn't helping.
 
-## What the buyer said
+So knowing something rare doesn't bring anyone to your door. But look at what a stranger sees: a dictionary app, on a shelf with a hundred other dictionary apps. The 30 years are inside, behind a download button. If I had that database, I'd be publishing the entries that every other dictionary gets wrong, one at a time, with the reason. I don't know that it would sell a single copy. I'm fairly sure the download button alone won't.
 
-Almost everyone in the discussion spoke as a maker. bojan noticed it: people were ["bragging they built bespoke software for their family and friends - but not the other way around"](https://news.ycombinator.com/item?id=51073475).
+## Write the second half first
 
-crazygringo spoke as a customer, and that comment is the one I would pin above a desk. This person has bought [more small utilities in the past six months](https://news.ycombinator.com/item?id=51067322) than in the whole of their earlier career, most of them between $4.99 and $24.99. Why pay, when an AI could build the same thing? Because "it's real work" to design it, test it and list the bugs. "If it's $300 software, then building it yourself with tokens may be the way to go. If it's $10 software, [it's probably not](https://news.ycombinator.com/item?id=51069186)."
+Before you announce the next thing you build, use it for a month. Then answer four questions in plain sentences:
 
-And how does this buyer find things? "I just use ChatGPT/Claude to search for apps now. [I describe what I'm looking for](https://news.ycombinator.com/item?id=51069162)."
+- What did I believe before I started that turned out to be wrong?
+- Which number or habit changed what I do?
+- What did I build, then remove?
+- Who would this be bad advice for?
 
-Nothing in that story involves seeing a launch post. The buyer had a problem first and went looking. sithamet, who runs a small literary translation startup, reports the same thing from the seller's side: it grows ["solely from leads brought by ChatGPT(!!!) and Google AI overview"](https://news.ycombinator.com/item?id=51076932).
+For the orchids, that is a short post called "Weigh the pot". It would be useful to people who don't write code, don't want an app and have never heard of Hacker News. That is a far bigger crowd than the one reading launch posts. The app can be a link at the bottom, for the few who want it.
 
-## Where I stand
+And if a month of use gives you no answers, that tells you something too. You made a nice tool for yourself. Enjoy it, and skip the launch.
 
-"No one is using anything" is wrong. People are using plenty, and some are paying. What has stopped working is showing a finished thing to other builders and waiting. A room full of makers is the worst place to look for a customer, since anyone there can say what several said in this thread: I'd rather make my own.
+I should say that Galascribe makes blog software, so I would like you to write things down. I'd still say it if we made kitchen scales.
 
-There is a fair objection. ramijames has two products with growing users and revenue, and says they work because they are ["wide"](https://news.ycombinator.com/item?id=51063220): simple, and useful to a large cross-section of people. So a narrow audience isn't a law. But the same comment names the usual mistake, which is building for a personal problem "without realizing that they are one of a very few people who have it".
+What did the last thing you built teach you that you've never told anyone?
 
-That is the question to settle before the first line of code. Who is already stuck, and where do they go to complain?
-
-If the honest answer is "only me", good. Build it, use it and skip the launch. skyberrys [made an orchid journal](https://news.ycombinator.com/item?id=51063762), and after 13 years of killing orchids, has plants growing new flower spikes. That software has done its job, whether or not anyone else ever installs it.
-
-## A test that takes five minutes
-
-Do what crazygringo does. Open ChatGPT or Claude and describe the problem your project solves, in the words of someone who has it. Leave out your project's name. See what comes back.
-
-If your project is missing, that buyer can't find you either. Read what it recommends instead, and look at the pages it cites. Those pages are where the people with your problem are being sent today.
-
-What did you type, and what did it recommend instead of you?
-
-*Rewritten on December 27, 2026. The first version discussed the post and left out what people said under it.*
+*Rewritten on December 27, 2026, with a new argument and a new title.*

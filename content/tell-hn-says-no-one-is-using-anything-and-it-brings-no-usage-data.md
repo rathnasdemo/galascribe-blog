@@ -39,7 +39,7 @@ The weekend wasn't the only thing you spent, though. You also spent the months a
 
 ## Why nobody sees the other half
 
-It feels too small to post. "I made an orchid tracker" sounds like an announcement. "Weigh the pot" sounds like something you'd say to a neighbour. So the announcement gets the launch and the good part ends up in a reply, eight levels down, when somebody happens to ask.
+It feels too small to post. "I made an orchid tracker" sounds like an announcement. "Weigh the pot" sounds like something you'd say to a neighbour. So the announcement gets the launch and the good part ends up in a reply far down a thread, when somebody happens to ask.
 
 It's also invisible from the outside. An app shows its screens. It doesn't show that the screen used to have five fields and that four of them turned out to be useless, and that is the part that would save the next person half a year.
 

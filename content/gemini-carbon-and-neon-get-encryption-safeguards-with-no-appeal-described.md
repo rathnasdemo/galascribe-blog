@@ -20,6 +20,8 @@ redirects: []
 extensions: {}
 ---
 
+> **Update, 29 December 2026:** I left something out. The same Google post links to its Fairwind Program, where approved security teams, vendors and research labs can ask for access to Gemini models made for defense. So part of what I predict below, a way to request access, already exists for some defenders. Two things still stand. Fairwind’s page does not mention cryptography or refusals, so I cannot tell whether its members get past this block. And I found no way for anyone else to report or appeal a wrong refusal. The program: https://deepmind.google/fairwind-program/
+
 Two Gemini models, Carbon and Neon, are getting safeguards against breaking widely used encryption. If you do security work, you may lose help you had a right to ask for, and I think that is acceptable only when you can appeal a wrong refusal.
 
 ## What the safeguards are for

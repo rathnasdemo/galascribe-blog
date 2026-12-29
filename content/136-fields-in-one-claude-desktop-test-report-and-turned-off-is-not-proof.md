@@ -21,6 +21,8 @@ redirects: []
 extensions: {}
 ---
 
+> **Update, 29 December 2026:** Anthropic has now answered most of this. Its help page says the test ran from 15 to 27 December on fewer than 10% of the Free, Pro, Max and Ultra accounts using Claude Desktop, and never on Team or Enterprise. It lists the kinds of data it collected. It says that data is being deleted, except where the law requires keeping it, and that the code is out of the app from version 20.3155.2 on the stable channel. So update the app first. I still miss three things: the full field list, how the accounts were picked, and a word on the keyboard and mouse counts that researchers reported. The page: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+
 A report with 136 fields is what one offline test of Claude Desktop on Windows produced, according to outside researchers. What you stand to lose is knowing which details of your computer left it. An Anthropic engineer says the test behind this is now off, and I don't accept that as the end of the matter.
 
 ## What the device check is

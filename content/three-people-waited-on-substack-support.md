@@ -28,7 +28,7 @@ faq:
 - question: Are my two-factor codes lost when my phone is stolen?
   answer: Only if the authenticator app was never signed in to an account. Google's help page says codes sync to a new device when you sign in to the same Google Account inside Google Authenticator.
 - question: How long does Substack's support take to answer?
-  answer: We do not know. The three threads we read say 12 days without an answer, "within 2 weeks", and more than a month.
+  answer: 'For most questions we found no written time. The three threads we read say 12 days without an answer, "within 2 weeks", and more than a month. For a suspended account or a removed post, Substack''s terms say an appeal to tos@substackinc.com gets a response within 3 business days.'
 ---
 
 We read the newest posts in r/Substack twice a day, to find writers who are stuck. Between 11 and 21 December three people there said the same thing in different words: they could not get past Substack's support chatbot to a person. Two of the three threads had no useful answer when we read them again on 22 December.
@@ -53,6 +53,16 @@ The codes were never in the phone. They are in the authenticator app. Google's h
 
 Substack's refund policy page says: "Refunds are ultimately at the discretion of the Publisher, and refund requests should be made to them directly." Substack itself promises a refund only "if a request is submitted to Substack within 7 days of payment". After a month, the company he is chasing has already said in writing that it is the wrong address. The right one is the writer, and another Substack page says how to reach them: "If you've received a newsletter from them, hit reply". We do not know what his billing question is; if it is about a publication's charge, this is the route.
 
+## Added 29 December: a fourth person, and the one wait with a number on it
+
+A week after we published this, a writer in r/Substack said their account was suspended for spam and phishing. One of their articles had taken off the day before. They had filed the appeal, and it was the third business day without an answer. They asked how long they would have to wait.
+
+This time a written page does give a number. Substack's terms, last updated 6 October 2026, say of a removed post or a restricted account: "you may appeal by contacting us at tos@substackinc.com. We will review your appeal and respond within 3 business days." The same section says Substack will tell you the action it took and the reason, with exceptions for safety, investigations and the law.
+
+So a suspended writer can do more than wait. Write to that address, give the date of the first appeal, and ask which post or action it was about. We do not know whether Substack keeps to its three days. The writer who asked was on the third.
+
+This case also shows where the export stops helping. In the first story above it was one press away. After a suspension you may no longer reach the button, and the terms say only that Substack "will try" to warn you first. What is left is every copy that already went out by email.
+
 ## What we think it means
 
 The chatbot offers the queue first. Substack's own pages, read in another order, put the queue last. Three people in eleven days is what crossed our two daily readings, so it says nothing about how often this happens, and we have not seen how Substack's support works from the inside.
@@ -69,4 +79,5 @@ Pages read on 4 and 21 December 2026; threads read again on 22 December 2026.
 - Substack, What is Two-Factor Authentication? How do I use it?: https://support.substack.com/hc/en-us/articles/4785929336980
 - Substack, What is Substack's refund policy?: https://support.substack.com/hc/en-us/articles/8915992656660
 - Substack, How do I contact a creator on Substack?: https://support.substack.com/hc/en-us/articles/22565511494036
+- Substack, Terms of Use, read 29 December 2026: https://substack.com/tos
 - Google, Get verification codes with Google Authenticator: https://support.google.com/accounts/answer/1066447

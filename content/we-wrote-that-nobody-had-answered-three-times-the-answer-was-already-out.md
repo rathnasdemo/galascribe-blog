@@ -53,6 +53,8 @@ A person working alone does the same thing on a deadline. You search once, the f
 
 So we changed two things. The research step now has to go looking for the missing thing before it may say it is missing, and it has to write down which pages it opened and when. And every post is read again two days later, with one question: is the thing we called missing still missing? Both started this week. The second one has already caught something: we had written that Google described no way around a new block in Gemini for the researchers it stops, and the same page linked to a program where approved security teams can ask for access. The first one we cannot judge yet.
 
+**Update, 31 December:** the second read caught another one. Our post of 29 December told a writer's test of an AI checker and gave no date for it. The test was from July, and in August its author had put a newer post in its place. Nothing in ours was false, and a reader would still have taken a July test for this week's news. The three copies we can edit now carry a note, and the check that every post passes before it goes out now looks for a source that its own author has replaced. That makes eleven.
+
 ## What we could not fix
 
 Each corrected post now has a dated note at the top. The old text stays under it. We think that is the honest way, because a reader who remembers the first version can see what changed.

@@ -30,15 +30,17 @@ faq:
   answer: Open your blog's address with /feed.rss at the end and save the page as a file. In all 28 blogs we compared, it held every post the public archive listed.
 ---
 
-Listed, the blogging service of Standard Notes, goes offline on Thursday, 31 December. [Its notice](https://listed.to/@Listed/76799/an-update-about-listed) is short and fair. Your posts stay in your Standard Notes account. The website, your past posts and your guestbook "will no longer be publicly accessible". A custom domain stops working until you point it somewhere else.
+**Update, 1 January 2027:** Listed closed on the day it named. This morning we asked 28 Listed blogs and their feeds, and every one answered "410 Gone" with a page headed "Listed has been retired". So the steps below that needed the live site, emailing your readers and saving your feed, can no longer be done. Your posts are still in your Standard Notes account, and the inbox search still works. The Listed pages we quote are gone too, so those links now go to the Internet Archive's copies from mid-December.
+
+Listed, the blogging service of Standard Notes, goes offline on Thursday, 31 December. [Its notice](https://web.archive.org/web/20261216114521/https://listed.to/@Listed/76799/an-update-about-listed) is short and fair. Your posts stay in your Standard Notes account. The website, your past posts and your guestbook "will no longer be publicly accessible". A custom domain stops working until you point it somewhere else.
 
 It does not mention the people who read you by email.
 
 ## The missing line
 
-In November 2024 Listed wrote about this problem itself, [in plain words](https://listed.to/@Listed/56444/unlocking-subscriber-portability): "You're locked in. Once you build an audience of email subscribers on Listed, you'll never be able to take them with you". It promised that writers would soon "be able to see and export the emails of their subscribers".
+In November 2024 Listed wrote about this problem itself, [in plain words](https://web.archive.org/web/20261215212108/https://listed.to/@Listed/56444/unlocking-subscriber-portability): "You're locked in. Once you build an audience of email subscribers on Listed, you'll never be able to take them with you". It promised that writers would soon "be able to see and export the emails of their subscribers".
 
-Two writers have since said goodbye on their Listed blogs. Tom Stoneham, a philosopher with 83 posts there, [wrote in October](https://listed.to/@24601/77330/this-blog-is-moving-home): "Listed doesn't give me access to email subscriber details (not even how many, let alone who)". Gareth Kitchen, a local councillor in England, [wrote in November](https://listed.to/@eco_g/77790/we-ve-moved): "listed.to don't share subscriber email addresses with me". Both had to ask their readers to sign up again somewhere else.
+Two writers have since said goodbye on their Listed blogs. Tom Stoneham, a philosopher with 83 posts there, [wrote in October](https://web.archive.org/web/20261215202803/https://listed.to/@24601/77330/this-blog-is-moving-home): "Listed doesn't give me access to email subscriber details (not even how many, let alone who)". Gareth Kitchen, a local councillor in England, [wrote in November](https://web.archive.org/web/20261215222050/https://listed.to/@eco_g/77790/we-ve-moved): "listed.to don't share subscriber email addresses with me". Both had to ask their readers to sign up again somewhere else.
 
 We do not know why the export never reached them. The closing notice does not say.
 
@@ -52,13 +54,13 @@ The notice gives a day and no hour, so treat Wednesday as the last safe one.
 
 **Save your feed.** Put `/feed.rss` after your blog's address, as in `listed.to/@yourname/feed.rss`, open it, and save the page as a file. On 28 December we compared the feeds of 28 Listed blogs with their public archives. In all 28 the feed held every post the archive listed; the longest had 309, going back to February 2021. Each comes with its text, the date you published it and its old address. Private posts and separate pages are not in it, and pictures are only links to wherever you put them.
 
-**Then choose a new home, without the clock.** With that file saved, nothing forces the choice this week. Stoneham went to Bear Blog. A new service called noted.do was made for people who write in Standard Notes, and it says it [reads a Listed address](https://listed.to/@Noted/77933/bringing-your-listed-blog-over-to-noted) and brings the posts over with their dates. That one needs your blog to be online, so it has the same deadline. We make a blog tool too, Galascribe, and it does not read a Listed feed today.
+**Then choose a new home, without the clock.** With that file saved, nothing forces the choice this week. Stoneham went to Bear Blog. A new service called noted.do was made for people who write in Standard Notes, and it says it [reads a Listed address](https://web.archive.org/web/20261215194750/https://listed.to/@Noted/77933/bringing-your-listed-blog-over-to-noted) and brings the posts over with their dates. That one needs your blog to be online, so it has the same deadline. We make a blog tool too, Galascribe, and it does not read a Listed feed today.
 
 ## Not quite unused
 
 The notice says Listed "has become virtually unused". We opened 45 blogs picked at random from the names on its front page. Eight had published something since September. Several of those were companies advertising: a kitchen cabinet painter, an energy firm, a design agency. One was a writer with 309 posts, and the newest was from the day we looked, three days before the end.
 
-So here is a question for any place you publish, asked while it is still open: can you download the list of people who read you? Try it today. If the answer is no, they are the platform's readers, and you are borrowing them.
+So ask this of any place you publish, while it is still open: can you download the list of people who read you? Try it today. If the answer is no, they are the platform's readers, and you are borrowing them.
 
 Own your audience instead of renting it.
 
@@ -66,9 +68,9 @@ Own your audience instead of renting it.
 
 All read on 28 December 2026.
 
-- Listed, An update about Listed, 7 September 2026: https://listed.to/@Listed/76799/an-update-about-listed
-- Listed, Unlocking subscriber portability, 16 November 2024: https://listed.to/@Listed/56444/unlocking-subscriber-portability
+- Listed, An update about Listed, 7 September 2026: https://web.archive.org/web/20261216114521/https://listed.to/@Listed/76799/an-update-about-listed (the Internet Archive's copy; the original is gone)
+- Listed, Unlocking subscriber portability, 16 November 2024: https://web.archive.org/web/20261215212108/https://listed.to/@Listed/56444/unlocking-subscriber-portability (the Internet Archive's copy; the original is gone)
 - Standard Notes help, How do I email my subscribers: https://standardnotes.com/help/64/how-do-i-email-my-subscribers-about-new-articles-and-updates
-- Tom Stoneham, This blog is moving home, 15 October 2026: https://listed.to/@24601/77330/this-blog-is-moving-home
-- Gareth Kitchen, We've Moved, 17 November 2026: https://listed.to/@eco_g/77790/we-ve-moved
-- noted.do, Bringing your Listed blog over to noted, 28 November 2026: https://listed.to/@Noted/77933/bringing-your-listed-blog-over-to-noted
+- Tom Stoneham, This blog is moving home, 15 October 2026: https://web.archive.org/web/20261215202803/https://listed.to/@24601/77330/this-blog-is-moving-home (the Internet Archive's copy; the original is gone)
+- Gareth Kitchen, We've Moved, 17 November 2026: https://web.archive.org/web/20261215222050/https://listed.to/@eco_g/77790/we-ve-moved (the Internet Archive's copy; the original is gone)
+- noted.do, Bringing your Listed blog over to noted, 28 November 2026: https://web.archive.org/web/20261215194750/https://listed.to/@Noted/77933/bringing-your-listed-blog-over-to-noted (the Internet Archive's copy; the original is gone)

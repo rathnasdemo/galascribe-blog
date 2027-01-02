@@ -1,22 +1,20 @@
 ---
 schemaId: urn:gala:schema:content-frontmatter:2.0.0
-schemaVersion: 2.0.0
+schemaVersion: '2.0.0'
 id: 01a2d02f-3d55-74ed-8370-43b6989d0634
 kind: article
-title: 'Substack account suspended: what still works, and how to get your subscribers
-  out'
-description: 'A suspended Substack account can do one thing: appeal. What happens
-  to your publication and your subscriber list, what to do first, and the ten-minute
-  export to make while your account still works.'
+title: "Substack account suspended: what still works, and how to get your subscribers out"
+description: "A suspended Substack account can do one thing: appeal. What happens to your publication and your subscriber list, what to do first, and the ten-minute export to make while your account still works."
 language: en-US
 authors:
-- 01a15c65-9a71-782f-b76c-d0f002d9c6e5
+  - 01a15c65-9a71-782f-b76c-d0f002d9c6e5
 tags:
-- substack
-- newsletter
-- own your audience
-status: draft
+  - substack
+  - newsletter
+  - own your audience
+status: published
 createdAt: '2027-01-01T07:38:06.549Z'
+publishedAt: '2027-01-02T04:59:22.907Z'
 slug: substack-account-suspended
 redirects: []
 extensions: {}
